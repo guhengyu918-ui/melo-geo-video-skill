@@ -55,7 +55,7 @@ cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 
 | 路径 | 职责 |
 | :--- | :--- |
-| `.agents/skills/melo-geo-video/SKILL.md` | MELO GEO 视频工厂总控 Skill（v1.1） |
+| `.agents/skills/melo-geo-video/SKILL.md` | MELO GEO 视频工厂总控 Skill |
 | `.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md` | 参考视频原生看片解构与第一性原理 3 方案择优协议 |
 | `.agents/skills/melo-geo-video/references/h3-guide.md` | 已验证低成本真人实拍参考手册（MiniMax H3 + Nano Banana + Seed-TTS 3.0） |
 | `scripts/install-skill.sh` | 一键安装脚本（依赖 + `.env` + 注册 Antigravity 全局 Skill） |
