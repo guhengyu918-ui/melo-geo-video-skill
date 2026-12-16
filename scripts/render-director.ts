@@ -59,7 +59,7 @@ async function main() {
   });
 
   if (!coversOnly && compId) {
-    // Auto-export .srt if manifest contains cues (startSec + durationSec)
+    // Auto-export .srt if manifest contains cues (startSec + durationSec) or H3 split clips
     if (Array.isArray(episode?.cues) && episode.cues.length > 0) {
       const srtPath = outPath.replace(/\.mp4$/i, ".srt");
       const lines = episode.cues
@@ -71,6 +71,38 @@ async function main() {
         .join("\n");
       writeFileSync(srtPath, lines, "utf8");
       console.log(`📝 外挂字幕: ${srtPath}`);
+    } else if (Array.isArray(episode?.clips) && episode.clips.length > 0) {
+      const srtPath = outPath.replace(/\.mp4$/i, ".srt");
+      const bridgeSec = typeof episode.bridgeSec === "number" ? episode.bridgeSec : 4.6;
+      let cursor = 0;
+      let idx = 1;
+      const blocks: string[] = [];
+      episode.clips.forEach(
+        (
+          clip: {
+            actualDurationSec?: number;
+            duration?: number;
+            spokenLine?: string;
+            subtitles?: Array<{ startRatio: number; endRatio: number; text: string }>;
+          },
+          ci: number,
+        ) => {
+          if (ci === 3) cursor += bridgeSec;
+          const dur = clip.actualDurationSec ?? clip.duration ?? 6;
+          if (Array.isArray(clip.subtitles) && clip.subtitles.length > 0) {
+            for (const sub of clip.subtitles) {
+              const st = cursor + dur * sub.startRatio;
+              const ed = cursor + dur * sub.endRatio;
+              blocks.push(`${idx++}\n${fmtSrt(st)} --> ${fmtSrt(ed)}\n${sub.text}\n`);
+            }
+          } else if (clip.spokenLine) {
+            blocks.push(`${idx++}\n${fmtSrt(cursor)} --> ${fmtSrt(cursor + dur)}\n${clip.spokenLine}\n`);
+          }
+          cursor += dur;
+        },
+      );
+      writeFileSync(srtPath, blocks.join("\n"), "utf8");
+      console.log(`📝 外挂字幕 (H3 分屏): ${srtPath}`);
     }
 
     const comp = await selectComposition({

@@ -94,39 +94,17 @@ export const PopHumanCover: React.FC<PopHumanCoverProps> = ({ cover: rawCover, r
 
     if (is9x16) {
       return (
-        <AbsoluteFill style={{ backgroundColor: "#1A1512", fontFamily: SANS, overflow: "hidden" }}>
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              background: "radial-gradient(ellipse at 50% 24%, #4B3C30 0%, #261E18 52%, #110E0B 100%)",
-            }}
+        <AbsoluteFill style={{ backgroundColor: "#14110E", fontFamily: SANS, overflow: "hidden" }}>
+          <Img
+            src={staticFile(keyframe)}
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 24%" }}
           />
-          <div
-            style={{
-              position: "absolute",
-              left: 0,
-              right: 0,
-              top: 260,
-              height: 1160,
-              overflow: "hidden",
-              WebkitMaskImage:
-                "linear-gradient(to bottom, transparent 0%, black 12%, black 76%, transparent 100%)",
-              maskImage:
-                "linear-gradient(to bottom, transparent 0%, black 12%, black 76%, transparent 100%)",
-            }}
-          >
-            <Img
-              src={staticFile(keyframe)}
-              style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 22%" }}
-            />
-          </div>
           <div
             style={{
               position: "absolute",
               inset: 0,
               background:
-                "linear-gradient(180deg, rgba(14,11,9,0.22) 0%, rgba(14,11,9,0) 24%, rgba(14,11,9,0.06) 50%, rgba(12,9,7,0.78) 69%, rgba(10,8,6,0.95) 86%, rgba(10,8,6,0.98) 100%)",
+                "linear-gradient(180deg, rgba(14,11,9,0.14) 0%, rgba(14,11,9,0) 20%, rgba(14,11,9,0.04) 46%, rgba(12,9,7,0.72) 64%, rgba(10,8,6,0.92) 84%, rgba(10,8,6,0.96) 100%)",
             }}
           />
 

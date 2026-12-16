@@ -97,15 +97,17 @@ async function generateOne(job: ArtworkJob, publicDir: string) {
         request_id: reqId,
         model: "nano-banana-2.1",
         prompt: job.prompt,
-        aspect_ratio: job.aspect || "16:9",
+        capability: "gen",
+        expectation: { aspect_ratio: job.aspect || "16:9" },
       }),
     });
     const sub = (await subRes.json()) as {
+      status?: number;
       code?: number;
       msg?: string;
       data?: { task_id: string; status?: string; result_url?: string };
     };
-    if (sub.code !== 0 || !sub.data?.task_id) {
+    if (!sub.data?.task_id) {
       throw new Error(`提交生图失败(${job.file}): ${JSON.stringify(sub)}`);
     }
 
