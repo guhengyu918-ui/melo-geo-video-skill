@@ -62,5 +62,5 @@ cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 | `knowledge/accounts.json` | 动态真实账号与任意锁定元素档案库 |
 | `knowledge/melo-truth.json` | MELO 产品事实真值库（支持 30 天探鲜询问更新与随时口述自调） |
 | `knowledge/platform-policies.json` | 8 大平台防限流规则与 30 天技术刷新锚点 |
-| `knowledge/style-registry.json` | 12+ 视觉形态注册表（`visualCore` 与 `currentTestedPipeline` 解耦） |
+| `knowledge/style-registry.json` | 已验证标杆视觉形态注册表（`visualCore` 与 `currentTestedPipeline` 解耦） |
 | `scripts/` & `studio/src/` | 三圈热点雷达、配音/生图/视频流水线、Remotion 视频与封面渲染引擎 |
