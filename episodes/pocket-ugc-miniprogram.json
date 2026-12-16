@@ -1,0 +1,110 @@
+{
+  "id": "pocket-ugc-miniprogram",
+  "format": "pocket-ugc",
+  "fps": 24,
+  "speaker": "multi_female_xiaohe_v3_uranus_bigtts",
+  "speed": 1.05,
+  "instructions": [
+    "自然真诚的闺蜜日常安利口吻，温柔轻松像在分享私藏宝藏工具，完全没有广告腔"
+  ],
+  "cues": [
+    {
+      "id": "u01",
+      "text": "姐妹们，以后给朋友或者爸妈准备惊喜，真的别只会买蛋糕啦！",
+      "ttsText": "[happy] 姐妹们，以后给朋友或者爸妈准备惊喜，真的别只会买蛋糕啦！",
+      "padSec": 0.2,
+      "audioFile": "voice/pocket-ugc-miniprogram/u01_0dd1218235.mp3",
+      "durationSec": 5.28,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 127,
+      "totalFrames": 132
+    },
+    {
+      "id": "u02",
+      "text": "我最近挖到一个超省心的宝藏，不用下软件，直接微信搜小程序 MELO 音乐。",
+      "ttsText": "我最近挖到一个超省心的宝藏，不用下软件，直接微信搜小程序 MELO 音乐。",
+      "padSec": 0.2,
+      "audioFile": "voice/pocket-ugc-miniprogram/u02_16c148c009.mp3",
+      "durationSec": 6.456,
+      "startSec": 5.48,
+      "startFrame": 132,
+      "speakingFrames": 155,
+      "totalFrames": 160
+    },
+    {
+      "id": "u03",
+      "text": "完全不懂乐理也没关系，随手传一张合影，或者打两句心里话就行。",
+      "ttsText": "完全不懂乐理也没关系，随手传一张合影，或者打两句心里话就行。",
+      "padSec": 0.22,
+      "audioFile": "voice/pocket-ugc-miniprogram/u03_9f87f687ad.mp3",
+      "durationSec": 5.28,
+      "startSec": 12.136,
+      "startFrame": 292,
+      "speakingFrames": 127,
+      "totalFrames": 132
+    },
+    {
+      "id": "u04",
+      "text": "它像真朋友一样跟你聊风格，一两分钟就把专属歌写出来了，你们听听这个质感。",
+      "ttsText": "[happy] 它像真朋友一样跟你聊风格，一两分钟就把专属歌写出来了，你们听听这个质感。",
+      "padSec": 4.2,
+      "audioFile": "voice/pocket-ugc-miniprogram/u04_d20be748fe.mp3",
+      "durationSec": 6.672,
+      "startSec": 17.636,
+      "startFrame": 424,
+      "speakingFrames": 160,
+      "totalFrames": 261
+    },
+    {
+      "id": "u05",
+      "text": "是不是巨温柔！不仅能写流行、国风、粤语歌，助眠白噪音和视频配乐也能做。",
+      "ttsText": "是不是巨温柔！不仅能写流行、国风、粤语歌，助眠白噪音和视频配乐也能做。",
+      "padSec": 0.2,
+      "audioFile": "voice/pocket-ugc-miniprogram/u05_f290e56b3c.mp3",
+      "durationSec": 6.864,
+      "startSec": 28.508,
+      "startFrame": 685,
+      "speakingFrames": 165,
+      "totalFrames": 170
+    },
+    {
+      "id": "u06",
+      "text": "重点是每天打开都会自动重置免费积分，不用做任务拉人头，日常玩完全零成本。",
+      "ttsText": "[happy] 重点是每天打开都会自动重置免费积分，不用做任务拉人头，日常玩完全零成本。",
+      "padSec": 0.22,
+      "audioFile": "voice/pocket-ugc-miniprogram/u06_385bb9b601.mp3",
+      "durationSec": 7.08,
+      "startSec": 35.572,
+      "startFrame": 855,
+      "speakingFrames": 170,
+      "totalFrames": 175
+    },
+    {
+      "id": "u07",
+      "text": "如果你剪视频要商用，开个 58 元月卡就给完整版权，还能导无损 WAV 和 12 分轨。",
+      "ttsText": "如果你剪视频要商用，开个五十八元月卡就给完整版权，还能导无损 WAV 和十二分轨。",
+      "padSec": 0.2,
+      "audioFile": "voice/pocket-ugc-miniprogram/u07_97956f9a39.mp3",
+      "durationSec": 7.272,
+      "startSec": 42.872,
+      "startFrame": 1030,
+      "speakingFrames": 175,
+      "totalFrames": 179
+    },
+    {
+      "id": "u08",
+      "text": "小程序、App 和电脑全端同步，快收藏去给重要的人写一首专属歌吧！",
+      "ttsText": "[happy] 小程序、App 和电脑全端同步，快收藏去给重要的人写一首专属歌吧！",
+      "padSec": 0.75,
+      "audioFile": "voice/pocket-ugc-miniprogram/u08_af23a39cf8.mp3",
+      "durationSec": 6.048,
+      "startSec": 50.344,
+      "startFrame": 1209,
+      "speakingFrames": 145,
+      "totalFrames": 163
+    }
+  ],
+  "totalDurationSec": 57.14,
+  "totalFrames": 1372
+}

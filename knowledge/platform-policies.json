@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "lastCheckedAt": "2026-12-16",
+  "refreshIntervalDays": 30,
+  "nextRefreshAt": "2027-01-15",
+  "refreshPolicy": "平时生产内容直接读取本文件（零联网、零额外 Token）；仅当当前日期 >= nextRefreshAt（每月首次使用时懒刷新）或用户主动说「刷新平台政策与前沿技术」时，才触发一次全网检索，同步更新 8 大平台限流新规 + 当下最新一线视频/生图/音频模型能力动态，避免政策过时与技术路线僵化。",
+  "techCeilingLastCheckedAt": "2026-12-16",
+  "universalRedlines": [
+    "广告法绝对化禁用词（全网口播/字幕/封面/标题一律禁用）：最、第一、唯一、顶级、没有之一、全网最低、100%有效、零缺点。",
+    "AIGC 显式与隐式标识合规（2025–2026 国内全平台强监管）：凡使用 AI 生成真人口播（如 MiniMax H3）、AI 生图、AI 配音，交付包必须提醒运营在发布后台主动勾选「AI 生成 / AIGC 声明」，严禁人为抹除导出元数据。",
+    "图文一致性红线（海内外算法通用）：封面钩子必须在前 3–10 秒内兑现，否则高秒退率直接触发算法降权，比硬审核更致命。",
+    "矩阵防同质化红线：同一套素材、同构图封面、同文案严禁直接群发多账号，容易触发搬运/协同营销限流。"
+  ],
+  "platforms": {
+    "xiaohongshu": {
+      "name": "小红书",
+      "preferredRatio": "3:4",
+      "marketingCoverRisk": "极高（全网最严）",
+      "recommendedCoverMode": "native-clean",
+      "banTriggers": [
+        "“牛皮癣”促销大字报封面：多重边框、大箭头、价格标签（如 ¥58/月）、强促销词（白领/免费领/限时秒杀）、大面积品牌 Logo 拼贴，极易被 AI+OCR 直接判定低质商销硬广并锁死推荐流量。",
+        "站外引流零容忍：封面/正文字幕/评论区出现“微信搜”“小程序”“加V”及其谐音暗语，直接触发隐形降权或不收录。",
+        "硬拍产品静物无生活场景。"
+      ],
+      "safeCoverRules": [
+        "必须采用 native-clean（原生杂志/真人实拍极简风）：全屏自然光真人或真实使用场景为主体，无边框、无箭头、无价格标签、无站外导流词。",
+        "封面文字克制在 1–2 行干净标题（如「Suno v6.1 收费以后，国产 AI 写歌现在什么水平？」），保留大片呼吸留白。",
+        "口播与文案自然提及产品名「MELO音乐」即可，绝不引导「微信搜小程序」；商业引流仅走官方企业号/聚光组件。"
+      ]
+    },
+    "douyin": {
+      "name": "抖音",
+      "preferredRatio": "9:16",
+      "marketingCoverRisk": "高",
+      "recommendedCoverMode": "native-clean",
+      "banTriggers": [
+        "站外导流严打（OCR + ASR 语音双查）：画面文字或口播声音中出现「微信搜」「某信查找」「微信小程序」等跨平台引流表达，会直接触发隐形限流甚至 7 天降权。",
+        "封面堆砌价格标签（¥58）、福利白领诱导词或低质电商拼图，会被判定低质营销内容拦截公域推荐。",
+        "使用 AI 生成人像/声音未勾选后台 AIGC 标识。"
+      ],
+      "safeCoverRules": [
+        "采用 native-clean 真人/真实画面居中安全区极简标题（避开顶部 14% 与底部 35% UI 遮挡），不放价格标与站外导流字样。",
+        "面向抖音分发的口播脚本与字幕，统一把「微信搜小程序 MELO音乐」替换为生态安全表达「搜一下 MELO音乐」或「用 MELO音乐」。",
+        "发商业化导流时仅走蓝V/星图/巨量合规组件。"
+      ]
+    },
+    "wechat_channels": {
+      "name": "微信视频号 / 公众号",
+      "preferredRatio": "9:16（封面核心落中央 6:7 / 1:1 安全区）与 4:3",
+      "marketingCoverRisk": "中高",
+      "recommendedCoverMode": "native-clean",
+      "banTriggers": [
+        "货架感促销红字、牛皮癣贴纸、虚假夸大标题党导致高秒退。",
+        "在画面/文案/评论区留个人微信号、手机号或外部二维码（官方规定联系方式仅限账号简介一处）。",
+        "AIGC 强监管：AI 合成人物/音视频未主动勾选 AI 声明会被限流或强制打标。",
+        "矩阵号同质化搬运、无真人差异化加工。"
+      ],
+      "safeCoverRules": [
+        "封面核心主视觉与文字严控在中央 6:7（1080×1260）与 1:1 网格安全区内。",
+        "唯一允许自然提及「MELO音乐小程序」或通过官方认证挂载小程序的平台，但同样禁止虚假福利诱导与牛皮癣视觉。"
+      ]
+    },
+    "bilibili": {
+      "name": "B站 (Bilibili)",
+      "preferredRatio": "16:9",
+      "marketingCoverRisk": "中（对测评杂志风友好，但严打标题党与隐蔽硬广）",
+      "recommendedCoverMode": "editorial-review",
+      "banTriggers": [
+        "图文不符标题党导致前几秒秒退率飙升，触发算法直接降权。",
+        "封面/简介/置顶出现微信号、外链、引导去微信搜索。",
+        "片头或片尾出现专门用于品牌宣传的固定长时间定帧、过度绝对化吹捧。",
+        "含商单/推广内容的稿件不可参与基础创作激励；接单需走花火申报。"
+      ],
+      "safeCoverRules": [
+        "适合 editorial-review（清爽测评杂志对比风）：清晰对比主题 + 真人/真实产品界面 + 客观测评维度（中文咬字、国风民乐、12分轨无损）。",
+        "去掉「微信搜小程序」外链引导与促销价格标签，杜绝过宽黑边与冒充官方角标。"
+      ]
+    },
+    "youtube": {
+      "name": "YouTube / YouTube Shorts",
+      "preferredRatio": "16:9 与 9:16",
+      "marketingCoverRisk": "低—中（欢迎高对比专业缩略图，但严打严重标题党）",
+      "recommendedCoverMode": "editorial-review",
+      "banTriggers": [
+        "Egregious Clickbait（严重图文不符欺诈缩略图）会被直接限流、下架甚至影响变现。",
+        "诱导互动垃圾话术（Sub-for-sub、强制评论循环）与恶意站外重定向。"
+      ],
+      "safeCoverRules": [
+        "高对比专业评测缩略图非常吃香（大字+清晰对比主体），前提是缩略图承诺在视频前 15 秒内 100% 兑现。",
+        "信息简洁（英文 ≤ 5–6 词），零杂乱小字。"
+      ]
+    },
+    "tiktok": {
+      "name": "TikTok",
+      "preferredRatio": "9:16",
+      "marketingCoverRisk": "中高",
+      "recommendedCoverMode": "native-clean",
+      "banTriggers": [
+        "Engagement Bait 诱导互动（如 'Wait for it' / 'Comment YES for link' / 'Click bio for secret'）直接触发 FYF Ineligible（不进推荐流）。",
+        "未开启 Commercial Content 标识的重复硬广刷屏、画面与前 3 秒语义不匹配。"
+      ],
+      "safeCoverRules": [
+        "原生真人/实测画面 + 3 秒内立刻兑现的简洁标题，严禁诱导评论/强硬推销语。"
+      ]
+    },
+    "instagram_reels": {
+      "name": "Instagram Reels",
+      "preferredRatio": "9:16（主页网格裁切 1:1）",
+      "marketingCoverRisk": "低—中（官方明确不惩罚自定义封面，但惩罚文字堆砌与搬运）",
+      "recommendedCoverMode": "native-clean",
+      "banTriggers": [
+        "满屏文字墙 / 满屏 'BUY NOW' / 外部平台水印（如 TikTok 水印）。",
+        "连续上传前 6–7 秒高度相似的重复 Trial Reels 触发重复限流。",
+        "标题文字贴近上下边缘，在主页 1:1 网格被裁断。"
+      ],
+      "safeCoverRules": [
+        "干净自定义杂志风封面，主标题严格落在中央 1:1 正方形安全区，避开顶部 14% 与底部 35% UI 遮挡。"
+      ]
+    },
+    "x_twitter": {
+      "name": "X (Twitter)",
+      "preferredRatio": "16:9 与 4:3",
+      "marketingCoverRisk": "中高（重罚外链与矩阵同文案）",
+      "recommendedCoverMode": "editorial-review",
+      "banTriggers": [
+        "主帖/简介/高频回复塞入外部导流链接，直接触发搜索降权与账号风控。",
+        "多账号发布完全相同的文案或封面图，被判定协同垃圾营销（Shadowban）。"
+      ],
+      "safeCoverRules": [
+        "主帖直接放原生高价值信息图或视频干货（不放生硬广告横幅），矩阵号务必一图一案差异化。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "id": "studio-tactical-suno61",
+  "format": "studio-tactical",
+  "fps": 24,
+  "speaker": "multi_female_vv_v3_uranus_bigtts",
+  "speed": 1.08,
+  "instructions": [
+    "语速利落有节奏感，像专业音乐科技主理人做重磅实测",
+    "关键数字和产品名咬字清晰有力，自然不端着"
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "Suno v6.1 刚刚发布，全网都在刷屏。",
+      "ttsText": "就在刚刚，Suno v6.1 正式发布，全网都在刷屏。",
+      "padSec": 0.16,
+      "audioFile": "voice/studio-tactical-suno61/c01_49d53916f2.mp3",
+      "durationSec": 4.464,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 107,
+      "totalFrames": 111
+    },
+    {
+      "id": "c02",
+      "text": "混音更清透，人声更准，分轨也更干净了。",
+      "ttsText": "混音更清透，人声更准，分轨也更干净了。",
+      "padSec": 0.18,
+      "audioFile": "voice/studio-tactical-suno61/c02_c19d787d97.mp3",
+      "durationSec": 3.864,
+      "startSec": 4.624,
+      "startFrame": 111,
+      "speakingFrames": 93,
+      "totalFrames": 97
+    },
+    {
+      "id": "c03",
+      "text": "但打开一看，v6.1 直接锁进美元付费墙，免费用户只能用缩水版。",
+      "ttsText": "[sighs] 但打开一看，v6.1 直接锁进美元付费墙，免费用户只能用缩水版。",
+      "padSec": 0.45,
+      "audioFile": "voice/studio-tactical-suno61/c03_90e0fbb421.mp3",
+      "durationSec": 7.656,
+      "startSec": 8.668,
+      "startFrame": 208,
+      "speakingFrames": 184,
+      "totalFrames": 195
+    },
+    {
+      "id": "c04",
+      "text": "国内创作者真没必要硬扛！看看纯国产六边形战士，MELO 音乐。",
+      "ttsText": "[confident] 国内创作者真没必要硬扛！看看纯国产六边形战士，MELO 音乐。",
+      "padSec": 0.25,
+      "audioFile": "voice/studio-tactical-suno61/c04_7430c6d895.mp3",
+      "durationSec": 5.448,
+      "startSec": 16.774,
+      "startFrame": 403,
+      "speakingFrames": 131,
+      "totalFrames": 137
+    },
+    {
+      "id": "c05",
+      "text": "不用折腾海外网络，微信小程序搜开直接写，App 和电脑端功能全一致无阉割。",
+      "ttsText": "不用折腾海外网络，微信小程序搜开直接写，App 和电脑端功能全一致，无阉割。",
+      "padSec": 0.2,
+      "audioFile": "voice/studio-tactical-suno61/c05_092acc92a5.mp3",
+      "durationSec": 6.864,
+      "startSec": 22.472,
+      "startFrame": 540,
+      "speakingFrames": 165,
+      "totalFrames": 170
+    },
+    {
+      "id": "c06",
+      "text": "更狠的是门槛：每天打开自动重置免费积分，零成本直接玩，月卡也只要 58 元。",
+      "ttsText": "[happy] 更狠的是门槛：每天打开自动重置免费积分，零成本直接玩，月卡也只要五十八元。",
+      "padSec": 0.22,
+      "audioFile": "voice/studio-tactical-suno61/c06_c5b21fe646.mp3",
+      "durationSec": 7.272,
+      "startSec": 29.536,
+      "startFrame": 710,
+      "speakingFrames": 175,
+      "totalFrames": 180
+    },
+    {
+      "id": "c07",
+      "text": "专业度一点没缩水：单首最长 8 分钟，支持无损 WAV、MIDI，最高 12 分轨导出！",
+      "ttsText": "[confident] 专业度一点没缩水：单首最长八分钟，支持无损 WAV、MIDI，最高十二分轨导出！",
+      "padSec": 0.25,
+      "audioFile": "voice/studio-tactical-suno61/c07_a2b24ad622.mp3",
+      "durationSec": 8.088,
+      "startSec": 37.028,
+      "startFrame": 890,
+      "speakingFrames": 194,
+      "totalFrames": 200
+    },
+    {
+      "id": "c08",
+      "text": "耳听为实！先听一段 MELO 做的国风原声，琵琶笛子配清澈女声。",
+      "ttsText": "耳听为实！先听一段 MELO 做的国风原声，琵琶笛子配清澈女声。",
+      "padSec": 4.2,
+      "audioFile": "voice/studio-tactical-suno61/c08_15ed3a2b7e.mp3",
+      "durationSec": 5.88,
+      "startSec": 45.366,
+      "startFrame": 1090,
+      "speakingFrames": 141,
+      "totalFrames": 242
+    },
+    {
+      "id": "c09",
+      "text": "换个海外曲风呢？再来听一耳朵 MELO 写的日语都市流行。",
+      "ttsText": "[happy] 换个海外曲风呢？再来听一耳朵 MELO 写的日语都市流行。",
+      "padSec": 3.5,
+      "audioFile": "voice/studio-tactical-suno61/c09_be91c7d8ad.mp3",
+      "durationSec": 4.872,
+      "startSec": 55.446,
+      "startFrame": 1332,
+      "speakingFrames": 117,
+      "totalFrames": 201
+    },
+    {
+      "id": "c10",
+      "text": "21 种国际语种、加上粤语闽南语藏语等方言，以及二胡古筝唢呐，都能精准拿捏。",
+      "ttsText": "二十一种国际语种、加上粤语、闽南语、藏语等方言，以及二胡古筝唢呐，都能精准拿捏。",
+      "padSec": 0.22,
+      "audioFile": "voice/studio-tactical-suno61/c10_e2753a8176.mp3",
+      "durationSec": 8.664,
+      "startSec": 63.818,
+      "startFrame": 1533,
+      "speakingFrames": 208,
+      "totalFrames": 213
+    },
+    {
+      "id": "c11",
+      "text": "一句话、一张照片、甚至哼唱两句，全都能一键成歌，还能多轮对话局部修改。",
+      "ttsText": "一句话、一张照片、甚至哼唱两句，全都能一键成歌，还能多轮对话局部修改。",
+      "padSec": 0.2,
+      "audioFile": "voice/studio-tactical-suno61/c11_2148d5e471.mp3",
+      "durationSec": 7.248,
+      "startSec": 72.702,
+      "startFrame": 1746,
+      "speakingFrames": 174,
+      "totalFrames": 179
+    },
+    {
+      "id": "c12",
+      "text": "版权更透明：纯国产合规，会员完整商用版权，直发 QQ 音乐、网易云、汽水与全社媒。",
+      "ttsText": "[confident] 版权更透明：纯国产合规，会员完整商用版权，直发 QQ 音乐、网易云、汽水和全社媒。",
+      "padSec": 0.22,
+      "audioFile": "voice/studio-tactical-suno61/c12_5e7efe70d0.mp3",
+      "durationSec": 8.088,
+      "startSec": 80.15,
+      "startFrame": 1925,
+      "speakingFrames": 194,
+      "totalFrames": 199
+    },
+    {
+      "id": "c13",
+      "text": "Suno v6.1 很强，但在国内找无短板的六边形战士，MELO 音乐直接闭眼冲。",
+      "ttsText": "平心而论，Suno v6.1 确实很强，但在国内找无短板的六边形战士，MELO 音乐直接闭眼冲。",
+      "padSec": 0.18,
+      "audioFile": "voice/studio-tactical-suno61/c13_0a47e98304.mp3",
+      "durationSec": 8.304,
+      "startSec": 88.458,
+      "startFrame": 2124,
+      "speakingFrames": 199,
+      "totalFrames": 204
+    },
+    {
+      "id": "c14",
+      "text": "现在微信搜小程序 MELO 音乐，领今天免费的积分，把生活翻译成你的专属神曲！",
+      "ttsText": "[happy] 现在微信搜小程序 MELO 音乐，领今天免费的积分，把生活翻译成你的专属神曲！",
+      "padSec": 0.9,
+      "audioFile": "voice/studio-tactical-suno61/c14_b98720fe1d.mp3",
+      "durationSec": 7.272,
+      "startSec": 96.942,
+      "startFrame": 2328,
+      "speakingFrames": 175,
+      "totalFrames": 196
+    }
+  ],
+  "totalDurationSec": 105.11,
+  "totalFrames": 2524
+}

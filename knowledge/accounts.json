@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "description": "账号一致性档案库（默认清空不硬塞预设）。使用时直接选已建好的真实账号，或一键新增账号；支持把任何想长期保持一致的元素（出镜人/IP角色、声线、场景环境、画风形态、定制封面审美、片头口头禅、BGM 曲风等）绑定到该账号下，锁定后每期自动沿用，除非用户明确提出修改。",
+  "accounts": [],
+  "_reusableStarterAssets": {
+    "note": "如团队想直接复用本仓库已跑通的真人/官方资产，新建账号时可一键引用，无需重新生图或克隆声线。",
+    "demoFemalePresenter": {
+      "presenterLocalFile": "h3/h3-split-suno61/presenter_keyframe.jpg",
+      "presenterCutoutFile": "h3/h3-split-suno61/presenter_cutout.png",
+      "voiceRefLocalFile": "h3/h3-split-suno61/voice_ref.mp3"
+    },
+    "officialSiameseCat": {
+      "onlyForOfficialAccount": true,
+      "turnaroundFile": "assets/brand/melo-siamese-turnaround-hd.jpg",
+      "frontCutoutFile": "brand/cat-front-cutout.png"
+    }
+  },
+  "_accountSchemaTemplate": {
+    "id": "账号英文简写（如 xhs-music-01）",
+    "name": "账号日常叫法（如 小红书音乐日常号）",
+    "isOfficialBrandAccount": false,
+    "region": "cn | global",
+    "platforms": ["小红书", "抖音", "视频号", "B站", "YouTube", "TikTok", "Instagram", "X"],
+    "lockedElements": {
+      "visualStyleId": "固定主打形态 ID（来自 knowledge/style-registry.json 或新沉淀形态，留空则每次自由选）",
+      "defaultAspect": "9:16 | 16:9 | 3:4",
+      "characterOrHost": {
+        "description": "任意想固定的人物/虚拟角色/IP描述（如 24岁戴圆框眼镜女生 / 官方暹罗猫 / 无出镜）",
+        "keyframeLocalFile": "本地参考图路径（可选）",
+        "keyframeRemoteUrl": "公网参考图 URL（供视频生成复用，可选）",
+        "cutoutLocalFile": "抠图路径（供封面复用，可选）"
+      },
+      "voice": {
+        "description": "声线气质描述（如 温柔松弛女声 / 理性克制男声）",
+        "ttsSpeaker": "配音音色 ID（可选）",
+        "voiceRefRemoteUrl": "纯干声公网参考 URL（可选）"
+      },
+      "sceneOrSetting": "固定拍摄场景或画面世界观（如 暖木桌面+台灯光斑 / 奶油点阵无限画布 / 深夜黑胶室，可选）",
+      "coverStyle": {
+        "aestheticDirection": "与该账号视频风格匹配的封面审美方向（不限固定模板：如 35mm自然光杂志风 / 复古黑胶唱片封套 / 复古像素卡带 / 暖纸手账测评 / 清爽人物对比等）",
+        "customPreferences": "记录用户口述的任意封面微调偏好（如 字号大小、主色调、构图习惯、字体气质、人物占比等），绑定后长期沿用除非用户再次要求修改",
+        "complianceGuard": "自动叠加目标平台防限流底线（去牛皮癣、去站外引流、避安全区）"
+      },
+      "musicOrBgmVibe": "固定配乐气质（如 轻快 Neo-Soul / MELO 实曲原声 / 8-bit 复古，可选）",
+      "customLocks": [
+        "支持运营填写任意其他想锁定的元素：固定开场白、固定片尾落版、固定字幕风格、固定手持道具、固定主色调等"
+      ]
+    },
+    "notes": "补充运营习惯或避坑备注"
+  }
+}

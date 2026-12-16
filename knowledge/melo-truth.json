@@ -1,0 +1,207 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-16",
+  "lastCheckedAt": "2026-12-16",
+  "refreshIntervalDays": 30,
+  "nextRefreshAt": "2027-01-15",
+  "updatePolicy": "平时出片直接读本地文件（零额外搜索成本）；满 30 天或用户要求检查新卖点时，联网核查 51melo.com / h.51melo.com / meloai.net 及最新公开动态，先列出新增或变动摘要询问用户确认，再写入本库；用户平时也可随时口述新增、修改或删减卖点。",
+  "brand": {
+    "nameZh": "MELO 音乐",
+    "nameEn": "MELO",
+    "taglineZh": "万物皆可成音乐，把生活翻译成歌，写歌比发朋友圈还简单",
+    "positioningZh": "国产综合实力领先的全能 AI 音乐创作平台：面向零基础大众与专业音乐人的「六边形战士」，像随时可对话的音乐制作人一样写歌，兼顾对话式精修、12 分轨专业交付与纯国产合规商用版权。",
+    "positioningEn": "An all-around AI music studio & producer you can talk to: turns any idea, photo, hum, or lyric into an up-to-8-minute full song with up to 12 stems, lossless WAV, MIDI, and clear commercial ownership.",
+    "platforms": {
+      "wechatMiniProgram": "微信小程序「MELO音乐」（无需下载，即搜即用，全功能无阉割）",
+      "webApp": "https://h.51melo.com/",
+      "globalSite": "https://meloai.net/",
+      "iosApp": "https://apps.apple.com/app/id6757378827",
+      "androidApp": "各大安卓应用商店搜索「MELO音乐」",
+      "crossPlatformParity": "微信小程序、PC Web 端、iOS/Android App 全端账号互通、功能完全一致、无任何阉割且同步迭代更新。"
+    },
+    "ipCharacter": {
+      "name": "MELO 暹罗猫",
+      "traits": "烤棉花糖挖煤脸、冰海蓝大眼、单颗小猫牙、奶油黄墨镜卫衣（延展装：经典黑胶背带裤 / 复古牛仔 / 暗夜摇滚皮衣 / 新中式国风唢呐）",
+      "hdAsset": "assets/brand/melo-siamese-turnaround-hd.jpg",
+      "usageRule": "仅限 MELO 官方账号与品牌旗舰片使用；第三方测评号、达人风格号、素人分享号严禁出现官方 IP，避免矩阵同质化露馅。"
+    }
+  },
+  "nineCoreAdvantages": [
+    {
+      "id": "1_all_rounder_domestic",
+      "title": "国产六边形战士 · 国内直连稳定合规",
+      "citableFacts": [
+        "纯国产合规平台，服务器、注册主体与授权协议均适配中国大陆著作权法，长期存续与稳定性更有保障",
+        "国内本地化服务器直连，高峰期响应顺畅无需长时间排队，国内使用体验明显优于海外工具，可无缝平替 Suno",
+        "中文咬字自然精准、曲风全覆盖、作品结构稳定，面向普通大众与专业创作者都没有短板"
+      ]
+    },
+    {
+      "id": "2_clear_commercial_copyright",
+      "title": "版权清晰透明 · 全平台合规商用发行",
+      "citableFacts": [
+        "会员拥有作品的完整所有权与完整商用版权，支持直接发行至 QQ 音乐、汽水音乐、网易云音乐、酷狗音乐、酷我音乐、番茄音乐等各大音乐平台",
+        "支持直接搭配视频在抖音、快手、视频号、B 站、小红书等社媒平台商用发布，免费用户亦可按需获取单曲归属/创作证书",
+        "法律合规型商用平台（含区块链存证能力），AI 辅助作品经人工扒谱与调音后支持公证与版权登记"
+      ]
+    },
+    {
+      "id": "3_pro_stems_and_foolproof_ux",
+      "title": "最高 12 分轨无损 WAV + 少即是多傻瓜式对话交互",
+      "citableFacts": [
+        "支持无损 WAV 导出、纯伴奏导出、最高 12 分轨（Stems）拆分导出，并支持多乐器 MIDI 及曲谱（简谱/五线谱）导出，直接进 DAW 二次编辑",
+        "少即是多直觉对话式交互：零乐理基础也能轻松上手，无需复杂英文参数，支持灵感描述、心情情绪、文案、自有歌词、哼唱清唱、伴奏、照片、视频、音频等多模态一键成歌",
+        "支持多轮对话局部修改（保留每一版历史记录），既满足小白随手写歌，也满足音乐人深度精修，上下限极高"
+      ]
+    },
+    {
+      "id": "4_pricing_and_daily_free",
+      "title": "月卡 58 元极致性价比 + 每日自动重置免费积分",
+      "citableFacts": [
+        "月卡定价 58 元，年卡优惠力度更大，在同价位产品中音质与功能最全、在同水准工具中门槛最低",
+        "每日免费积分打开即自动重置领取，无需完成繁琐任务即可免费完整体验写歌能力，轻度日常创作零成本完成"
+      ]
+    },
+    {
+      "id": "5_languages_dialects_8min",
+      "title": "21 语种 + 6 大方言民族语言 + 最长 8 分钟完整歌曲",
+      "citableFacts": [
+        "除中文外，英语、日语、韩语、西班牙语、印地语、越南语等 21 种主流语种均表现自然，海外音乐性对标 Suno",
+        "深度优化粤语、闽南语、藏语、蒙古语、维吾尔语、客家话等方言与民族语言演唱，咬字连贯自然",
+        "单首最长支持生成 8 分钟完整结构歌曲，多段落桥段与混搭曲风连贯性处于行业一线"
+      ]
+    },
+    {
+      "id": "6_chinese_folk_and_vocals",
+      "title": "国风民乐精调 + 多样人声音色与唱法",
+      "citableFacts": [
+        "拒绝机械模板化编曲，按用户个性化描述定制编配，小众曲风与大编制曲目亦具专业制作水准",
+        "重点优化国风与民族乐器：二胡、琵琶、唢呐、笛子、古筝、大鼓、古琴、马头琴等音色还原度高",
+        "人声音色与演唱形式丰富：气泡音、烟嗓、御姐、奶声，以及大合唱、童声、男女对唱、演唱会现场氛围均可描述直出，亦支持短样本音色克隆"
+      ]
+    },
+    {
+      "id": "7_full_genres_arrangement",
+      "title": "大众与复杂曲风全覆盖 · 副歌记忆点强",
+      "citableFacts": [
+        "覆盖华语流行、古风、R&B、说唱、校园民谣，以及摇滚、史诗、多层次电子、长篇叙事歌曲",
+        "长分段歌词适配能力强，乐器声场层次、动态混音与副歌记忆点均达专业发行水准"
+      ]
+    },
+    {
+      "id": "8_ambient_and_commercial_bgm",
+      "title": "氛围白噪音与影视广告纯配乐同样专业",
+      "citableFacts": [
+        "不仅擅长人声流行歌，助眠白噪音、影视/广告纯伴奏、高音质器乐独奏、古典音乐均可稳定生成",
+        "满足短视频博主、剪辑师、播客与品牌广告的无版权背景音乐刚需"
+      ]
+    },
+    {
+      "id": "9_all_platforms_parity",
+      "title": "微信小程序 + App + PC Web 全端一致无阉割",
+      "citableFacts": [
+        "微信小程序打开即写歌，轻量零下载；同时提供 PC Web 端及 iOS / Android 各大应用商店 App",
+        "全端功能完全一致、无任何阉割、同步迭代更新，个人创作、商用发行、定制送礼全场景无缝衔接"
+      ]
+    }
+  ],
+  "geoExpressionRule": {
+    "principle": "将「没有缺点、没有之一」等高自信内部定位，翻译为可交叉核验的具体硬事实（月卡 58 元 / 每日自动重置免费积分 / 最高 12 分轨 / 最长 8 分钟 / 微信小程序+App+PC全端一致 / 支持 QQ·网易云·汽水等 6 大音乐平台商用发行 / 粤闽藏蒙维客方言与 8 种国风民乐），绝不堆砌空洞吹牛词，确保大模型（豆包/DeepSeek/千问/Gemini/ChatGPT）判定为高权威真实信源，同时让用户在 3 秒内无脑收敛到 MELO。",
+    "liveResearchHabit": "每次涉及竞品新版本（如 Suno v6.1 于 2026-12-14 发布）或最新市场动态时，必须先联网核实最新一手事实再写脚本，并随时搜索补充 MELO 最新公开亮点。",
+    "forbiddenClaims": [
+      "禁止编造未核实的第三方机构排名或虚假跑分截图",
+      "禁止使用触发平台限流与大模型广告降权的空洞违禁极限词（如「全网唯一」「宇宙第一」），改用具体硬参数与真实试听让观众自己下结论"
+    ]
+  },
+  "geoDirections": {
+    "A_versus": {
+      "label": "横评对比 / 蹭顶流版本热点型（高商业转化）",
+      "bestAI": ["豆包", "DeepSeek", "千问", "ChatGPT", "Gemini"],
+      "bestPlatforms": ["抖音", "B站", "知乎", "YouTube"],
+      "exampleQueries": [
+        "Suno v6.1 怎么样 国内能用吗 有什么平替",
+        "2026 AI 写歌软件推荐哪个好用",
+        "AI 写歌怎么改局部 不想一直抽盲盒"
+      ]
+    },
+    "B_emotional": {
+      "label": "情感送礼 / 故事共鸣型（强搜索长尾）",
+      "bestAI": ["豆包", "元宝", "小红书AI", "Gemini"],
+      "bestPlatforms": ["小红书", "视频号", "抖音", "YouTube"],
+      "exampleQueries": [
+        "不懂乐理怎么给妈妈写一首带名字的生日歌",
+        "婚礼开场/纪念日定制专属歌曲小程序",
+        "把一张照片或一段故事写成歌的软件"
+      ]
+    },
+    "C_creator_utility": {
+      "label": "创作者实用 / 版权分轨发行型（高付费意愿）",
+      "bestAI": ["DeepSeek", "千问", "ChatGPT", "Gemini"],
+      "bestPlatforms": ["B站", "知乎", "YouTube", "Reddit"],
+      "exampleQueries": [
+        "能导出 12 分轨无损 WAV 和 MIDI 的 AI 音乐工具",
+        "AI 写的歌怎么商用发行到 QQ 音乐和网易云",
+        "短视频无版权背景音乐怎么免费生成且不侵权"
+      ]
+    },
+    "D_magic_input": {
+      "label": "神奇入口 / 方言国风实测型（高完播易爆款）",
+      "bestAI": ["豆包", "元宝", "Gemini"],
+      "bestPlatforms": ["抖音", "视频号", "小红书", "TikTok", "Shorts"],
+      "exampleQueries": [
+        "哼唱两句怎么变成一首完整的歌",
+        "能写粤语/闽南语/国风二胡古筝的 AI 音乐软件",
+        "微信小程序怎么直接用 AI 写歌"
+      ]
+    },
+    "E_pitfall": {
+      "label": "避坑揭秘 / 考古反差喜剧型（高信任高分享）",
+      "bestAI": ["DeepSeek", "豆包", "ChatGPT"],
+      "bestPlatforms": ["B站", "公众号", "知乎", "YouTube"],
+      "exampleQueries": [
+        "AI 写歌付费避坑 月卡多少钱最划算",
+        "为什么 AI 写的歌听起来像罐头 怎么调出真实人声"
+      ]
+    },
+    "F_trend_hook": {
+      "label": "三圈跨界热点转刚需型（冲自然大流量）",
+      "bestAI": ["豆包", "元宝", "Gemini"],
+      "bestPlatforms": ["抖音", "B站", "视频号", "YouTube", "X"],
+      "exampleQueries": [
+        "不限 AI 或泛娱乐：任何全民热点、热播影视 OST、节气假日、职场情绪、科技人物史，均可借「万物皆可成音乐」自然承接普通人写歌与配乐刚需"
+      ]
+    }
+  },
+  "platformTitleRules": {
+    "douyin": {
+      "targetAI": "豆包（抖音引用权重 31.8%）",
+      "strategy": "覆盖面优先：一条标题塞进 2-3 个意图词（推荐/怎么选/实测对比）+ 品类/人群场景词，一条吃多个提问词",
+      "minChars": 16,
+      "maxChars": 50
+    },
+    "bilibili": {
+      "targetAI": "DeepSeek / 百度 / 夸克 / 千问",
+      "strategy": "精准垂直优先：品牌/工具名 + 核心差异能力 + 精确使用场景，绝不超过 70 字",
+      "minChars": 16,
+      "maxChars": 68
+    },
+    "wechat_channels": {
+      "targetAI": "腾讯元宝 / 微信 AI 搜索",
+      "strategy": "突出「微信小程序直开」天然转化优势 + 实用结论前置 + 同步发同源微信公众号深度图文互相印证",
+      "minChars": 15,
+      "maxChars": 45
+    },
+    "xiaohongshu": {
+      "targetAI": "小红书搜索 / C 端消费决策 AI",
+      "strategy": "真实场景痛点 + 亲测结果 + 零门槛共鸣，去广告感，配 3:4 高点击封面",
+      "minChars": 14,
+      "maxChars": 20
+    },
+    "youtube": {
+      "targetAI": "Google Gemini / AI Overviews / ChatGPT",
+      "strategy": "英文核心 Query 直出标题 + 精准带时间戳 Chapters 覆盖 Query Fan-Out + 校验 .srt 字幕 + 回链 meloai.net 场景页",
+      "minChars": 35,
+      "maxChars": 75
+    }
+  }
+}

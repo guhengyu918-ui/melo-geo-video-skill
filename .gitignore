@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+outputs/
+studio/public/voice/
+studio/public/sfx/*.wav
+studio/public/h3/*/*.mp4
+studio/public/h3/*/*.mp3
+*.log
+.DS_Store
+studio/out/

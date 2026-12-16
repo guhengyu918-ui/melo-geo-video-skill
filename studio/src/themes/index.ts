@@ -1,0 +1,256 @@
+import type { ThemeId, ThemeSpec } from "../types";
+
+/**
+ * 5 套高审美、完全去同质化的账号视觉皮肤 + 声线配置：
+ * - paper-lab:     暖纸白板·硬核测评号（最接近「数字黑魔法」质感，禁用官方 IP）
+ * - melo-official: 暹罗猫官方剧场·品牌主号（使用官方暹罗猫 IP 与品牌薰衣草紫/奶油黄）
+ * - dark-studio:   暗黑编曲台·音乐人/科技创作者号（DAW 质感，极适合 B 站 & 海外 YouTube）
+ * - editorial-pop: 复古波普杂志·强节奏信息流/投流素材（前 3 秒视觉冲击拉满）
+ * - diary-note:    暖调手账·素人真实体验分享号（适合小红书/视频号情感送礼场景）
+ */
+export const THEMES: Record<ThemeId, ThemeSpec> = {
+  "paper-lab": {
+    id: "paper-lab",
+    label: "暖纸白板 · 硬核测评室",
+    accountType: "第三方中立测评号 / 科技工具博主（无官方 IP）",
+    allowOfficialMascot: false,
+    voice: {
+      speaker: "multi_male_taocheng_v3_uranus_bigtts",
+      speed: 1.03,
+      instructions: [
+        "Speak like a thoughtful, down-to-earth tech reviewer chatting with a smart friend at a whiteboard.",
+        "Calm, clear, slightly wry and candid tone. Natural conversational pacing with brief pauses before key conclusions.",
+        "Never sound like a hyperactive commercial announcer or robotic news anchor.",
+      ],
+    },
+    palette: {
+      bg: "#F4EFE4",
+      bgSecondary: "#EAE2D0",
+      surface: "#FFFDF8",
+      ink: "#1E2228",
+      muted: "#5D646E",
+      accent: "#C84B31",
+      accentSoft: "#F6DFD8",
+      positive: "#1D8F6E",
+      negative: "#C94444",
+      highlight: "#F4CE52",
+      border: "#262B33",
+      subtitleBg: "rgba(24, 27, 32, 0.90)",
+      subtitleText: "#FAF8F3",
+      tapeColor: "rgba(235, 198, 108, 0.72)",
+    },
+    typography: {
+      handFont: '"GeoHandBrush", "Kaiti SC", "STKaiti", "PingFang SC", serif',
+      sansFont: '"PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif',
+      monoFont: '"SF Mono", Menlo, monospace',
+    },
+    visualStyle: {
+      paperGrainOpacity: 0.055,
+      gridStyle: "dots",
+      roughness: 1.35,
+      strokeWidth: 2.2,
+      borderRadius: 10,
+      hardShadow: false,
+      subtitleStyle: "dark-pill",
+      avatarStyle: "lab-stick",
+    },
+    sfxVolume: 0.42,
+    bgmVolume: 0.085,
+  },
+
+  "melo-official": {
+    id: "melo-official",
+    label: "暹罗猫剧场 · 官方主号",
+    accountType: "MELO 官方账号 / 品牌栏目（含暹罗猫官方 IP）",
+    allowOfficialMascot: true,
+    voice: {
+      speaker: "multi_female_vv_v3_uranus_bigtts",
+      speed: 1.02,
+      instructions: [
+        "Warm, witty, friendly creative producer explaining how to make a personal song.",
+        "Relaxed, bright, natural Mandarin with gentle humor and zero hard-sell tone.",
+      ],
+    },
+    palette: {
+      bg: "#F8F5FF",
+      bgSecondary: "#EFE9FF",
+      surface: "#FFFFFF",
+      ink: "#231F36",
+      muted: "#676085",
+      accent: "#7255F6",
+      accentSoft: "#EAE3FF",
+      positive: "#1F9D78",
+      negative: "#DF5668",
+      highlight: "#F8CF54",
+      border: "#342A5E",
+      subtitleBg: "rgba(35, 31, 54, 0.92)",
+      subtitleText: "#FFFFFF",
+      tapeColor: "rgba(248, 207, 84, 0.78)",
+    },
+    typography: {
+      handFont: '"GeoHandCute", "PingFang SC", sans-serif',
+      sansFont: '"PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif',
+      monoFont: '"SF Mono", Menlo, monospace',
+    },
+    visualStyle: {
+      paperGrainOpacity: 0.025,
+      gridStyle: "dots",
+      roughness: 0.9,
+      strokeWidth: 2,
+      borderRadius: 18,
+      hardShadow: false,
+      subtitleStyle: "warm-ribbon",
+      avatarStyle: "siamese-cat",
+    },
+    sfxVolume: 0.38,
+    bgmVolume: 0.11,
+  },
+
+  "dark-studio": {
+    id: "dark-studio",
+    label: "暗黑编曲台 · 创作者技术流",
+    accountType: "音乐人 / 剪辑师 / 海外 YouTube 评测号（无官方 IP）",
+    allowOfficialMascot: false,
+    voice: {
+      speaker: "multi_male_m191_v3_uranus_bigtts",
+      speed: 1.05,
+      instructions: [
+        "Crisp, composed studio producer and audio engineer explaining music tools with authority.",
+        "Clean articulation, tight pacing, confident and analytical.",
+      ],
+    },
+    palette: {
+      bg: "#0F1218",
+      bgSecondary: "#171C26",
+      surface: "#1B212D",
+      ink: "#F3F5F9",
+      muted: "#95A0B5",
+      accent: "#FFB224",
+      accentSoft: "rgba(255, 178, 36, 0.16)",
+      positive: "#2DD4BF",
+      negative: "#FB7185",
+      highlight: "#FFB224",
+      border: "#364154",
+      subtitleBg: "rgba(15, 18, 24, 0.92)",
+      subtitleText: "#F8FAFC",
+      tapeColor: "rgba(45, 212, 191, 0.55)",
+    },
+    typography: {
+      handFont: '"PingFang SC", "Hiragino Sans GB", sans-serif',
+      sansFont: '"PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif',
+      monoFont: '"SF Mono", Menlo, monospace',
+    },
+    visualStyle: {
+      paperGrainOpacity: 0.03,
+      gridStyle: "blueprint",
+      roughness: 0.45,
+      strokeWidth: 1.8,
+      borderRadius: 12,
+      hardShadow: false,
+      subtitleStyle: "neon-bar",
+      avatarStyle: "waveform-orb",
+    },
+    sfxVolume: 0.4,
+    bgmVolume: 0.095,
+  },
+
+  "editorial-pop": {
+    id: "editorial-pop",
+    label: "波普漫画刊 · 强节奏信息流",
+    accountType: "高完播短视频号 / 信息流投流素材（无官方 IP）",
+    allowOfficialMascot: false,
+    voice: {
+      speaker: "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+      speed: 1.08,
+      instructions: [
+        "Crisp, punchy, expressive short-video host delivering sharp comparisons with lively rhythm.",
+        "Clear emphasis on contrast points, energetic yet authentic and trustworthy.",
+      ],
+    },
+    palette: {
+      bg: "#F8F0DC",
+      bgSecondary: "#F1E3C1",
+      surface: "#FFFFFF",
+      ink: "#141414",
+      muted: "#4A4A4A",
+      accent: "#FF4F2B",
+      accentSoft: "#FFE0D6",
+      positive: "#0F9D58",
+      negative: "#E11D48",
+      highlight: "#FFD60A",
+      border: "#141414",
+      subtitleBg: "#FFD60A",
+      subtitleText: "#141414",
+      tapeColor: "#FF4F2B",
+    },
+    typography: {
+      handFont: '"GeoHandCute", "PingFang SC", sans-serif',
+      sansFont: '"PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif',
+      monoFont: '"SF Mono", Menlo, monospace',
+    },
+    visualStyle: {
+      paperGrainOpacity: 0.04,
+      gridStyle: "comic-rays",
+      roughness: 0.7,
+      strokeWidth: 3.2,
+      borderRadius: 6,
+      hardShadow: true,
+      subtitleStyle: "comic-box",
+      avatarStyle: "pop-badge",
+    },
+    sfxVolume: 0.48,
+    bgmVolume: 0.1,
+  },
+
+  "diary-note": {
+    id: "diary-note",
+    label: "暖调手账 · 真实体验分享",
+    accountType: "小红书 / 视频号生活流素人分享号（无官方 IP）",
+    allowOfficialMascot: false,
+    voice: {
+      speaker: "multi_female_xiaohe_v3_uranus_bigtts",
+      speed: 1.0,
+      instructions: [
+        "Gentle, genuine everyday friend sharing a real personal discovery over coffee.",
+        "Warm, relaxed, unhurried, relatable Mandarin.",
+      ],
+    },
+    palette: {
+      bg: "#FBF6EF",
+      bgSecondary: "#F3EADF",
+      surface: "#FFFFFF",
+      ink: "#3B2F2F",
+      muted: "#7D6B66",
+      accent: "#C96A4B",
+      accentSoft: "#F7E5DC",
+      positive: "#5B8E7D",
+      negative: "#C85A5A",
+      highlight: "#F3D382",
+      border: "#6B5750",
+      subtitleBg: "rgba(255, 255, 255, 0.94)",
+      subtitleText: "#3B2F2F",
+      tapeColor: "rgba(181, 208, 191, 0.78)",
+    },
+    typography: {
+      handFont: '"GeoHandBrush", "Kaiti SC", "PingFang SC", serif',
+      sansFont: '"PingFang SC", "Hiragino Sans GB", -apple-system, sans-serif',
+      monoFont: '"SF Mono", Menlo, monospace',
+    },
+    visualStyle: {
+      paperGrainOpacity: 0.04,
+      gridStyle: "notebook",
+      roughness: 1.15,
+      strokeWidth: 1.8,
+      borderRadius: 14,
+      hardShadow: false,
+      subtitleStyle: "white-card",
+      avatarStyle: "diary-pen",
+    },
+    sfxVolume: 0.34,
+    bgmVolume: 0.1,
+  },
+};
+
+export function getTheme(id: ThemeId): ThemeSpec {
+  return THEMES[id] ?? THEMES["paper-lab"];
+}

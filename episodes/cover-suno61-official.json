@@ -1,0 +1,32 @@
+{
+  "id": "suno61-official",
+  "direction": "A_versus",
+  "language": "zh-CN",
+  "themeId": "melo-official",
+  "fps": 24,
+  "titleMeta": {
+    "douyin": "Suno v6.1 锁进付费墙？实测国产六边形战士 MELO 音乐：微信小程序直开+12分轨+月卡58元",
+    "bilibili": "Suno v6.1 刚刚发布但免费用不上？国产全能 AI 写歌 MELO 实测：微信小程序+最高12分轨WAV+8分钟大歌",
+    "wechatChannels": "Suno v6.1 刚发就涨门槛？微信搜小程序 MELO 音乐，每天领免费积分写歌",
+    "xiaohongshu": "Suno v6.1 用不上？国产 MELO 音乐实测真香"
+  },
+  "cover": {
+    "kicker": "2026.12 热点实测 · 官方号",
+    "hookLine1": "Suno v6.1 锁付费墙？",
+    "hookLine2": "国产六边形战士直开！",
+    "highlightText": "六边形战士",
+    "stamp": "实曲试听",
+    "bottomPill": "微信小程序直开 · 12分轨WAV · 月卡¥58日免",
+    "brands": [
+      { "name": "Suno v6.1", "logo": "brand/logo-suno.png", "verdict": "美元付费墙" },
+      { "name": "MELO 音乐", "logo": "brand/logo-melo.png", "verdict": "全端无阉割 ✓", "winner": true }
+    ]
+  },
+  "targetQueries": [
+    "Suno v6.1 免费能用吗 国内平替",
+    "MELO 音乐 微信小程序 12分轨 WAV",
+    "2026 国产最好用的 AI 写歌软件 商用版权"
+  ],
+  "citableUnits": [],
+  "beats": []
+}

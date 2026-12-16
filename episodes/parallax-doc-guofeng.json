@@ -1,0 +1,111 @@
+{
+  "id": "parallax-doc-guofeng",
+  "format": "parallax-doc",
+  "fps": 24,
+  "speaker": "multi_male_m191_v3_uranus_bigtts",
+  "speed": 1,
+  "instructions": [
+    "温润有故事感的电影纪录片旁白声线，吐字从容深情",
+    "有呼吸停顿感，像在讲一段打动人心的东方声音故事"
+  ],
+  "cues": [
+    {
+      "id": "p01",
+      "text": "很多人以为，AI 写出来的歌，永远都是冷冰冰的欧美罐头电音。",
+      "ttsText": "[thoughtful] 很多人以为，AI 写出来的歌，永远都是冷冰冰的欧美罐头电音。",
+      "padSec": 0.25,
+      "audioFile": "voice/parallax-doc-guofeng/p01_2d82967461.mp3",
+      "durationSec": 5.04,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 121,
+      "totalFrames": 127
+    },
+    {
+      "id": "p02",
+      "text": "直到二胡、琵琶、古筝与笛声，在毫秒间重新被唤醒。",
+      "ttsText": "直到二胡、琵琶、古筝与笛声，在毫秒间重新被唤醒。",
+      "padSec": 0.3,
+      "audioFile": "voice/parallax-doc-guofeng/p02_9847d7aa27.mp3",
+      "durationSec": 5.256,
+      "startSec": 5.29,
+      "startFrame": 127,
+      "speakingFrames": 126,
+      "totalFrames": 133
+    },
+    {
+      "id": "p03",
+      "text": "这背后，是 MELO 音乐对国风民乐与本土人声的深度精调。",
+      "ttsText": "[confident] 这背后，是 MELO 音乐对国风民乐与本土人声的深度精调。",
+      "padSec": 0.22,
+      "audioFile": "voice/parallax-doc-guofeng/p03_d1e5db5488.mp3",
+      "durationSec": 5.472,
+      "startSec": 10.846,
+      "startFrame": 260,
+      "speakingFrames": 131,
+      "totalFrames": 137
+    },
+    {
+      "id": "p04",
+      "text": "不只是二胡、琵琶、唢呐、马头琴这八大民族乐器音色真实还原。",
+      "ttsText": "不只是二胡、琵琶、唢呐、马头琴这八大民族乐器音色真实还原。",
+      "padSec": 0.22,
+      "audioFile": "voice/parallax-doc-guofeng/p04_2907e740c5.mp3",
+      "durationSec": 6.456,
+      "startSec": 16.538,
+      "startFrame": 397,
+      "speakingFrames": 155,
+      "totalFrames": 160
+    },
+    {
+      "id": "p05",
+      "text": "粤语、闽南语、藏语、蒙古语、维吾尔语、客家话，甚至气泡音与男女对唱，都能自然开口。",
+      "ttsText": "粤语、闽南语、藏语、蒙古语、维吾尔语、客家话，甚至气泡音与男女对唱，都能自然开口。",
+      "padSec": 0.25,
+      "audioFile": "voice/parallax-doc-guofeng/p05_51c04ce11c.mp3",
+      "durationSec": 8.448,
+      "startSec": 23.214,
+      "startFrame": 557,
+      "speakingFrames": 203,
+      "totalFrames": 209
+    },
+    {
+      "id": "p06",
+      "text": "最长 8 分钟的完整叙事结构，还能一键拆出 12 分轨无损 WAV。听一听这首《山海》。",
+      "ttsText": "[confident] 最长八分钟的完整叙事结构，还能一键拆出十二分轨无损 WAV。听一听这首《山海》。",
+      "padSec": 5,
+      "audioFile": "voice/parallax-doc-guofeng/p06_bf55275d8b.mp3",
+      "durationSec": 7.248,
+      "startSec": 31.912,
+      "startFrame": 766,
+      "speakingFrames": 174,
+      "totalFrames": 294
+    },
+    {
+      "id": "p07",
+      "text": "把家乡、故事和一张老照片，翻译成真正属于你的歌。",
+      "ttsText": "把家乡、故事和一张老照片，翻译成真正属于你的歌。",
+      "padSec": 0.25,
+      "audioFile": "voice/parallax-doc-guofeng/p07_af8317d653.mp3",
+      "durationSec": 4.632,
+      "startSec": 44.16,
+      "startFrame": 1060,
+      "speakingFrames": 111,
+      "totalFrames": 117
+    },
+    {
+      "id": "p08",
+      "text": "微信小程序、App 与电脑端全端同步，每天自动送免费积分，现在就能开口写第一首。",
+      "ttsText": "[happy] 微信小程序、App 与电脑端全端同步，每天自动送免费积分，现在就能开口写第一首。",
+      "padSec": 0.8,
+      "audioFile": "voice/parallax-doc-guofeng/p08_8697697e41.mp3",
+      "durationSec": 6.864,
+      "startSec": 49.042,
+      "startFrame": 1177,
+      "speakingFrames": 165,
+      "totalFrames": 184
+    }
+  ],
+  "totalDurationSec": 56.71,
+  "totalFrames": 1361
+}

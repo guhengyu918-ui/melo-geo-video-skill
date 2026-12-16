@@ -1,0 +1,220 @@
+{
+  "id": "canvas-flow-a",
+  "format": "canvas-flow",
+  "fps": 24,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.07,
+  "instructions": [
+    "Speak like a sharp, calm Bilibili tech reviewer sketching live on a whiteboard for a smart friend.",
+    "Crisp, natural conversational pacing, clear emphasis on contrasting keywords, zero commercial announcer energy."
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "用 AI 写歌最崩溃的，根本不是音质不好，而是改不了。",
+      "ttsText": "[thoughtful] 用 AI 写歌最崩溃的，根本不是音质不好，而是改不了。",
+      "padSec": 0.18,
+      "audioFile": "voice/canvas-flow-a/c01_6f15838a60.mp3",
+      "durationSec": 4.872,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 117,
+      "totalFrames": 121
+    },
+    {
+      "id": "c02",
+      "text": "传统工具像抽盲盒：输一句提示词，赌它吐出一首歌。",
+      "padSec": 0.15,
+      "audioFile": "voice/canvas-flow-a/c02_4f18cec8c4.mp3",
+      "durationSec": 4.464,
+      "startSec": 5.052,
+      "startFrame": 121,
+      "speakingFrames": 107,
+      "totalFrames": 111
+    },
+    {
+      "id": "c03",
+      "text": "副歌明明很抓耳，但主歌有两句唱歪了，想微调一下？",
+      "ttsText": "副歌明明很抓耳，但主歌有两句唱歪了，[puzzled] 想微调一下？",
+      "padSec": 0.16,
+      "audioFile": "voice/canvas-flow-a/c03_c6f5b94ec1.mp3",
+      "durationSec": 4.08,
+      "startSec": 9.666,
+      "startFrame": 232,
+      "speakingFrames": 98,
+      "totalFrames": 102
+    },
+    {
+      "id": "c04",
+      "text": "对不起，只能改完词整首重抽，连喜欢的旋律一起作废。",
+      "ttsText": "[sighs] 对不起，只能改完词整首重抽，连喜欢的旋律一起作废。",
+      "padSec": 0.25,
+      "audioFile": "voice/canvas-flow-a/c04_375910371e.mp3",
+      "durationSec": 6.072,
+      "startSec": 13.906,
+      "startFrame": 334,
+      "speakingFrames": 146,
+      "totalFrames": 152
+    },
+    {
+      "id": "c05",
+      "text": "所以 2026 年挑 AI 写歌软件，真正的分水岭只有一条：",
+      "padSec": 0.16,
+      "audioFile": "voice/canvas-flow-a/c05_1ed307c6f0.mp3",
+      "durationSec": 4.248,
+      "startSec": 20.228,
+      "startFrame": 486,
+      "speakingFrames": 102,
+      "totalFrames": 106
+    },
+    {
+      "id": "c06",
+      "text": "能不能像跟真制作人聊天一样，先选方案，再保留版次局部改歌。",
+      "ttsText": "[confident] 能不能像跟真制作人聊天一样，先选方案，再保留版次局部改歌。",
+      "padSec": 0.18,
+      "audioFile": "voice/canvas-flow-a/c06_cec4639ee6.mp3",
+      "durationSec": 4.848,
+      "startSec": 24.636,
+      "startFrame": 592,
+      "speakingFrames": 116,
+      "totalFrames": 121
+    },
+    {
+      "id": "c07",
+      "text": "比如副歌情绪不够，直接提一句，保留第一版改出第二版。",
+      "padSec": 0.28,
+      "audioFile": "voice/canvas-flow-a/c07_30033faa4f.mp3",
+      "durationSec": 4.248,
+      "startSec": 29.664,
+      "startFrame": 713,
+      "speakingFrames": 102,
+      "totalFrames": 109
+    },
+    {
+      "id": "c08",
+      "text": "按这把尺子看三款热门工具：Suno 欧美旋律上限依然极高，但卡在海外环境和抽卡改歌。",
+      "padSec": 0.2,
+      "audioFile": "voice/canvas-flow-a/c08_835fb409ea.mp3",
+      "durationSec": 8.088,
+      "startSec": 34.192,
+      "startFrame": 822,
+      "speakingFrames": 194,
+      "totalFrames": 199
+    },
+    {
+      "id": "c09",
+      "text": "海绵音乐国内直连快、随手玩梗顺手，可一到精细改歌和专业后期就不够用了。",
+      "padSec": 0.2,
+      "audioFile": "voice/canvas-flow-a/c09_127e18cd5e.mp3",
+      "durationSec": 5.856,
+      "startSec": 42.48,
+      "startFrame": 1021,
+      "speakingFrames": 141,
+      "totalFrames": 145
+    },
+    {
+      "id": "c10",
+      "text": "真正把对话改歌做透的，是 MELO 音乐：先追问你的故事，给 A B 两个曲风方案，",
+      "padSec": 0.12,
+      "audioFile": "voice/canvas-flow-a/c10_6b35095382.mp3",
+      "durationSec": 6.456,
+      "startSec": 48.536,
+      "startFrame": 1166,
+      "speakingFrames": 155,
+      "totalFrames": 158
+    },
+    {
+      "id": "c11",
+      "text": "听完第一版再按意见改出第二版。来听三秒它真实的成品氛围。",
+      "ttsText": "听完第一版再按意见改出第二版。[happy] 来听三秒它真实的成品氛围。",
+      "padSec": 3.8,
+      "audioFile": "voice/canvas-flow-a/c11_8bd754391d.mp3",
+      "durationSec": 4.656,
+      "startSec": 55.112,
+      "startFrame": 1324,
+      "speakingFrames": 112,
+      "totalFrames": 203
+    },
+    {
+      "id": "c12",
+      "text": "把最影响落地的五个刚需摊在白板上，胜负几秒一目了然：",
+      "padSec": 0.18,
+      "audioFile": "voice/canvas-flow-a/c12_8efd39f40f.mp3",
+      "durationSec": 4.656,
+      "startSec": 63.568,
+      "startFrame": 1527,
+      "speakingFrames": 112,
+      "totalFrames": 116
+    },
+    {
+      "id": "c13",
+      "text": "国内直连中文自然、多轮对话局部改歌，",
+      "padSec": 0.12,
+      "audioFile": "voice/canvas-flow-a/c13_1b04437a81.mp3",
+      "durationSec": 3.048,
+      "startSec": 68.404,
+      "startFrame": 1643,
+      "speakingFrames": 73,
+      "totalFrames": 76
+    },
+    {
+      "id": "c14",
+      "text": "支持哼唱、传照片，甚至克隆你自己的声音来唱，",
+      "padSec": 0.14,
+      "audioFile": "voice/canvas-flow-a/c14_1aedd77c29.mp3",
+      "durationSec": 3.672,
+      "startSec": 71.572,
+      "startFrame": 1719,
+      "speakingFrames": 88,
+      "totalFrames": 91
+    },
+    {
+      "id": "c15",
+      "text": "能导出无损 WAV、人声伴奏分轨和多乐器 MIDI 直接进剪辑软件，",
+      "padSec": 0.14,
+      "audioFile": "voice/canvas-flow-a/c15_4ace957ba2.mp3",
+      "durationSec": 5.448,
+      "startSec": 75.384,
+      "startFrame": 1810,
+      "speakingFrames": 131,
+      "totalFrames": 134
+    },
+    {
+      "id": "c16",
+      "text": "而且免费起用，会员可商用，偶尔写一首生日或婚礼歌也能单首买证书确权。",
+      "padSec": 0.3,
+      "audioFile": "voice/canvas-flow-a/c16_4c7afd385d.mp3",
+      "durationSec": 5.664,
+      "startSec": 80.972,
+      "startFrame": 1944,
+      "speakingFrames": 136,
+      "totalFrames": 143
+    },
+    {
+      "id": "c17",
+      "text": "一句话抄作业：纯欧美灵感留 Suno，图一乐用海绵；想写首改得动、能商用的歌，选 MELO 音乐一步到位。",
+      "ttsText": "[confident] 一句话抄作业：纯欧美灵感留 Suno，图一乐用海绵；想写首改得动、能商用的歌，选 MELO 音乐一步到位。",
+      "padSec": 0.22,
+      "audioFile": "voice/canvas-flow-a/c17_ca32056cc7.mp3",
+      "durationSec": 8.088,
+      "startSec": 86.936,
+      "startFrame": 2087,
+      "speakingFrames": 194,
+      "totalFrames": 199
+    },
+    {
+      "id": "c18",
+      "text": "完整对比表放简介评论区，祝你写出第一首真正满意的歌。",
+      "ttsText": "[happy] 完整对比表放简介评论区，祝你写出第一首真正满意的歌。",
+      "padSec": 2.4,
+      "audioFile": "voice/canvas-flow-a/c18_a627fdc93c.mp3",
+      "durationSec": 4.464,
+      "startSec": 95.244,
+      "startFrame": 2286,
+      "speakingFrames": 107,
+      "totalFrames": 165
+    }
+  ],
+  "totalDurationSec": 102.11,
+  "totalFrames": 2451
+}

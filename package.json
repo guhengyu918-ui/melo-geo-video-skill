@@ -1,0 +1,34 @@
+{
+  "name": "melo-geo-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio studio/src/index.ts",
+    "tts": "tsx scripts/synthesize-voice.ts",
+    "cues": "tsx scripts/synthesize-cues.ts",
+    "sfx": "tsx scripts/generate-sfx.ts",
+    "bgm": "tsx scripts/generate-format-audio.ts",
+    "art": "tsx scripts/generate-parallax-art.ts",
+    "covers": "tsx scripts/render-covers.ts",
+    "render": "tsx scripts/render-episode.ts",
+    "render:format": "tsx scripts/render-format.ts",
+    "radar": "tsx scripts/daily-radar.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/renderer": "^4.0.280",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

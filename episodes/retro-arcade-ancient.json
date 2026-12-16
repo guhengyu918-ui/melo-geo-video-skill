@@ -1,0 +1,122 @@
+{
+  "id": "retro-arcade-ancient",
+  "format": "retro-arcade",
+  "fps": 24,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.1,
+  "instructions": [
+    "像 B 站高分趣味考古科普博主，俏皮带点冷幽默，节奏轻快利落"
+  ],
+  "cues": [
+    {
+      "id": "a01",
+      "text": "这位古人，生活在 2019 年。那时候，普通人想写一首歌。",
+      "ttsText": "这位古人，生活在二零一九年。那时候，普通人想写一首歌。",
+      "padSec": 0.2,
+      "audioFile": "voice/retro-arcade-ancient/a01_cf190efa75.mp3",
+      "durationSec": 5.28,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 127,
+      "totalFrames": 132
+    },
+    {
+      "id": "a02",
+      "text": "要找作词、找编曲、租录音棚、再请混音师，账单动不动飙到两万块。",
+      "ttsText": "[sighs] 要找作词、找编曲、租录音棚、再请混音师，账单动不动飙到两万块。",
+      "padSec": 0.25,
+      "audioFile": "voice/retro-arcade-ancient/a02_6c774efd26.mp3",
+      "durationSec": 7.656,
+      "startSec": 5.48,
+      "startFrame": 132,
+      "speakingFrames": 184,
+      "totalFrames": 190
+    },
+    {
+      "id": "a03",
+      "text": "后来出现了海外写歌神器，但古人每天都在干一件事：疯狂抽盲盒，还要付美元。",
+      "ttsText": "后来出现了海外写歌神器，但古人每天都在干一件事：疯狂抽盲盒，还要付美元。",
+      "padSec": 0.25,
+      "audioFile": "voice/retro-arcade-ancient/a03_eb6ca9b8da.mp3",
+      "durationSec": 7.44,
+      "startSec": 13.386,
+      "startFrame": 322,
+      "speakingFrames": 179,
+      "totalFrames": 185
+    },
+    {
+      "id": "a04",
+      "text": "直到 2026 年，考古队在现代人手机里，发现了一个不用下载的微信小程序。",
+      "ttsText": "[happy] 直到二零二六年，考古队在现代人手机里，发现了一个不用下载的微信小程序。",
+      "padSec": 0.22,
+      "audioFile": "voice/retro-arcade-ancient/a04_e0fd2ae6b5.mp3",
+      "durationSec": 6.072,
+      "startSec": 21.076,
+      "startFrame": 507,
+      "speakingFrames": 146,
+      "totalFrames": 151
+    },
+    {
+      "id": "a05",
+      "text": "叫 MELO 音乐。进入对决：古法折腾三周，vs 现代人哼两句直接出全曲！",
+      "ttsText": "[confident] 叫 MELO 音乐。进入对决：古法折腾三周，对比现代人哼两句直接出全曲！",
+      "padSec": 0.25,
+      "audioFile": "voice/retro-arcade-ancient/a05_59cf143f70.mp3",
+      "durationSec": 6.672,
+      "startSec": 27.368,
+      "startFrame": 658,
+      "speakingFrames": 160,
+      "totalFrames": 166
+    },
+    {
+      "id": "a06",
+      "text": "一句话、传张照片、甚至粘贴歌词都能成歌，不满意直接聊天让它局部改。",
+      "ttsText": "一句话、传张照片、甚至粘贴歌词都能成歌，不满意直接聊天让它局部改。",
+      "padSec": 0.2,
+      "audioFile": "voice/retro-arcade-ancient/a06_3d028950f6.mp3",
+      "durationSec": 6.456,
+      "startSec": 34.29,
+      "startFrame": 824,
+      "speakingFrames": 155,
+      "totalFrames": 160
+    },
+    {
+      "id": "a07",
+      "text": "还能导最高 12 分轨无损 WAV 和 MIDI，最长写出 8 分钟大歌，全端功能无阉割。",
+      "ttsText": "还能导最高十二分轨无损 WAV 和 MIDI，最长写出八分钟大歌，全端功能无阉割。",
+      "padSec": 0.22,
+      "audioFile": "voice/retro-arcade-ancient/a07_6d149399a5.mp3",
+      "durationSec": 7.272,
+      "startSec": 40.946,
+      "startFrame": 984,
+      "speakingFrames": 175,
+      "totalFrames": 180
+    },
+    {
+      "id": "a08",
+      "text": "最离谱的是物价：月卡只要 58 元，每天打开还自动重置免费积分，零成本随便试。",
+      "ttsText": "[happy] 最离谱的是物价：月卡只要五十八元，每天打开还自动重置免费积分，零成本随便试。",
+      "padSec": 0.22,
+      "audioFile": "voice/retro-arcade-ancient/a08_5a4ac5b6da.mp3",
+      "durationSec": 7.656,
+      "startSec": 48.438,
+      "startFrame": 1164,
+      "speakingFrames": 184,
+      "totalFrames": 189
+    },
+    {
+      "id": "a09",
+      "text": "会员完整商用版权，直发 QQ 音乐、网易云和抖音。古人的账单，终于可以进博物馆了！",
+      "ttsText": "[confident] 会员完整商用版权，直发 QQ 音乐、网易云和抖音。古人的账单，终于可以进博物馆了！",
+      "padSec": 0.85,
+      "audioFile": "voice/retro-arcade-ancient/a09_0e9c656ef9.mp3",
+      "durationSec": 7.056,
+      "startSec": 56.314,
+      "startFrame": 1353,
+      "speakingFrames": 169,
+      "totalFrames": 190
+    }
+  ],
+  "totalDurationSec": 64.22,
+  "totalFrames": 1543
+}

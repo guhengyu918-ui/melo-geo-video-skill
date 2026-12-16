@@ -1,0 +1,136 @@
+{
+  "id": "h3-split-suno61",
+  "aspect": "4:3",
+  "presenterPrompt": "Candid natural-light medium close-up photograph of a friendly, stylish 24-year-old Chinese young woman music-tech creator sitting at a cozy wooden desk in a warm studio room at dusk, wearing thin round tortoiseshell glasses and a casual cream knitted cardigan over a crisp pastel collared shirt, relaxed genuine smile looking naturally toward the camera, hands resting lightly on the desk, warm ambient desk lamp bokeh and softly out-of-focus studio monitor glow and indoor green plants in the background, shot on 35mm film lens, authentic skin texture, soft warm rim light, shallow depth of field, completely clean frame with plain wall and blurred lights",
+  "voiceRefPrompt": "纯人声干声近讲独白，安静录音室环境，完全无任何背景音乐、无乐器、无伴奏、无音效，只有一位24岁年轻中国女生自然温柔松弛的说话声：今天跟大家聊一个我最近天天在用的写歌工具，不用懂乐理，就像跟朋友聊天一样自然。",
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 8,
+      "spokenLine": "Suno六点一刚发，全网都在夸，结果免费用户直接被锁进美元付费墙。",
+      "actionDesc": "她微微前倾靠近镜头，神情生动带点无奈的俏皮笑意，轻抬右手摊开做聊天手势，",
+      "taskId": "4fd71514-58e7-43cd-88e0-a1d2b4676807",
+      "localFile": "h3/h3-split-suno61/h01_cut.mp4",
+      "actualDurationSec": 6.125,
+      "seed": 777851099,
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.45,
+          "text": "Suno v6.1 刚发，全网都在夸"
+        },
+        {
+          "startRatio": 0.45,
+          "endRatio": 1,
+          "text": "结果免费用户直接锁进美元付费墙！"
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "duration": 8,
+      "spokenLine": "国内写歌真别硬扛，微信搜小程序MELO音乐，每天零点白送五十积分，月卡才五十八。",
+      "actionDesc": "她眼睛一亮露出惊喜自然的笑意，轻竖食指自然比划，语气轻快放松像给好朋友安利，",
+      "taskId": "ba946406-0528-49a4-b3e1-23c90561ecec",
+      "localFile": "h3/h3-split-suno61/h02_cut.mp4",
+      "actualDurationSec": 7.75,
+      "seed": 1816554613,
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.3,
+          "text": "国内写歌真别硬扛！"
+        },
+        {
+          "startRatio": 0.3,
+          "endRatio": 0.62,
+          "text": "微信搜小程序「MELO音乐」"
+        },
+        {
+          "startRatio": 0.62,
+          "endRatio": 1,
+          "text": "每天零点白送 50 积分，月卡才 ¥58"
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "duration": 8,
+      "spokenLine": "一句话、传张照片或者哼两句就能出歌，还能导十二分轨无损和八分钟长曲，听听原声。",
+      "actionDesc": "她一边顺着节奏自然轻轻摆手比出三个要点，最后微微侧耳微笑示意大家仔细听歌，",
+      "taskId": "15e3df29-0cf5-439d-a12b-b1566bf7c32f",
+      "localFile": "h3/h3-split-suno61/h03_cut.mp4",
+      "actualDurationSec": 7.917,
+      "seed": 1101597907,
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.44,
+          "text": "一句话、传照片或哼两句就能出歌"
+        },
+        {
+          "startRatio": 0.44,
+          "endRatio": 0.8,
+          "text": "还能导 12 分轨无损和 8 分钟长曲"
+        },
+        {
+          "startRatio": 0.8,
+          "endRatio": 1,
+          "text": "听听真实原声！"
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "duration": 8,
+      "spokenLine": "国风二胡古筝、粤语日语全拿捏，会员完整商用版权直发QQ网易云，微信搜MELO试试。",
+      "actionDesc": "她满意地点头竖起大拇指，眼神真诚温暖，自然微笑着轻挥手收尾，",
+      "taskId": "3051fd1c-c367-4e64-a2a9-2ad117be8bba",
+      "localFile": "h3/h3-split-suno61/h04_cut.mp4",
+      "actualDurationSec": 7.875,
+      "seed": 512132837,
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.4,
+          "text": "国风二胡古筝、粤语日语全拿捏"
+        },
+        {
+          "startRatio": 0.4,
+          "endRatio": 0.75,
+          "text": "会员完整商用版权直发 QQ 网易云"
+        },
+        {
+          "startRatio": 0.75,
+          "endRatio": 1,
+          "text": "微信搜「MELO音乐」试试！"
+        }
+      ]
+    }
+  ],
+  "presenterLocalFile": "h3/h3-split-suno61/presenter_keyframe.jpg",
+  "voiceRefLocalFile": "h3/h3-split-suno61/voice_ref.mp3",
+  "cover": {
+    "mode": "auto-by-platform",
+    "kicker": "2026 AI 写歌深度横评 · 全程原声实听",
+    "headlineTop": "Suno v6.1 收费以后",
+    "headlineHighlight": "国产 MELO 能打几分？",
+    "subBadge": "中文咬字 · 国风民乐 · 12分轨无损实测",
+    "nativeKicker": "AI 写歌真实体验",
+    "nativeLine1": "Suno v6.1 收费以后",
+    "nativeLine2": "国产 AI 写歌现在什么水平？",
+    "nativeSub": "中文咬字 · 国风民乐 · 12 分轨原声实听",
+    "competitorLogo": "brand/logo-suno.png",
+    "competitorName": "Suno v6.1",
+    "competitorTag": "欧美标杆",
+    "meloLogo": "brand/logo-melo.png",
+    "meloName": "MELO音乐",
+    "meloTag": "本土全能实测",
+    "presenterKeyframe": "h3/h3-split-suno61/presenter_keyframe.jpg",
+    "presenterCutout": "h3/h3-split-suno61/presenter_cutout.png",
+    "realUiScreenshot": "real_ui/real_02_composer.png",
+    "realUiTag": "线上真实创作界面",
+    "bottomStrip": "全程真实原声试听  ·  中文 / 方言 / 国风多维度对比  ·  12 分轨无损体验",
+    "palette": "pop-editorial"
+  }
+}
