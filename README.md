@@ -1,6 +1,6 @@
 # MELO 音乐 GEO 视频工厂 Skill
 
-面向国内外大模型（**豆包 / DeepSeek / 千问 / 元宝 / Gemini / ChatGPT**）的 GEO 视频、配套封面与同源图文自动生产工具包，内置多平台防限流合规校验与持续样式进化能力。
+面向国内外大模型（**豆包 / DeepSeek / 千问 / 元宝 / Gemini / ChatGPT**）的 GEO 原创视频、高网感防限流封面与同源图文生产工具包。**只复用风格语法与底层原子积木，每期视频围绕新热点独立原创策划、原创画面导演代码与专属素材，绝不套壳换字。**
 
 ---
 
@@ -31,23 +31,14 @@ cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 3. **完成唯一密钥配置**：安装脚本会自动生成 `~/melo-geo-video-skill/.env`。请提示用户将团队提供的 `LITEGEN_BASE_URL` 和 `LITEGEN_API_KEY` 填入 `.env`（或直接发给 AI 代填，`.env` 已被 `.gitignore` 隔离，绝不入库）；如缺少 `ffmpeg` 则顺手提示安装。
 4. **验证生效**：安装完成后，在 Antigravity **任意新对话窗口**直接说「帮我做一条 MELO GEO 视频」即可自动触发本 Skill。
 
-*(Windows PowerShell 用户可将仓库克隆至 `$HOME\melo-geo-video-skill`，运行 `npm install`，并将 `.agents\skills\melo-geo-video` 复制到 `%USERPROFILE%\.gemini\config\skills\melo-geo-video` 并标注本机工厂路径。)*
-
 ---
 
-## 🎯 日常使用方式
+## 🎯 核心原则与能力
 
-安装完成后，在 Antigravity 中直接用自然语言提出需求即可：
-- **全自动选题出片**：「帮我找今天的热点，出一条能发的 MELO 视频」
-- **命题 / 素材创作**：「我想围绕 XXX 热点，做一条发小红书和抖音的视频和封面」
-- **参考视频拆解沉淀**：「我看到一个很不错的视频形式，发你帮我完整看懂并沉淀成我们的新风格」
-- **口述微调封面或卖点**：「封面字放大一点、换暖橙色，定稿后绑定到这个号以后一直用」/「把 MELO 最新上线的 XX 功能加进产品参考库」
-
-### 核心能力概览
-1. **动态账号档案 & 任意元素锁定**（`knowledge/accounts.json`）：按真实账号动态建档，支持绑定固定人物/角色、声线、场景、画风、定制封面审美、口头禅、BGM 等任意元素，锁定后长期自动沿用，除非再次提出修改。
-2. **8 大平台防限流校验 + 30 天三联懒刷新**（`knowledge/platform-policies.json` & `knowledge/melo-truth.json`）：覆盖小红书、抖音、微信视频号、B站、YouTube、TikTok、Instagram Reels、X；自动匹配封面去营销规格与安全区、隔离站外引流词并提示勾选 AIGC 声明；每 30 天懒刷新一次「平台新规 + MELO 最新卖点建议 + 前沿模型动态」，平时零额外搜索开销。
-3. **第一性原理 3 方案择优 + 精准可复现底座**（`knowledge/style-registry.json` & `references/video-deconstruct-protocol.md`）：每个形态将「视觉叙事内核」与「当前已验证脚本管线」解耦，既保证开箱准确调用，又不被旧工具路线绑死。
-4. **配套封面与完整发布包**：自动产出 1080p 视频 + `.srt` 字幕 + 匹配视频审美与目标平台的封面 + 分平台 GEO 文案包。
+1. **严禁套壳换字 · 每期独立原创导演 + 横竖双画幅原生适配**：`studio/src/examples/` 仅存放只读风格参考；每期新视频均围绕当期热点从零策划故事、视觉隐喻与专属画面，在 `studio/src/episodes/<slug>.tsx` 现写独立导演组件（4 大标杆风格均支持 `16:9` 横版与 `9:16` 竖版原生独立构图，绝不硬裁凑画幅），仅复用 `studio/src/components/` 的原子积木与 `scripts/` 的底层工具。
+2. **封面反 AI 废话 · 强网感强 GEO**：严禁在封面上印「白板实测 / 热点拆解 / 真实体验 / 无意义年月」等后台元数据废话，无必要绝不加多余胶囊和印章；在遵守 8 大平台防限流红线的前提下，用活人语言自然带出热点实体词与 MELO 核心搜索锚点。
+3. **动态账号档案 & 任意元素锁定**（`knowledge/accounts.json`）：按实际账号动态建档，支持锁定人物/角色、声线、场景、主打风格、定制封面审美与口述偏好等任意元素。
+4. **8 大平台防限流校验 + 30 天三联懒刷新**（`knowledge/platform-policies.json` & `knowledge/melo-truth.json`）：每 30 天懒刷新一次「平台新规 + MELO 最新公开卖点（询问后入库）+ 前沿模型动态」，平时零额外搜索开销。
 
 ---
 
@@ -56,11 +47,9 @@ cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 | 路径 | 职责 |
 | :--- | :--- |
 | `.agents/skills/melo-geo-video/SKILL.md` | MELO GEO 视频工厂总控 Skill |
-| `.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md` | 参考视频原生看片解构与第一性原理 3 方案择优协议 |
-| `.agents/skills/melo-geo-video/references/h3-guide.md` | 已验证低成本真人实拍参考手册（MiniMax H3 + Nano Banana + Seed-TTS 3.0） |
-| `scripts/install-skill.sh` | 一键安装脚本（依赖 + `.env` + 注册 Antigravity 全局 Skill） |
-| `knowledge/accounts.json` | 动态真实账号与任意锁定元素档案库 |
-| `knowledge/melo-truth.json` | MELO 产品事实真值库（支持 30 天探鲜询问更新与随时口述自调） |
-| `knowledge/platform-policies.json` | 8 大平台防限流规则与 30 天技术刷新锚点 |
-| `knowledge/style-registry.json` | 已验证标杆视觉形态注册表（`visualCore` 与 `currentTestedPipeline` 解耦） |
-| `scripts/` & `studio/src/` | 三圈热点雷达、配音/生图/视频流水线、Remotion 视频与封面渲染引擎 |
+| `.agents/skills/melo-geo-video/references/` | 参考视频原生看片解构协议与 MiniMax H3 实操手册 |
+| `knowledge/` | 动态账号库、MELO 事实真值库、8 大平台防限流规则库、标杆风格语法库 |
+| `studio/src/components/` | 可复用原子视觉积木（无限画布摄像机、手绘笔触、真手机框、33 转黑胶、均衡字幕） |
+| `studio/src/episodes/` | 每期独立原创视频导演代码目录 |
+| `studio/src/examples/` | 历史参考样片（只读审美语法参考，严禁复用为模板） |
+| `scripts/` | 热点雷达、通用多图生图、免费 H3 真人口播、逐句配音、通用导演渲染器与一键安装脚本 |

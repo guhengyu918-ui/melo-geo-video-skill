@@ -1,16 +1,16 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useVideoConfig } from "remotion";
-import { StageFrame } from "./components/StageFrame";
-import { SubtitleBar } from "./components/SubtitleBar";
-import { ChatDemoScene } from "./scenes/ChatDemoScene";
-import { ConclusionBoardScene } from "./scenes/ConclusionBoardScene";
-import { ComparisonMatrixScene } from "./scenes/ComparisonMatrixScene";
-import { DiagramFlowScene } from "./scenes/DiagramFlowScene";
-import { ExportStemsScene } from "./scenes/ExportStemsScene";
-import { HookArenaScene } from "./scenes/HookArenaScene";
-import { OutroSummaryScene } from "./scenes/OutroSummaryScene";
-import { getTheme } from "./themes";
-import type { AspectMode, EpisodeBeat, EpisodeSpec, ThemeId } from "./types";
+import { StageFrame } from "../components/StageFrame";
+import { SubtitleBar } from "../components/SubtitleBar";
+import { ChatDemoScene } from "../scenes/ChatDemoScene";
+import { ConclusionBoardScene } from "../scenes/ConclusionBoardScene";
+import { ComparisonMatrixScene } from "../scenes/ComparisonMatrixScene";
+import { DiagramFlowScene } from "../scenes/DiagramFlowScene";
+import { ExportStemsScene } from "../scenes/ExportStemsScene";
+import { HookArenaScene } from "../scenes/HookArenaScene";
+import { OutroSummaryScene } from "../scenes/OutroSummaryScene";
+import { getTheme } from "../themes";
+import type { AspectMode, EpisodeBeat, EpisodeSpec, ThemeId } from "../types";
 
 export type EpisodeVideoProps = {
   episode: EpisodeSpec;

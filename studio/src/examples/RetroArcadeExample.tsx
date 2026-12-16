@@ -10,7 +10,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { BalancedSubtitle, type TimedCue } from "./components/BalancedSubtitle";
+import { BalancedSubtitle, type TimedCue } from "../components/BalancedSubtitle";
 
 export interface RetroArcadeCue extends TimedCue {
   audioFile: string;

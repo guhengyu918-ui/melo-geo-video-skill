@@ -1,72 +1,87 @@
 {
-  "version": "1.2",
-  "philosophy": "宁缺毋滥！本库只收录经真实优秀参考视频拆解打磨、跑出高分样片并经用户认可的标杆形态，不提前脑补空壳蓝图凑数。每个形态将「visualCore（视觉与叙事内核）」与「currentTestedPipeline（已验证可直接准确调用的脚本与模型组合）」清晰解耦，并锁定其真正出片的原生画幅；后续每收到新的优质参考视频，再通过解构沉淀逐个扩充。",
+  "version": "2.0",
+  "philosophy": "核心铁律：学的是「风格语法与视听美学」，绝不是套壳换字的死模板！本库只收录经真实优秀参考视频跑通的标杆风格；每期新视频必须根据当期热点从零原创故事线、专属视觉隐喻与全新构图，在 studio/src/episodes/<本期slug>.tsx 现写独立导演代码，严禁往 studio/src/examples/ 历史样片里加填空字段换字复用！",
+  "antiTemplateRule": "严禁复用历史样片 .tsx 的镜头坐标、固定卡片格、旧道具或旧图形隐喻！只复用底层原子积木（studio/src/components/）与底层生产工具脚本（scripts/），每期分镜与画面 100% 围绕当期新热点原创。",
   "aspectPolicy": {
-    "principle": "每个形态默认锁定已验证出片的原生画幅（如无限画布锁定 16:9、真人上下分屏锁定 9:16），绝不为强凑双画幅而硬改构图导致原有灵魂变形。若确需为某个形态开拓新画幅，必须像新形态一样独立重构并经看片验收通过后再登记解锁。"
+    "principle": "因为每期视频均为独立原创导演代码（studio/src/episodes/<slug>.tsx），4 大标杆风格均原生支持横版 16:9（1920×1080）与竖版 9:16（1080×1920）双画幅！核心纪律：严禁把横版硬裁/黑边硬塞成竖版（或反之），必须按目标画幅从零设计原生构图——如真人分屏竖版采用上下分屏、横版采用左右演播室分屏；无限画布横版走 6400×3600 横向地图、竖版走 3600×7200 纵向手账长卷；复古像素横版走街机横版过关、竖版走掌机竖屏视角；2.5D 电影画卷分别按 16:9 宽银幕与 9:16 竖屏胶片原生生图构图。"
   },
   "antiPlasticRedlines": [
-    "严禁拿同一段短 AI 视频镜头 <Loop> 反复循环播放凑时长（画面原地重复、毫无剪辑节奏直接判废片）。",
-    "严禁凭空手绘假 MELO 界面！展示产品必须使用线上真实 h.51melo.com / 51melo.com / 小程序实录画面，或遵循官网极简骨架规范。",
-    "严禁深蓝网格 + 发光青色圆角边框卡片 + 胶囊标签阵列（典型的廉价 AI SaaS/PPT 塑料味）。",
-    "严禁出现「亲测无广」「绝对不是广告」等此地无银三百两的假真诚标签。",
-    "不设僵化教条束缚创意（静态图文、排版叠压等手法完全视参考片气质与真实观感灵活运用），成片以真实剪辑节奏与高级感为准。"
+    "严禁套壳换字：如果新视频的画面骨架、图形隐喻、镜头走向跟往期样片雷同、只是换了配音和文字，直接判 0 分重做！",
+    "严禁封面元数据泄漏：严禁把「白板实测 / 热点拆解 / 深度实测 / AI写歌真实体验 / 无意义年月」印在封面上，无必要绝不硬贴胶囊和印章！",
+    "严禁拿同一段短 AI 视频镜头 <Loop> 反复循环播放凑时长。",
+    "严禁凭空手绘假 MELO 界面！展示产品必须使用线上真实 h.51melo.com / 51melo.com 实录画面，或遵循官网极简骨架与 33 转黑胶规范。",
+    "严禁深蓝网格 + 发光青色圆角边框卡片 + 胶囊标签阵列（廉价 AI SaaS/PPT 塑料味）。",
+    "严禁出现「亲测无广」「绝对不是广告」等此地无银三百两的假真诚标签。"
   ],
   "styles": [
     {
       "id": "h3-split-pop",
-      "name": "01 · 真人出镜上下分屏 × 波普杂志 + 真实 MELO 界面流（主力王牌）",
+      "name": "01 · 真人出镜分屏 × 杂志平面 + 真实界面（支持 9:16 上下分屏 / 16:9 左右分屏）",
       "category": "真人实拍 × 平面设计",
-      "aspect": "9:16",
-      "entryComp": "H3SplitPop-9x16",
+      "aspect": "9:16 & 16:9",
       "status": "production-ready",
-      "provenSample": "outputs/h3-split-suno61/h3_split_suno61_9x16.mp4",
       "allowOfficialMascot": false,
-      "visualCore": "上半屏 42% 自然光感真人口播（松弛朋友聊天态）+ 分界线单行精准字幕 + 下半屏 58% 高饱和波普杂志/奶油纸信息图与真实线上产品界面展示 + 中段实曲全屏 33 转黑胶高光桥接",
-      "currentTestedPipeline": "scripts/generate-h3-presenter.ts（nano-banana-2.1 4:3首帧 + seed-tts-3.0 HTTP 纯干声锁音色 + 免费 h3-normal 4段8s口播）→ 原生看片剪气口+loudnorm=-15 → scripts/generate-pop-bgm.ts → scripts/render-h3-split.ts（同步出 9:16 成片+.srt+配套封面）",
-      "bgmPolicy": "轻快现代节奏感铺底（口播压低至 -16dB），实曲展示段切全屏原声高光",
-      "bestAccounts": ["抖音/视频号/小红书主力口播号", "竞品热点横评", "高转化原生素材"]
+      "styleGrammar": "竖版 9:16 为上 42% 真人口播 + 下 58% 原创平面杂志/真界面；横版 16:9 为左 40% 真人口播演播室 + 右 60% 宽幅平面信息视觉与真界面。分界压克制单行短字幕，围绕当期话题从零原创平面隐喻（报纸剪报、12 分轨波形动画、杂志对比、线上真实 MELO 界面微距展示等），中段切全屏沉浸黑胶播放 MELO 真实原声高光。",
+      "referenceExampleOnly": "studio/src/examples/H3SplitPopExample.tsx（仅供理解审美与比例，严禁复用为模板！）",
+      "reusablePrimitives": [
+        "studio/src/components/EditorialPrimitives.tsx（RealLivePhone / MidnightVinylStage）",
+        "studio/src/components/BalancedSubtitle.tsx",
+        "scripts/generate-h3-presenter.ts（nano-banana-2.1 定妆 + macOS Vision 发丝抠图 + seed-tts-3.0 纯干声 + 免费 h3-normal 口播）",
+        "scripts/generate-pop-bgm.ts / scripts/fetch-brand-logo.ts / scripts/render-director.ts"
+      ],
+      "bgmPolicy": "轻快现代节奏感铺底（口播压低至 -16dB），实曲高光切全屏原声",
+      "bestAccounts": ["抖音/视频号/小红书主力口播号", "竞品与热点横评"]
     },
     {
       "id": "canvas-flow",
-      "name": "02 · 无限画布·边讲边画深度测评流",
+      "name": "02 · 无限画布 · 边讲边画深度拆解（支持 16:9 横向世界 / 9:16 纵向手账长卷）",
       "category": "手绘知识动画",
-      "aspect": "16:9",
-      "entryComp": "CanvasFlow-16x9",
+      "aspect": "16:9 & 9:16",
       "status": "production-ready",
-      "provenSample": "outputs/canvas-flow-a/canvas_flow_16x9.mp4",
       "allowOfficialMascot": false,
-      "visualCore": "6400×3600 连续二维暖纸世界 + 虚拟摄像机平移推拉与结尾拉远全览 + 随讲解实时一笔一划手绘图形与斜线排线 + 景深证据叠层 + 实曲试听桥段",
-      "currentTestedPipeline": "scripts/synthesize-cues.ts（seed-tts-3.0 逐句配音）+ scripts/generate-sfx.ts（柔和绒面音效）+ scripts/render-canvas-flow.ts（CanvasFlow-16x9）",
-      "bgmPolicy": "极简干声主导 + 4% 温润无鼓暖垫 + 柔和绒面微音效",
+      "styleGrammar": "连续二维暖奶油点阵纸世界 + 虚拟摄像机随讲解丝滑平移推拉 + 结尾拉远俯瞰全图：横版 16:9 采用 6400×3600 横向思维世界，竖版 9:16 采用 3600×7200 纵向手账长卷上下穿梭。每期必须围绕新选题从零原创全新画布动线与手绘图形（流程图、因果树、波形图、贴纸证据卡），绝不复用旧样片坐标与文案框！",
+      "referenceExampleOnly": "studio/src/examples/CanvasFlowExample.tsx（仅供理解运镜手感与暖纸材质，严禁复用为模板！）",
+      "reusablePrimitives": [
+        "studio/src/components/CanvasWorld.tsx（InfiniteCanvasCamera / SketchRect / SketchArrowPath / HandCircleLoop / WriteText）",
+        "studio/src/components/RoughPrimitives.tsx（MaskingTape / MarkerHighlight）",
+        "scripts/synthesize-cues.ts（seed-tts-3.0 逐句配音）+ scripts/generate-sfx.ts + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "极简干声主导 + 4% 温润无鼓暖垫 + 柔和绒面微音效 + 4–5s MELO 真实成品曲试听",
       "bestAccounts": ["第三方硬核评测号", "B站/YouTube 深度干货号"]
     },
     {
       "id": "retro-arcade",
-      "name": "03 · 复古像素考古喜剧科普流",
+      "name": "03 · 复古像素反差喜剧科普（支持 16:9 街机横版 / 9:16 竖屏掌机）",
       "category": "趣味剧情动画",
-      "aspect": "16:9",
-      "entryComp": "RetroArcade-16x9",
+      "aspect": "16:9 & 9:16",
       "status": "production-ready",
-      "provenSample": "outputs/retro-arcade-ancient/retro_ancient_16x9.mp4",
       "allowOfficialMascot": false,
-      "visualCore": "复古像素场景 + 历史/科技反差喜剧 + ROUND 1 血条 PK + 朱红印章 + 博物馆文物卡，自然引出 MELO 能力",
-      "currentTestedPipeline": "scripts/synthesize-cues.ts（seed-tts-3.0 俏皮女声）+ scripts/generate-format-audio.ts（8-bit 律动 BGM）+ scripts/render-format.ts RetroArcade-16x9",
-      "bgmPolicy": "欢快魔性 8-bit 律动 BGM + 复古像素音效",
+      "styleGrammar": "纯正复古像素视觉语言 + 俏皮冷幽默旁白 + 欢快 8-bit 律动 BGM + 突然切入真实 MELO 成品曲制造音画反差：横版 16:9 采用宽屏街机/RPG 剧场构图，竖版 9:16 采用复古掌机/纵向塔楼天际线构图。每期必须围绕当期新热点原创全新像素世界观、像素角色与喜剧桥段，严禁复用旧样片道具！",
+      "referenceExampleOnly": "studio/src/examples/RetroArcadeExample.tsx（仅供理解像素风格节奏与 8-bit 反差感，严禁复用为模板！）",
+      "reusablePrimitives": [
+        "studio/src/components/BalancedSubtitle.tsx",
+        "scripts/synthesize-cues.ts（seed-tts-3.0 俏皮女声/男声）",
+        "scripts/generate-format-audio.ts（8-bit 律动 BGM）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "欢快魔性 8-bit 律动 BGM + 复古像素音效 + 实曲反差高潮",
       "bestAccounts": ["B站泛科技趣味科普号", "高完播玩梗科普号"]
     },
     {
       "id": "parallax-cinema",
-      "name": "04 · 2.5D 分层电影画卷流（东方民乐与故事篇）",
-      "category": "电影叙事 × 国风美学",
-      "aspect": "16:9",
-      "entryComp": "ParallaxDoc-16x9",
+      "name": "04 · 2.5D 分层电影画卷（支持 16:9 宽银幕 / 9:16 竖屏胶片）",
+      "category": "电影叙事 × 情绪美学",
+      "aspect": "16:9 & 9:16",
       "status": "production-ready",
-      "provenSample": "outputs/parallax-doc-guofeng/parallax_guofeng_16x9.mp4",
       "allowOfficialMascot": false,
-      "visualCore": "电影级厚涂/水墨插画多层 2.5D 视差推进 + 真实器乐与声景层次展示 + 真实 MELO 国风副歌绽放",
-      "currentTestedPipeline": "scripts/generate-parallax-art.ts（nano-banana-2.1 插画）+ scripts/synthesize-cues.ts（seed-tts-3.0）+ scripts/render-format.ts ParallaxDoc-16x9 + studio/public/music/shanhai.m4a",
-      "bgmPolicy": "全程用真实 MELO 国风/电影感原声曲目随叙事动态起伏",
-      "bestAccounts": ["国风/方言音乐人文号", "节气与全民热点跨界号"]
+      "styleGrammar": "严格按目标画幅（16:9 宽银幕或 9:16 竖屏）为当期主题专门绘制 3–4 张电影级厚涂/水墨/胶片插画，通过 2.5D 视差推进、景深虚化、光尘飘浮、宣纸/胶片克制字幕与 MELO 真实成品曲目全程情绪配乐，营造纪录片与 MV 交融的高级质感；严禁插入任何深蓝圆角塑料表格或复用旧样片插画！",
+      "referenceExampleOnly": "studio/src/examples/ParallaxDocExample.tsx（仅供理解运镜与实曲推拉节奏，严禁复用其旧图与中段蓝灰圆盘！）",
+      "reusablePrimitives": [
+        "studio/src/components/EditorialPrimitives.tsx（FilmGrainOverlay / RealLivePhone / MidnightVinylStage）",
+        "studio/src/components/BalancedSubtitle.tsx",
+        "scripts/generate-art.ts（nano-banana-2.1 批量生成本期专属新插画）+ scripts/synthesize-cues.ts + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "全程用真实 MELO 成品曲目随叙事动态起伏与副歌绽放",
+      "bestAccounts": ["国风/影视OST/情绪人文号", "节气与全民热点跨界号"]
     }
   ]
 }

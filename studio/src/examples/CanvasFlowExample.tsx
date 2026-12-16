@@ -10,8 +10,8 @@ import {
   SketchRect,
   WriteText,
   type CameraKeyframe,
-} from "./components/CanvasWorld";
-import { MaskingTape } from "./components/RoughPrimitives";
+} from "../components/CanvasWorld";
+import { MaskingTape } from "../components/RoughPrimitives";
 
 export interface CanvasCue {
   id: string;

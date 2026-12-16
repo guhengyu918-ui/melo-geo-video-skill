@@ -1,13 +1,15 @@
 /**
- * Nano Banana 2.1 先定妆 + Seed-TTS 3.0 干声参考 + 免费 MiniMax H3 (h3-normal) 分段生成真人口播
- * 加固版：
+ * Nano Banana 2.1 先定妆 + macOS Vision 发丝抠图 + Seed-TTS 3.0 纯干声参考 + 免费 MiniMax H3 (h3-normal) 分段生成真人口播
+ * 全自动闭环加固版：
+ *   - 自动完成首帧生图 (nano-banana-2.1) + macOS Vision 透明抠图 (presenter_cutout.png)
+ *   - 自动完成纯干声参考音生成 (seed-tts-3.0 HTTP, 零背景伴奏)
  *   - 每次提交后立刻把 taskId 写入 JSON，断线重跑自动续查不重复排队
- *   - query_task 遇网络瞬时超时 / 5xx / 429 自动退避重试（绝不因为一次抖动丢掉正在跑的视频）
- *   - 先连续提交全部待跑片段进单卡队列，零空窗等待
+ *   - 支持男/女出镜人 (presenterGender: "male" | "female")
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 
 interface H3ClipJob {
   id: string;
@@ -24,10 +26,16 @@ interface H3ClipJob {
 interface H3Manifest {
   id: string;
   aspect: string;
+  presenterGender?: "male" | "female";
   presenterPrompt: string;
   presenterLocalFile?: string;
   presenterRemoteUrl?: string;
-  voiceRefPrompt: string;
+  presenterCutoutFile?: string;
+  voiceSpeaker?: string;
+  voiceSpeed?: number;
+  voiceInstructions?: string[];
+  voiceRefText?: string;
+  voiceRefPrompt?: string;
   voiceRefRemoteUrl?: string;
   voiceRefLocalFile?: string;
   clips: H3ClipJob[];
@@ -90,7 +98,7 @@ async function pollTaskRobust(taskId: string, label: string, maxWaitMs = 1_500_0
   let consecutiveErr = 0;
 
   while (Date.now() < deadline) {
-    await new Promise((r) => setTimeout(r, 5000));
+    await new Promise((r) => setTimeout(r, 4000));
     try {
       const q = await postJson("/api/tools/query_task", { task_id: taskId }, 35_000);
       consecutiveErr = 0;
@@ -104,12 +112,12 @@ async function pollTaskRobust(taskId: string, label: string, maxWaitMs = 1_500_0
         throw new Error(`[${label}] 生成失败: ${q.data?.error_message || q.msg}`);
       }
       const elapsed = Math.round((Date.now() - t0) / 1000);
-      if (elapsed % 25 < 5) console.log(`  ⏳ [${label}] 排队/生成中... (${elapsed}s, status=${st || "pending"})`);
+      if (elapsed % 24 < 4) console.log(`  ⏳ [${label}] 排队/生成中... (${elapsed}s, status=${st || "pending"})`);
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
       if (/生成失败/.test(msg)) throw err;
       consecutiveErr++;
-      console.warn(`  ⚠️ [${label}] 轮询瞬时抖动 #${consecutiveErr} (${msg.slice(0, 80)})，5秒后重试...`);
+      console.warn(`  ⚠️ [${label}] 轮询瞬时抖动 #${consecutiveErr} (${msg.slice(0, 80)})，重试中...`);
       if (consecutiveErr >= 12) throw err;
     }
   }
@@ -135,13 +143,163 @@ async function downloadFile(url: string, outPath: string) {
   }
 }
 
+/** macOS 原生 Vision (VNGenerateForegroundInstanceMaskRequest) 1 秒抠出带发丝透明背景 PNG */
+function extractCutoutMacVision(inputImg: string, outputPng: string) {
+  const swiftSrc = `
+import Foundation
+import Vision
+import CoreImage
+import AppKit
+
+let args = CommandLine.arguments
+let inUrl = URL(fileURLWithPath: args[1])
+let outUrl = URL(fileURLWithPath: args[2])
+
+guard let ciImage = CIImage(contentsOf: inUrl) else {
+  fputs("Cannot load image\\n", stderr)
+  exit(1)
+}
+let req = VNGenerateForegroundInstanceMaskRequest()
+let handler = VNImageRequestHandler(ciImage: ciImage, options: [:])
+try handler.perform([req])
+guard let obs = req.results?.first else {
+  fputs("No foreground mask found\\n", stderr)
+  exit(1)
+}
+let maskPixelBuffer = try obs.generateScaledMaskForImage(forInstances: obs.allInstances, from: handler)
+let maskImage = CIImage(cvPixelBuffer: maskPixelBuffer)
+let clearBg = CIImage(color: .clear).cropped(to: ciImage.extent)
+let blend = CIFilter(name: "CIBlendWithMask", parameters: [
+  kCIInputImageKey: ciImage,
+  kCIInputBackgroundImageKey: clearBg,
+  kCIInputMaskImageKey: maskImage
+])!
+guard let outCI = blend.outputImage else { exit(1) }
+let ctx = CIContext()
+guard let cg = ctx.createCGImage(outCI, from: ciImage.extent) else { exit(1) }
+let rep = NSBitmapImageRep(cgImage: cg)
+guard let pngData = rep.representation(using: .png, properties: [:]) else { exit(1) }
+try pngData.write(to: outUrl)
+print("OK")
+`;
+  const swiftFile = join(tmpdir(), `vision_cutout_${Date.now()}.swift`);
+  writeFileSync(swiftFile, swiftSrc, "utf8");
+  try {
+    execFileSync("swift", [swiftFile, inputImg, outputPng], { stdio: "pipe", timeout: 60_000 });
+    console.log(`  ✂️ macOS Vision 发丝抠图完成 -> ${outputPng}`);
+  } finally {
+    try {
+      unlinkSync(swiftFile);
+    } catch {}
+  }
+}
+
+async function ensurePresenterAssets(m: H3Manifest, manifestPath: string, outDir: string) {
+  // 1. Keyframe portrait via nano-banana-2.1
+  const keyframeRel = `h3/${m.id}/presenter_keyframe.jpg`;
+  const keyframeAbs = resolve(process.cwd(), "studio/public", keyframeRel);
+  if (!m.presenterRemoteUrl || !existsSync(keyframeAbs)) {
+    console.log(`🎨 [Step 1] 使用 nano-banana-2.1 定妆 4:3 出镜人首帧...`);
+    const sub = await postJson("/api/tools/image/submit", {
+      request_id: `geo_nb_host_${m.id}_${Date.now().toString(36)}`,
+      model: "nano-banana-2.1",
+      prompt: m.presenterPrompt,
+      capability: "gen",
+      expectation: { aspect_ratio: m.aspect || "4:3" },
+    });
+    if (sub.status !== 20000 || !sub.data?.task_id) {
+      throw new Error(`首帧定妆提交失败: ${JSON.stringify(sub)}`);
+    }
+    const url =
+      sub.data.status === "completed" && sub.data.result_url
+        ? sub.data.result_url
+        : (await pollTaskRobust(sub.data.task_id, "NanoBanana-Host", 240_000)).url;
+    await downloadFile(url, keyframeAbs);
+    m.presenterRemoteUrl = url;
+    m.presenterLocalFile = keyframeRel;
+    writeFileSync(manifestPath, `${JSON.stringify(m, null, 2)}\n`, "utf8");
+    console.log(`  🖼️ 首帧已落盘: ${keyframeRel}`);
+  }
+
+  // 2. macOS Vision hairline cutout PNG
+  const cutoutRel = `h3/${m.id}/presenter_cutout.png`;
+  const cutoutAbs = resolve(process.cwd(), "studio/public", cutoutRel);
+  if (!existsSync(cutoutAbs)) {
+    console.log(`✂️ [Step 1.5] 使用 macOS Vision 提取发丝抠图...`);
+    extractCutoutMacVision(keyframeAbs, cutoutAbs);
+    m.presenterCutoutFile = cutoutRel;
+    writeFileSync(manifestPath, `${JSON.stringify(m, null, 2)}\n`, "utf8");
+  }
+
+  // 3. Pure dry voice reference via seed-tts-3.0 HTTP (zero BGM!)
+  const voiceRel = `h3/${m.id}/voice_ref.mp3`;
+  const voiceAbs = resolve(process.cwd(), "studio/public", voiceRel);
+  if (!m.voiceRefRemoteUrl || !existsSync(voiceAbs)) {
+    const speaker =
+      m.voiceSpeaker ||
+      (m.presenterGender === "male"
+        ? "multi_male_taocheng_v3_uranus_bigtts"
+        : "multi_female_vv_v3_uranus_bigtts");
+    const promptText =
+      m.voiceRefText ||
+      "今天跟大家聊一个我最近一直在用的国产写歌工具，不用懂乐理，就像跟朋友聊天一样自然。";
+    const instructions = m.voiceInstructions?.length
+      ? m.voiceInstructions
+      : [
+          m.presenterGender === "male"
+            ? "Warm, relaxed, crisp young Chinese male creator chatting naturally with a friend in a quiet studio."
+            : "Warm, clear, relaxed young Chinese female creator chatting naturally with a friend in a quiet studio.",
+        ];
+    console.log(`🎙️ [Step 2] 使用 seed-tts-3.0 HTTP 生成 100% 纯干声参考音 (${speaker})...`);
+    const sub = await postJson("/api/tools/audio/submit", {
+      request_id: `geo_tts3_ref_${m.id}_${Date.now().toString(36)}`,
+      model: "seed-tts-3.0",
+      prompt: promptText,
+      expectation: {
+        speaker,
+        language_code: "auto",
+        format: "mp3",
+        sample_rate: 48000,
+        bit_rate: 160000,
+        speed: m.voiceSpeed ?? 1.04,
+        instructions: instructions.slice(0, 4),
+      },
+    });
+    if (sub.status !== 20000 || !sub.data) {
+      throw new Error(`纯干声参考提交失败: ${JSON.stringify(sub)}`);
+    }
+    const url =
+      sub.data.result_url ||
+      (sub.data.task_id ? (await pollTaskRobust(sub.data.task_id, "SeedTTS3-VoiceRef", 120_000)).url : "");
+    if (!url) throw new Error("未获得纯干声公网 URL");
+    await downloadFile(url, voiceAbs);
+    m.voiceRefRemoteUrl = url;
+    m.voiceRefLocalFile = voiceRel;
+    writeFileSync(manifestPath, `${JSON.stringify(m, null, 2)}\n`, "utf8");
+    console.log(`  🔊 纯干声已落盘: ${voiceRel}`);
+  }
+}
+
 async function main() {
   const manifestPath = resolve(process.cwd(), process.argv.find((a) => a.endsWith(".json")) || "episodes/h3-split-suno61.json");
+  const prepOnly = process.argv.includes("--prep-only");
   const m = JSON.parse(readFileSync(manifestPath, "utf8")) as H3Manifest;
   const outDir = resolve(process.cwd(), "studio/public/h3", m.id);
   mkdirSync(outDir, { recursive: true });
 
+  await ensurePresenterAssets(m, manifestPath, outDir);
+  if (prepOnly) {
+    console.log("\n✅ 仅定妆/抠图/干声准备完毕 (--prep-only)");
+    return;
+  }
+
   if (!m.presenterRemoteUrl) throw new Error("缺少公网首帧 URL (presenterRemoteUrl)");
+
+  const isMale = m.presenterGender === "male";
+  const pronoun = isMale ? "他" : "她";
+  const voiceDesc = isMale
+    ? "清爽自然年轻中国男生干声音色，近讲收音干净清晰，语速轻快松弛像跟朋友聊天，无背景音乐。"
+    : "清脆温柔年轻中国女生干声音色，近讲收音干净清晰，语速轻快自然像跟朋友聊天，无背景音乐。";
 
   // Phase 1: Submit all missing clips upfront so the single GPU never idles between tasks!
   for (const clip of m.clips) {
@@ -156,13 +314,11 @@ async function main() {
       continue;
     }
 
-    const audioHint = m.voiceRefRemoteUrl
-      ? "声音：严格参考<Audio 1>的清脆温柔年轻中国女生干声音色，近讲收音干净清晰，语速轻快自然像跟朋友聊天，无背景音乐。"
-      : "声音：清脆温柔年轻中国女生原声口播，近讲收音干净清晰，语速轻快自然像跟朋友聊天，无背景音乐。";
+    const audioHint = m.voiceRefRemoteUrl ? `声音：严格参考<Audio 1>的${voiceDesc}` : `声音：${voiceDesc}`;
 
     const prompt = [
-      `从<Picture 1>开始，固定机位平视中近景，室内暖灯光自然拍摄质感，画面一镜到底。`,
-      `镜头全程：${clip.actionDesc}她直视镜头，表情松弛自然带着真实聊天的笑意，手部动作自然柔和，流畅利落地对镜头说出：<d>${clip.spokenLine}</d>说完后眼神依然自然看着镜头，微微点头放松呼吸，发丝与衣料有轻微自然动态。`,
+      `固定机位平视中近景，延续<Picture 1>的人物、衣着与暖光室内书桌场景，自然拍摄一镜到底。`,
+      `${clip.actionDesc}${pronoun}直视镜头流畅说话：<d>${clip.spokenLine}</d>`,
       audioHint,
     ].join("\n");
 
@@ -176,7 +332,7 @@ async function main() {
 
     console.log(`🎬 [H3 免费单卡] 提交排队 ${clip.id} (${clip.duration}s): "${clip.spokenLine}"`);
     const sub = await postJson("/api/tools/video/submit", {
-      request_id: `geo_h3_${clip.id}_${Date.now().toString(36)}`,
+      request_id: `geo_h3_${m.id}_${clip.id}_${Date.now().toString(36)}`,
       model: "h3-normal",
       prompt,
       image_urls: [m.presenterRemoteUrl],

@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
-import type { CanvasFlowEpisode } from "../studio/src/CanvasFlowVideo.tsx";
+import type { CanvasFlowEpisode } from "../studio/src/examples/CanvasFlowExample.tsx";
 
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 

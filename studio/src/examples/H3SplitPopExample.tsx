@@ -11,7 +11,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { splitBalancedLines } from "./components/BalancedSubtitle";
+import { splitBalancedLines } from "../components/BalancedSubtitle";
 
 export interface H3TimedSub {
   startRatio: number;

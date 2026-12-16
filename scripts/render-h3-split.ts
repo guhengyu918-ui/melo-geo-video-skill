@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
-import { computeH3Timeline, type H3SplitEpisode } from "../studio/src/H3SplitPopVideo.tsx";
+import { computeH3Timeline, type H3SplitEpisode } from "../studio/src/examples/H3SplitPopExample.tsx";
 import { DEFAULT_POP_COVER, type PopCoverSpec } from "../studio/src/scenes/PopHumanCover.tsx";
 import type { CoverRatio } from "../studio/src/scenes/CoverCard.tsx";
 

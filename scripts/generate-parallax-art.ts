@@ -1,8 +1,8 @@
 /**
- * 调用秒播 Litegen（Nano Banana 2.1）生成 2.5D 电影叙事插画素材（支持缓存复用，绝不重复计费）
+ * 调用秒播 Litegen（Nano Banana 2.1）生成 2.5D 电影叙事插画素材（支持传入任意 episode JSON 与缓存复用，绝不重复计费）
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
 
 function loadEnvMap(filePath: string): Record<string, string> {
   if (!existsSync(filePath)) return {};
@@ -37,6 +37,7 @@ async function generateImage(prompt: string, outPath: string, aspect = "16:9") {
     console.log(`⏭️ 已存在跳过：${outPath}`);
     return;
   }
+  mkdirSync(dirname(outPath), { recursive: true });
   const { baseUrl, apiKey } = getCreds();
   const reqId = `geo_nb_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
   console.log(`🎨 提交 Nano Banana 生图任务: ${outPath}`);
@@ -59,7 +60,7 @@ async function generateImage(prompt: string, outPath: string, aspect = "16:9") {
 
   let url = sub.data.status === "completed" ? sub.data.result_url : undefined;
   const taskId = sub.data.task_id;
-  const deadline = Date.now() + 180_000;
+  const deadline = Date.now() + 240_000;
   while (!url) {
     await new Promise((r) => setTimeout(r, 3000));
     if (Date.now() > deadline) throw new Error("生图超时");
@@ -85,15 +86,36 @@ async function generateImage(prompt: string, outPath: string, aspect = "16:9") {
 }
 
 async function main() {
-  const dir = resolve(process.cwd(), "studio/public/art");
-  mkdirSync(dir, { recursive: true });
+  const manifestArg = process.argv.find((a) => a.endsWith(".json"));
+  const publicDir = resolve(process.cwd(), "studio/public");
 
+  if (manifestArg) {
+    const ep = JSON.parse(readFileSync(resolve(process.cwd(), manifestArg), "utf8")) as {
+      visuals?: {
+        scene1Image?: string;
+        scene2Image?: string;
+        scene1Prompt?: string;
+        scene2Prompt?: string;
+      };
+    };
+    const v = ep.visuals;
+    if (!v?.scene1Prompt || !v?.scene1Image || !v?.scene2Prompt || !v?.scene2Image) {
+      throw new Error(`Manifest ${manifestArg} 缺少 visuals.scene1/scene2 配置`);
+    }
+    await Promise.all([
+      generateImage(v.scene1Prompt, join(publicDir, v.scene1Image), "16:9"),
+      generateImage(v.scene2Prompt, join(publicDir, v.scene2Image), "16:9"),
+    ]);
+    return;
+  }
+
+  const dir = join(publicDir, "art");
+  mkdirSync(dir, { recursive: true });
   await generateImage(
     "Widescreen cinematic painterly anime documentary illustration, warm dusk sunlight streaming through tall wooden lattice windows into a tranquil modern-traditional Chinese music studio desk, an exquisite wooden pipa and guzheng resting beside studio headphones and a warm glowing desk lamp, drifting golden dust motes, Makoto Shinkai meets warm ink-wash film color palette, rich depth of field, spacious upper composition, no text, no letters, no watermark",
     join(dir, "parallax-scene1-studio.jpg"),
     "16:9",
   );
-
   await generateImage(
     "Widescreen cinematic painterly film art, poetic Chinese landscape where misty ink-blue mountain ridges meet a shimmering golden sunset sea horizon, warm amber clouds, soft drifting golden light particles, deep atmospheric perspective for 2.5D parallax camera move, serene epic mood, high aesthetic editorial illustration, strictly no text, no characters, no watermark",
     join(dir, "parallax-scene2-shanhai.jpg"),
