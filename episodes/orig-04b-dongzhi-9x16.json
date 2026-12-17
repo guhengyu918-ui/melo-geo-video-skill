@@ -1,0 +1,86 @@
+{
+  "id": "orig-04b-dongzhi-9x16",
+  "format": "parallax-cinema",
+  "fps": 24,
+  "speaker": "multi_female_xiaohe_v3_uranus_bigtts",
+  "speed": 0.96,
+  "instructions": [
+    "像深夜电台温柔治愈的女声旁白，松弛细腻、有呼吸感与故事温度，轻声娓娓道来"
+  ],
+  "artworks": [
+    {
+      "file": "art/orig04b_train_window.jpg",
+      "aspect": "9:16",
+      "prompt": "Vertical 9:16 cinematic 35mm anime-film painterly illustration looking through a cozy warm-lit train window at winter dusk, soft snowflakes drifting past distant glowing amber village lights in deep twilight blue snowfields, subtle warm glass reflection, poetic longing and peace, spacious upper and lower composition, strictly no text, no watermark"
+    },
+    {
+      "file": "art/orig04b_winter_table.jpg",
+      "aspect": "9:16",
+      "prompt": "Vertical 9:16 nostalgic warm painterly illustration of a cozy home wooden dining table on Winter Solstice night, steaming porcelain bowl of dumplings and hot tea glowing under a soft amber pendant lamp, a wool knit scarf and paper train ticket resting gently on the wood grain, warm film grain and heartfelt comfort, strictly no text, no letters, no watermark"
+    },
+    {
+      "file": "art/orig04b_starry_home.jpg",
+      "aspect": "9:16",
+      "prompt": "Vertical 9:16 poetic twilight painterly illustration of a quiet snow-dusted lantern lane leading to a warmly lit Chinese courtyard home under a crisp deep-blue winter starry sky, drifting golden snow motes, cinematic emotional warmth, spacious sky for subtle framing, strictly no text, no watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "d01",
+      "text": "冬至快到了，刷到回家车票的那一刻，突然发现今年又只剩最后十几天。",
+      "padSec": 0.4,
+      "audioFile": "voice/orig-04b-dongzhi-9x16/d01_0f11c06fb3.mp3",
+      "durationSec": 6.096,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 146,
+      "totalFrames": 156
+    },
+    {
+      "id": "d02",
+      "text": "有些想对爸妈或爱人说的话，平时总不好意思当面开口。",
+      "padSec": 0.35,
+      "audioFile": "voice/orig-04b-dongzhi-9x16/d02_a089f41c7d.mp3",
+      "durationSec": 4.656,
+      "startSec": 6.496,
+      "startFrame": 156,
+      "speakingFrames": 112,
+      "totalFrames": 120
+    },
+    {
+      "id": "d03",
+      "text": "其实不用懂一点乐理——把这张回家车票的照片，连同你心里那句话发给 MELO 音乐。",
+      "padSec": 0.35,
+      "audioFile": "voice/orig-04b-dongzhi-9x16/d03_3aff0b3dff.mp3",
+      "durationSec": 6.096,
+      "startSec": 11.502,
+      "startFrame": 276,
+      "speakingFrames": 146,
+      "totalFrames": 155
+    },
+    {
+      "id": "d04",
+      "text": "几分钟后，它就能把这一年的风雪和牵挂，翻译成一首只属于你们的温柔民谣。",
+      "padSec": 5.8,
+      "audioFile": "voice/orig-04b-dongzhi-9x16/d04_7dff8824c6.mp3",
+      "durationSec": 6.288,
+      "startSec": 17.948,
+      "startFrame": 431,
+      "speakingFrames": 151,
+      "totalFrames": 290
+    },
+    {
+      "id": "d05",
+      "text": "万物皆可成音乐。打开 MELO 音乐，今年冬天，送给在乎的人一首写满心意的歌。",
+      "padSec": 2.4,
+      "audioFile": "voice/orig-04b-dongzhi-9x16/d05_e062563045.mp3",
+      "durationSec": 6.696,
+      "startSec": 30.036,
+      "startFrame": 721,
+      "speakingFrames": 161,
+      "totalFrames": 218
+    }
+  ],
+  "totalDurationSec": 39.13,
+  "totalFrames": 939
+}

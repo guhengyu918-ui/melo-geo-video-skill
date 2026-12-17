@@ -145,6 +145,19 @@
       "recommendedDropSec": 119.3,
       "chorusQuote": "冬至夜深，锅里翻滚着滚烫的饺子",
       "source": "h.51melo.com-live-generated"
+    },
+    {
+      "id": "night_breeze",
+      "file": "music/melo-custom/night_breeze.m4a",
+      "lrcFile": "music/melo-custom/night_breeze.lrc",
+      "title": "合上屏幕，晚风路过",
+      "language": "zh-CN",
+      "genre": "都市民谣 / 电影感流行 / 木吉他 + 毛毡钢琴 + 大提琴",
+      "mood": ["深夜", "下班", "合上电脑", "晚风", "月光", "治愈男声", "都市民谣", "电影感"],
+      "promptStory": "给忙碌到深夜、终于合上电脑的普通人，记录这一刻安静的晚风、窗外的月光和心里藏了很久的话。",
+      "recommendedDropSec": 218.95,
+      "chorusQuote": "合上屏幕刚好晚风路过，敬每一个认真生活着的你和我",
+      "source": "h.51melo.com-live-generated"
     }
   ]
 }

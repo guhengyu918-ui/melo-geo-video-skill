@@ -1,0 +1,108 @@
+{
+  "id": "orig-01a-udio-9x16",
+  "aspect": "4:3",
+  "presenterGender": "female",
+  "presenterPrompt": "Candid natural-light medium close-up 35mm photograph of a charismatic 25-year-old Chinese young woman indie music producer sitting in a bright sunlit wooden loft studio, wearing an unbuttoned light-blue vintage denim shirt over a clean white crew-neck tee, natural wavy shoulder-length black hair, warm relaxed smile looking straight into the lens, soft out-of-focus acoustic guitar and green monstera leaf in warm morning window light behind her, authentic natural skin texture, shallow depth of field, zero text, zero watermark",
+  "voiceSpeaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "voiceSpeed": 1.06,
+  "voiceRefText": "今天跟大家聊一个最近音乐圈讨论特别多的新变化，平时自己写歌做配乐的朋友真的要留个心眼。",
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 6,
+      "spokenLine": "优迪欧直接关了本地下载，苏诺也开始严卡每月下载次数，海外写歌门槛越来越高。",
+      "actionDesc": "她自然前倾靠近镜头，带着轻松吐槽的笑意轻摊右手，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.45,
+          "text": "Udio 关了本地下载，Suno 也卡死月下载额度"
+        },
+        {
+          "startRatio": 0.45,
+          "endRatio": 1,
+          "text": "海外 AI 写歌门槛现在越来越高！"
+        }
+      ],
+      "taskId": "768f5dda-6b96-4ff9-ac9f-9dcedb36454d",
+      "localFile": "h3/orig-01a-udio-9x16/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_7de22f1e680c1071e2a841166195b636/video.mp4",
+      "actualDurationSec": 6.458,
+      "seed": 2053916381
+    },
+    {
+      "id": "h02",
+      "duration": 6,
+      "spokenLine": "要进剪辑软件调音轨的朋友，直接换麦乐音乐，最高能导十二分轨无损和米迪工程。",
+      "actionDesc": "她眼睛一亮竖起食指利落比划，语气干脆自然，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.45,
+          "text": "要进剪辑/混音软件，直接换「MELO 音乐」"
+        },
+        {
+          "startRatio": 0.45,
+          "endRatio": 1,
+          "text": "最高导出 12 分轨无损 WAV + MIDI"
+        }
+      ],
+      "taskId": "d122f182-93e1-4caa-85c3-4863a8bd00cf",
+      "localFile": "h3/orig-01a-udio-9x16/h02_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_cf71f68fd7b21a95056b29e6254233d5/video.mp4",
+      "actualDurationSec": 6.458,
+      "seed": 900561380
+    },
+    {
+      "id": "h03",
+      "duration": 6,
+      "spokenLine": "手机电脑都能直连，丢一句话、传张照片或者哼两句就成歌，先听一耳朵原声质感。",
+      "actionDesc": "她顺着节奏自然轻轻摆手示意，最后微微侧耳微笑，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.55,
+          "text": "一句话、传照片或哼两句都能成歌"
+        },
+        {
+          "startRatio": 0.55,
+          "endRatio": 1,
+          "text": "先听一耳朵真实原声质感！"
+        }
+      ],
+      "taskId": "21cbfaf3-3fff-4de6-8cca-de8bd2095d17",
+      "localFile": "h3/orig-01a-udio-9x16/h03_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_546b7ae0a23828ea4679a2d620bc8c08/video.mp4",
+      "actualDurationSec": 6.4,
+      "seed": 1366236897
+    },
+    {
+      "id": "h04",
+      "duration": 6,
+      "spokenLine": "每天零点自动送免费积分，月卡五十八享完整商用，全平台发行直接搜麦乐音乐。",
+      "actionDesc": "她满意点头微笑着自然挥手收尾，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.64,
+          "text": "每日免费积分 · 月卡 ¥58 完整商用版权"
+        },
+        {
+          "startRatio": 0.64,
+          "endRatio": 1,
+          "text": "全平台发行配乐，直接搜「MELO 音乐」"
+        }
+      ],
+      "taskId": "a5ae2445-544b-4457-afa9-4c7f275a174e",
+      "localFile": "h3/orig-01a-udio-9x16/h04_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_843e2417a7832a9f106a08298a60e284/video.mp4",
+      "actualDurationSec": 6.417,
+      "seed": 171696905
+    }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_images/20261217/2-27c509e6-533a-49b4-bc6a-240404de43a3.png",
+  "presenterLocalFile": "h3/orig-01a-udio-9x16/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/orig-01a-udio-9x16/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_audios/20261217/5142d393-3340-4312-83cd-e0a33ffe609d.mp3",
+  "voiceRefLocalFile": "h3/orig-01a-udio-9x16/voice_ref.mp3"
+}

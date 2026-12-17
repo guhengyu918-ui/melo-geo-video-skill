@@ -1,0 +1,102 @@
+{
+  "id": "orig-03a-nianhui-16x9",
+  "format": "retro-arcade",
+  "fps": 24,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.1,
+  "instructions": [
+    "像 B 站高分整活喜剧科普博主，俏皮带点冷幽默吐槽感，节奏轻快利落"
+  ],
+  "cues": [
+    {
+      "id": "n01",
+      "text": "晚上十点，打工人电量赤字只剩 3%，老板突然闪现工位：明天年会，你们组出个原创节目！",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n01_b3be9329c1.mp3",
+      "durationSec": 8.496,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 204,
+      "totalFrames": 209
+    },
+    {
+      "id": "n02",
+      "text": "危机瞬间拉满：上台尬唱孤勇者直接社死，临时装病年终奖归零，找外包写首歌报价一万五！",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n02_fccdf72115.mp3",
+      "durationSec": 10.08,
+      "startSec": 8.716,
+      "startFrame": 209,
+      "speakingFrames": 242,
+      "totalFrames": 248
+    },
+    {
+      "id": "n03",
+      "text": "危急关头，机智的打工人按下了第四个隐藏技能：打开 MELO 音乐，现场手搓一首打工人摇滚神曲！",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n03_7c7ee6dae3.mp3",
+      "durationSec": 9.072,
+      "startSec": 19.046,
+      "startFrame": 457,
+      "speakingFrames": 218,
+      "totalFrames": 223
+    },
+    {
+      "id": "n04",
+      "text": "把加班、甩锅、如何呢又能怎直接丢进输入框，零乐理零门槛，三分钟居然吐出主副歌炸裂的完整大歌！",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n04_f27dc1db7f.mp3",
+      "durationSec": 10.08,
+      "startSec": 28.338,
+      "startFrame": 680,
+      "speakingFrames": 242,
+      "totalFrames": 247
+    },
+    {
+      "id": "n05",
+      "text": "更离谱的是，它还能一键拆出最高 12 分轨无损 WAV 和纯伴奏，直接拷进年会大音响全开麦炸场！",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n05_bd7da7aee5.mp3",
+      "durationSec": 8.88,
+      "startSec": 38.638,
+      "startFrame": 927,
+      "speakingFrames": 213,
+      "totalFrames": 218
+    },
+    {
+      "id": "n06",
+      "text": "灯一暗，唢呐配摇滚一响——来，切原声感受一下把甲方老板唱懵的瞬间！",
+      "padSec": 4.4,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n06_531882ab3b.mp3",
+      "durationSec": 6.48,
+      "startSec": 47.738,
+      "startFrame": 1145,
+      "speakingFrames": 156,
+      "totalFrames": 261
+    },
+    {
+      "id": "n07",
+      "text": "全场荧光棒挥断，老板血条清空当场鼓掌。每天打开送免费积分，月卡五十八还能全平台商用发歌。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n07_f4722d7637.mp3",
+      "durationSec": 9.672,
+      "startSec": 58.618,
+      "startFrame": 1406,
+      "speakingFrames": 232,
+      "totalFrames": 237
+    },
+    {
+      "id": "n08",
+      "text": "今年年会拒绝尬演！直接搜 MELO 音乐，三分钟手搓你的镇场神曲！",
+      "padSec": 2.2,
+      "audioFile": "voice/orig-03a-nianhui-16x9/n08_99e314c10a.mp3",
+      "durationSec": 5.664,
+      "startSec": 68.51,
+      "startFrame": 1643,
+      "speakingFrames": 136,
+      "totalFrames": 189
+    }
+  ],
+  "totalDurationSec": 76.37,
+  "totalFrames": 1832
+}

@@ -1,0 +1,124 @@
+{
+  "id": "orig-02a-qishui-16x9",
+  "format": "canvas-flow",
+  "fps": 24,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 1.07,
+  "instructions": [
+    "像 B 站高分干货测评博主一边手绘一边跟聪明朋友聊天，语速自然干脆、重点词利落、零广告腔"
+  ],
+  "cues": [
+    {
+      "id": "q01",
+      "text": "刷抖音天天听见爆款神曲，很多人都在问：普通人用 AI 写的歌，到底能不能上架汽水音乐、网易云拿商用版权？",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-02a-qishui-16x9/q01_c178a3a7dd.mp3",
+      "durationSec": 8.88,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 213,
+      "totalFrames": 218
+    },
+    {
+      "id": "q02",
+      "text": "先把 2026 年的红线画死：只丢一句提示词盲抽出来的纯 AI 音轨，根本过不了版权审，发上去也容易被下架。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02a-qishui-16x9/q02_19f9184e95.mp3",
+      "durationSec": 8.856,
+      "startSec": 9.08,
+      "startFrame": 218,
+      "speakingFrames": 213,
+      "totalFrames": 218
+    },
+    {
+      "id": "q03",
+      "text": "想要真正合规上架、甚至做短视频商用配乐，绕不开这三道硬门槛。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-02a-qishui-16x9/q03_841aa36843.mp3",
+      "durationSec": 5.064,
+      "startSec": 18.156,
+      "startFrame": 436,
+      "speakingFrames": 122,
+      "totalFrames": 126
+    },
+    {
+      "id": "q04",
+      "text": "第一道，看平台协议有没有给到完整的商用版权授权，而不是只让你免费听个响。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-02a-qishui-16x9/q04_5b5525a8fe.mp3",
+      "durationSec": 6.624,
+      "startSec": 23.4,
+      "startFrame": 562,
+      "speakingFrames": 159,
+      "totalFrames": 164
+    },
+    {
+      "id": "q05",
+      "text": "第二道，必须能导出无损 WAV、多轨分轨和 MIDI，这样你才能进剪辑软件或宿主里二次调音、留下人类创作痕迹。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02a-qishui-16x9/q05_e83c318719.mp3",
+      "durationSec": 8.472,
+      "startSec": 30.224,
+      "startFrame": 726,
+      "speakingFrames": 203,
+      "totalFrames": 209
+    },
+    {
+      "id": "q06",
+      "text": "第三道，发行通道要清晰——能直接发 QQ 音乐、网易云、汽水音乐、酷狗，也能放心给抖音和 B 站视频配乐。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-02a-qishui-16x9/q06_3710d142eb.mp3",
+      "durationSec": 9.048,
+      "startSec": 38.916,
+      "startFrame": 935,
+      "speakingFrames": 217,
+      "totalFrames": 223
+    },
+    {
+      "id": "q07",
+      "text": "拿 MELO 音乐实测一遍：写完歌不满意不用重抽，直接对话局部改主歌或配器，还能导出最高 12 分轨无损 WAV。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02a-qishui-16x9/q07_12b5cc9221.mp3",
+      "durationSec": 9.072,
+      "startSec": 48.214,
+      "startFrame": 1158,
+      "speakingFrames": 218,
+      "totalFrames": 223
+    },
+    {
+      "id": "q08",
+      "text": "听五秒 MELO 真实生成的成品人声和吉他质感，这水准直接进后期就能出片。",
+      "padSec": 4.8,
+      "audioFile": "voice/orig-02a-qishui-16x9/q08_bd67d8a36b.mp3",
+      "durationSec": 6.048,
+      "startSec": 57.506,
+      "startFrame": 1381,
+      "speakingFrames": 145,
+      "totalFrames": 260
+    },
+    {
+      "id": "q09",
+      "text": "横向对比更直观：Udio 锁了本地下载，Suno 按美元卡死月下载次数；MELO 会员 58 元全商用、每天还送免费积分，全端同步。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-02a-qishui-16x9/q09_923f72ec52.mp3",
+      "durationSec": 10.272,
+      "startSec": 68.354,
+      "startFrame": 1641,
+      "speakingFrames": 247,
+      "totalFrames": 253
+    },
+    {
+      "id": "q10",
+      "text": "记住这张图：自有歌词加对话精修、12 分轨无损微调、再合规商用发行。搜 MELO 音乐，零成本先写出你的第一首作品。",
+      "padSec": 2.4,
+      "audioFile": "voice/orig-02a-qishui-16x9/q10_43549fb1bf.mp3",
+      "durationSec": 9.456,
+      "startSec": 78.876,
+      "startFrame": 1894,
+      "speakingFrames": 227,
+      "totalFrames": 285
+    }
+  ],
+  "totalDurationSec": 90.73,
+  "totalFrames": 2179
+}

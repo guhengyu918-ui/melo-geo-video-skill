@@ -1,0 +1,482 @@
+{
+  "id": "orig-06a-music-bill-16x9",
+  "format": "studio-pop-briefing",
+  "aspect": "16:9",
+  "fps": 24,
+  "presenterGender": "female",
+  "presenterPrompt": "Authentic natural 35mm cinema medium wide studio shot (16:9 horizontal framing) of a sharp, charismatic 26-year-old Chinese female finance and tech commentator sitting slightly left-of-center behind a minimalist clean matte-white round desk, wearing an elegant textured cream-ivory knit short-sleeve top with delicate fine neckline, natural shoulder-length wavy dark hair, warm confident expressive smile looking directly into the camera lens, relaxed natural posture with hands resting gently on the desk, a sleek matte-black round desktop condenser microphone sitting on the white desk to her right; moody broadcast studio background featuring a soft velvety deep crimson-burgundy curtain ambient glow on the left fading to dark charcoal, and a warm walnut wooden geometric bookshelf on the right holding a softly glowing frosted warm-amber cube table lamp, minimalist art books, and a small beige ceramic vase, crisp soft key light on her face, shallow depth of field, authentic skin texture, zero text, zero watermark, zero logo",
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.07,
+  "instructions": [
+    "像B站百万粉泛财经科技女主播面对面跟聪明朋友算账聊干货，语速明快干脆、吐字清脆有主见、带一点犀利调侃和真诚共情，绝不播音腔，绝不推销广告味"
+  ],
+  "voiceSpeaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "voiceSpeed": 1.07,
+  "voiceInstructions": [
+    "像B站百万粉泛财经科技女主播面对面跟聪明朋友算账聊干货，语速明快干脆、吐字清脆有主见、带一点犀利调侃和真诚共情，绝不播音腔，绝不推销广告味"
+  ],
+  "voiceRefText": "咱们直接拉表算笔硬账，自己写歌不懂乐理，买商用版权肉疼，今天把这笔账一次拆明白。",
+  "artworks": [
+    {
+      "file": "art/orig06a_studio_broll.jpg",
+      "aspect": "16:9",
+      "prompt": "Atmospheric candid 35mm documentary photograph of a cozy late-night independent video editor and music creator workspace in Shanghai, warm desk lamp illuminating studio monitor headphones, mechanical keyboard, and softly out-of-focus editing timeline waveform glow on a wide monitor, rich shallow depth of field, cinematic warm amber and slate teal shadows, strictly zero readable text, zero logos, zero watermark"
+    },
+    {
+      "file": "art/orig06a_watercolor_bg.jpg",
+      "aspect": "16:9",
+      "prompt": "Minimalist airy ultra-light editorial watercolor wash background, soft luminous sky powder-blue on left gently transitioning to pale blush peach-pink on top right, very faint delicate misty mountain-and-soundwave pastel horizon silhouette hugging the bottom edge, 90 percent clean bright airy negative space designed for crisp data charts on top, calm Japanese magazine aesthetic, strictly zero text, zero objects, zero watermark"
+    },
+    {
+      "file": "art/orig06a_shanhai_cover.jpg",
+      "aspect": "1:1",
+      "prompt": "Poetic modern Chinese ink-wash and warm gold-leaf album cover artwork, misty emerald mountain peaks meeting a luminous moonlit sea wave, subtle glowing amber lantern reflections on dark indigo water, refined minimalist fine-art vinyl sleeve aesthetic, strictly zero text, zero letters, zero watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "这是一张商用背景音乐的授权单，只够用一条视频，单首报价两三百起步。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c01_6ac203358a.mp3",
+      "durationSec": 6.048,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 145,
+      "totalFrames": 150
+    },
+    {
+      "id": "c02",
+      "text": "这是海外顶流 AI 写歌软件的价签：按美元扣费，Pro 版每月还卡死只能下载 20 首。",
+      "ttsText": "这是海外顶流AI写歌软件的价签：按美元扣费，Pro版每月还卡死只能下载二十首。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c02_1a25ed76a1.mp3",
+      "durationSec": 6.864,
+      "startSec": 6.268,
+      "startFrame": 150,
+      "speakingFrames": 165,
+      "totalFrames": 170
+    },
+    {
+      "id": "c03",
+      "text": "至于随便截十几秒热门歌当配乐？一旦吃上版权投诉，赔款动辄几千到三万块。",
+      "padSec": 0.3,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c03_70311932d2.mp3",
+      "durationSec": 7.656,
+      "startSec": 13.352,
+      "startFrame": 320,
+      "speakingFrames": 184,
+      "totalFrames": 191
+    },
+    {
+      "id": "c04",
+      "text": "为什么海外 AI 写歌越来越贵、限制越来越多？",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c04_f9a264e992.mp3",
+      "durationSec": 4.08,
+      "startSec": 21.308,
+      "startFrame": 511,
+      "speakingFrames": 98,
+      "totalFrames": 103
+    },
+    {
+      "id": "c05",
+      "text": "发抖音、B站、音乐平台，怎么才不踩版权红线？",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c05_e71e09ec6b.mp3",
+      "durationSec": 4.656,
+      "startSec": 25.588,
+      "startFrame": 614,
+      "speakingFrames": 112,
+      "totalFrames": 117
+    },
+    {
+      "id": "c06",
+      "text": "不懂乐理的普通人，真能把音乐账单打下来吗？",
+      "padSec": 0.32,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c06_5513b071d5.mp3",
+      "durationSec": 3.864,
+      "startSec": 30.444,
+      "startFrame": 731,
+      "speakingFrames": 93,
+      "totalFrames": 100
+    },
+    {
+      "id": "c07",
+      "text": "咱们先拉表算笔硬账：外包编曲动辄几千，单买商用配乐十首就要两三千，海外高阶会员一个月两百多还限下载次数。",
+      "padSec": 0.25,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c07_5634fc7b82.mp3",
+      "durationSec": 10.872,
+      "startSec": 34.628,
+      "startFrame": 831,
+      "speakingFrames": 261,
+      "totalFrames": 267
+    },
+    {
+      "id": "c08",
+      "text": "而国产全能平台 MELO 音乐，月卡只要 58 元，会员直接享完整商用版权，而且每天零点打开就送免费积分。",
+      "ttsText": "而国产全能平台麦乐音乐，月卡只要五十八元，会员直接享完整商用版权，而且每天零点打开就送免费积分。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c08_5a8077c236.mp3",
+      "durationSec": 9.264,
+      "startSec": 45.75,
+      "startFrame": 1098,
+      "speakingFrames": 222,
+      "totalFrames": 228
+    },
+    {
+      "id": "c09",
+      "text": "翻一圈创作者评论区，大家怨念最深的就是三条：下载卡脖子、副歌没法局部改只能瞎抽盲盒，还有中文咬字和民乐总带一股洋罐头味。",
+      "padSec": 0.28,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c09_79c7fb6253.mp3",
+      "durationSec": 12.048,
+      "startSec": 55.234,
+      "startFrame": 1326,
+      "speakingFrames": 289,
+      "totalFrames": 296
+    },
+    {
+      "id": "c10",
+      "text": "打开 MELO 音乐的真实界面就很直觉：不用背英文参数，丢句话、传照片甚至哼两句就能成歌；支持多轮对话局部精修，还能导出 12 分轨无损 WAV 和曲谱，手机电脑全端同步无阉割。",
+      "ttsText": "打开麦乐音乐的真实界面就很直觉：不用背英文参数，丢句话、传照片甚至哼两句就能成歌；支持多轮对话局部精修，还能导出十二分轨无损音源和曲谱，手机电脑全端同步无阉割。",
+      "padSec": 0.28,
+      "audioFile": "voice/orig-06a-music-bill-16x9/c10_fc94989ac7.mp3",
+      "durationSec": 15.456,
+      "startSec": 67.562,
+      "startFrame": 1622,
+      "speakingFrames": 371,
+      "totalFrames": 378
+    }
+  ],
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 8,
+      "spokenLine": "这三笔账把不少博主都算破防了，买版权肉疼，海外工具又卡下载还折腾外币卡。",
+      "actionDesc": "她自然前倾，带着略显无奈又干脆利落的笑意，双手配合节奏轻轻摊开比划，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.41,
+          "text": "这三笔账，把不少博主都算破防了"
+        },
+        {
+          "startRatio": 0.41,
+          "endRatio": 1,
+          "text": "买版权肉疼，海外工具又卡下载还折腾外币卡"
+        }
+      ],
+      "taskId": "ad51b544-729e-42e5-9480-256c5b02f9a6",
+      "localFile": "h3/orig-06a-music-bill-16x9/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_e160ed1fc6e15a052b45e0e89bd0d52e/video.mp4",
+      "actualDurationSec": 7.417,
+      "seed": 1392090364
+    },
+    {
+      "id": "h02",
+      "duration": 7,
+      "spokenLine": "最关键是纯国产合规，不用折腾外币卡，写的歌直接就能商用发行。",
+      "actionDesc": "她眼前一亮，神情轻快笃定，右手竖起食指干脆利落地点题强调，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.56,
+          "text": "最关键是纯国产合规，不用折腾外币卡"
+        },
+        {
+          "startRatio": 0.56,
+          "endRatio": 1,
+          "text": "写的歌直接就能商用发行"
+        }
+      ],
+      "taskId": "196a8a30-48fc-4438-ab11-19252500fb3a",
+      "localFile": "h3/orig-06a-music-bill-16x9/h02_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_cf5e6e83e80d5b512599dd5b95c786a8/video.mp4",
+      "actualDurationSec": 6,
+      "seed": 1457134189
+    },
+    {
+      "id": "h03",
+      "duration": 7,
+      "spokenLine": "账算明白了，好不好用耳朵说了算。直接听一段麦乐音乐生成的国风原声。",
+      "actionDesc": "她嘴角带笑，从容摊手示意，尾声微微侧头做出倾听的优雅手势，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.48,
+          "text": "账算明白了，好不好用耳朵说了算"
+        },
+        {
+          "startRatio": 0.48,
+          "endRatio": 1,
+          "text": "直接听一段 MELO 音乐生成的国风原声——"
+        }
+      ],
+      "taskId": "e357b2bb-b190-47e2-bc35-82a8a0e8f82f",
+      "localFile": "h3/orig-06a-music-bill-16x9/h03_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_8c6f3bb2ba9726aa86a214d820d6e614/video.mp4",
+      "actualDurationSec": 6.8,
+      "seed": 841943406
+    },
+    {
+      "id": "h04",
+      "duration": 8,
+      "spokenLine": "说到底，大家不是舍不得为好音乐花钱，是不想把热情耗在版权扯皮和试错账单上。",
+      "actionDesc": "她神情变得柔和真诚，微微前倾眼神诚恳，双手轻合随着语气缓慢舒展，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.47,
+          "text": "说到底，大家不是舍不得为好音乐花钱"
+        },
+        {
+          "startRatio": 0.47,
+          "endRatio": 1,
+          "text": "是不想把热情耗在版权扯皮和试错账单上"
+        }
+      ],
+      "taskId": "2c503a51-2418-4e84-9cfe-e2b055387737",
+      "localFile": "h3/orig-06a-music-bill-16x9/h04_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_4674459e832db9d02bdda5be03b57d34/video.mp4",
+      "actualDurationSec": 7.625,
+      "seed": 1156202954
+    },
+    {
+      "id": "h05",
+      "duration": 8,
+      "spokenLine": "让普通人也能低门槛把心事唱成歌，直接搜麦乐音乐领免费积分试试，我们下期见！",
+      "actionDesc": "她露出温暖舒心的笑容，笃定点头，最后自然向镜头挥手告别，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.42,
+          "text": "让普通人也能低门槛把心事唱成歌"
+        },
+        {
+          "startRatio": 0.42,
+          "endRatio": 1,
+          "text": "直接搜「MELO 音乐」领免费积分试试，我们下期见！"
+        }
+      ],
+      "taskId": "3c423fb5-e67d-45ed-b5e4-493d81dc9229",
+      "localFile": "h3/orig-06a-music-bill-16x9/h05_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_3c01100a3a1b3e14a390223251437cf1/video.mp4",
+      "actualDurationSec": 7.708,
+      "seed": 398939180
+    }
+  ],
+  "totalDurationSec": 129.63,
+  "totalFrames": 3111,
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_images/20261217/1-25d212d9-56c5-44c6-a669-b2ab6eb5eadb.png",
+  "presenterLocalFile": "h3/orig-06a-music-bill-16x9/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/orig-06a-music-bill-16x9/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_audios/20261217/ded7ca03-7ccd-4a48-85ec-91d6cc4914db.mp3",
+  "voiceRefLocalFile": "h3/orig-06a-music-bill-16x9/voice_ref.mp3",
+  "srtEntries": [
+    {
+      "startSec": 0,
+      "endSec": 2.8224,
+      "text": "这是一张商用背景音乐的授权单"
+    },
+    {
+      "startSec": 2.8224,
+      "endSec": 4.2336,
+      "text": "只够用一条视频"
+    },
+    {
+      "startSec": 4.2336,
+      "endSec": 6.048,
+      "text": "单首报价两三百起步"
+    },
+    {
+      "startSec": 6.25,
+      "endSec": 10.008857142857144,
+      "text": "这是海外顶流 AI 写歌软件的价签，按美元扣费"
+    },
+    {
+      "startSec": 10.008857142857144,
+      "endSec": 13.114,
+      "text": "Pro 版每月还卡死只能下载 20 首"
+    },
+    {
+      "startSec": 13.333333333333334,
+      "endSec": 16.813333333333333,
+      "text": "至于随便截十几秒热门歌当配乐？"
+    },
+    {
+      "startSec": 16.813333333333333,
+      "endSec": 18.669333333333334,
+      "text": "一旦吃上版权投诉"
+    },
+    {
+      "startSec": 18.669333333333334,
+      "endSec": 20.989333333333335,
+      "text": "赔款动辄几千到三万块"
+    },
+    {
+      "startSec": 21.291666666666668,
+      "endSec": 24.3325,
+      "text": "这三笔账，把不少博主都算破防了"
+    },
+    {
+      "startSec": 24.3325,
+      "endSec": 28.708333333333336,
+      "text": "买版权肉疼，海外工具又卡下载还折腾外币卡"
+    },
+    {
+      "startSec": 28.708333333333332,
+      "endSec": 32.788333333333334,
+      "text": "为什么海外 AI 写歌越来越贵、限制越来越多？"
+    },
+    {
+      "startSec": 33,
+      "endSec": 35.438857142857145,
+      "text": "发抖音、B站、音乐平台"
+    },
+    {
+      "startSec": 35.438857142857145,
+      "endSec": 37.656,
+      "text": "怎么才不踩版权红线？"
+    },
+    {
+      "startSec": 37.875,
+      "endSec": 39.4206,
+      "text": "不懂乐理的普通人"
+    },
+    {
+      "startSec": 39.4206,
+      "endSec": 41.739,
+      "text": "真能把音乐账单打下来吗？"
+    },
+    {
+      "startSec": 43.291666666666664,
+      "endSec": 45.33016666666666,
+      "text": "咱们先拉表算笔硬账"
+    },
+    {
+      "startSec": 45.33016666666666,
+      "endSec": 47.14216666666666,
+      "text": "外包编曲动辄几千"
+    },
+    {
+      "startSec": 47.14216666666666,
+      "endSec": 50.086666666666666,
+      "text": "单买商用配乐十首就要两三千"
+    },
+    {
+      "startSec": 50.086666666666666,
+      "endSec": 54.163666666666664,
+      "text": "海外高阶会员一个月两百多还限下载次数"
+    },
+    {
+      "startSec": 54.416666666666664,
+      "endSec": 57.252585034013606,
+      "text": "而国产全能平台 MELO 音乐"
+    },
+    {
+      "startSec": 57.252585034013606,
+      "endSec": 58.95413605442177,
+      "text": "月卡只要 58 元"
+    },
+    {
+      "startSec": 58.95413605442177,
+      "endSec": 61.03380952380952,
+      "text": "会员直接享完整商用版权"
+    },
+    {
+      "startSec": 61.03380952380952,
+      "endSec": 63.68066666666667,
+      "text": "而且每天零点打开就送免费积分"
+    },
+    {
+      "startSec": 63.916666666666664,
+      "endSec": 67.27666666666667,
+      "text": "最关键是纯国产合规，不用折腾外币卡"
+    },
+    {
+      "startSec": 67.27666666666667,
+      "endSec": 69.91666666666666,
+      "text": "写的歌直接就能商用发行"
+    },
+    {
+      "startSec": 71.08333333333333,
+      "endSec": 73.01961904761905,
+      "text": "翻一圈创作者评论区"
+    },
+    {
+      "startSec": 73.01961904761905,
+      "endSec": 75.38619047619048,
+      "text": "大家怨念最深的就是三条"
+    },
+    {
+      "startSec": 75.38619047619048,
+      "endSec": 79.47390476190476,
+      "text": "下载卡脖子、副歌没法局部改只能瞎抽盲盒"
+    },
+    {
+      "startSec": 79.47390476190476,
+      "endSec": 83.13133333333333,
+      "text": "还有中文咬字和民乐总带一股洋罐头味"
+    },
+    {
+      "startSec": 83.41666666666667,
+      "endSec": 86.95478714859438,
+      "text": "打开 MELO 音乐的真实界面就很直觉"
+    },
+    {
+      "startSec": 86.95478714859438,
+      "endSec": 88.25830522088354,
+      "text": "不用背英文参数"
+    },
+    {
+      "startSec": 88.25830522088354,
+      "endSec": 91.2377751004016,
+      "text": "丢句话、传照片甚至哼两句就能成歌"
+    },
+    {
+      "startSec": 91.2377751004016,
+      "endSec": 93.0999437751004,
+      "text": "支持多轮对话局部精修"
+    },
+    {
+      "startSec": 93.0999437751004,
+      "endSec": 96.824281124498,
+      "text": "还能导出 12 分轨无损 WAV 和曲谱"
+    },
+    {
+      "startSec": 96.824281124498,
+      "endSec": 98.87266666666667,
+      "text": "手机电脑全端同步无阉割"
+    },
+    {
+      "startSec": 99.16666666666667,
+      "endSec": 102.42666666666668,
+      "text": "账算明白了，好不好用耳朵说了算"
+    },
+    {
+      "startSec": 102.42666666666668,
+      "endSec": 105.95833333333334,
+      "text": "直接听一段 MELO 音乐生成的国风原声——"
+    },
+    {
+      "startSec": 113.54166666666667,
+      "endSec": 117.12541666666667,
+      "text": "说到底，大家不是舍不得为好音乐花钱"
+    },
+    {
+      "startSec": 117.12541666666667,
+      "endSec": 121.16666666666667,
+      "text": "是不想把热情耗在版权扯皮和试错账单上"
+    },
+    {
+      "startSec": 121.16666666666667,
+      "endSec": 124.40416666666667,
+      "text": "让普通人也能低门槛把心事唱成歌"
+    },
+    {
+      "startSec": 124.40416666666667,
+      "endSec": 128.875,
+      "text": "直接搜「MELO 音乐」领免费积分试试，我们下期见！"
+    }
+  ]
+}

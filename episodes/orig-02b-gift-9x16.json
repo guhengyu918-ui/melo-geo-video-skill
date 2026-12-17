@@ -1,0 +1,102 @@
+{
+  "id": "orig-02b-gift-9x16",
+  "format": "canvas-flow",
+  "fps": 24,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.04,
+  "instructions": [
+    "像小红书高赞温柔闺蜜分享宝藏灵感，轻松真诚有笑意，语速自然舒服，完全没有推销味"
+  ],
+  "cues": [
+    {
+      "id": "g01",
+      "text": "年底过生日、纪念日送礼物真别再买口红香水了，今年最戳人的礼物，是给 TA 写一首带名字的专属歌。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02b-gift-9x16/g01_1df77fadd8.mp3",
+      "durationSec": 8.88,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 213,
+      "totalFrames": 218
+    },
+    {
+      "id": "g02",
+      "text": "完全不懂乐理、五音不全也照样能做，三步手把手画给你看。",
+      "padSec": 0.18,
+      "audioFile": "voice/orig-02b-gift-9x16/g02_906b300d82.mp3",
+      "durationSec": 5.064,
+      "startSec": 9.1,
+      "startFrame": 218,
+      "speakingFrames": 122,
+      "totalFrames": 126
+    },
+    {
+      "id": "g03",
+      "text": "第一步，打开 MELO 音乐，把你们最喜欢的一张合照直接传进去，再写两句只有你们懂的回忆和 TA 的名字。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02b-gift-9x16/g03_ec0973ed57.mp3",
+      "durationSec": 9.072,
+      "startSec": 14.344,
+      "startFrame": 344,
+      "speakingFrames": 218,
+      "totalFrames": 223
+    },
+    {
+      "id": "g04",
+      "text": "第二步，选对方最爱的风格——校园民谣、温柔 R&B、甚至粤语老歌都行，还能哼两句让它顺着你的旋律编曲。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02b-gift-9x16/g04_151df7b04d.mp3",
+      "durationSec": 9.888,
+      "startSec": 23.636,
+      "startFrame": 567,
+      "speakingFrames": 237,
+      "totalFrames": 243
+    },
+    {
+      "id": "g05",
+      "text": "第三步，哪里觉得差点意思，不用重头来，像聊天一样跟它说「把副歌改成木吉他、情绪再暖一点」就能局部精修。",
+      "padSec": 0.24,
+      "audioFile": "voice/orig-02b-gift-9x16/g05_a9081db19e.mp3",
+      "durationSec": 10.296,
+      "startSec": 33.744,
+      "startFrame": 810,
+      "speakingFrames": 247,
+      "totalFrames": 253
+    },
+    {
+      "id": "g06",
+      "text": "直接听几秒 MELO 真实写出来的温暖民谣原声，戴上耳机真的会起鸡皮疙瘩。",
+      "padSec": 4.9,
+      "audioFile": "voice/orig-02b-gift-9x16/g06_4c3d654715.mp3",
+      "durationSec": 6.264,
+      "startSec": 44.28,
+      "startFrame": 1063,
+      "speakingFrames": 150,
+      "totalFrames": 268
+    },
+    {
+      "id": "g07",
+      "text": "每天零点打开都会自动重置免费积分，轻度写歌零成本就能体验，满意还能导无损音频做成视频送给 TA。",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-02b-gift-9x16/g07_81d31ae628.mp3",
+      "durationSec": 9.864,
+      "startSec": 55.444,
+      "startFrame": 1331,
+      "speakingFrames": 237,
+      "totalFrames": 242
+    },
+    {
+      "id": "g08",
+      "text": "这份比发朋友圈还简单的浪漫，快去搜 MELO 音乐试试吧。",
+      "padSec": 2.2,
+      "audioFile": "voice/orig-02b-gift-9x16/g08_ad1db47980.mp3",
+      "durationSec": 4.464,
+      "startSec": 65.528,
+      "startFrame": 1573,
+      "speakingFrames": 107,
+      "totalFrames": 160
+    }
+  ],
+  "totalDurationSec": 72.19,
+  "totalFrames": 1733
+}

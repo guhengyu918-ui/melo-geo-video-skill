@@ -1,0 +1,142 @@
+{
+  "id": "orig-05a-origami-song",
+  "format": "origami-editorial-cinema",
+  "fps": 24,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 0.96,
+  "instructions": [
+    "像老朋友深夜散步聊天的温和克制独白男声，语气从容、微带思辨感与呼吸停顿，绝不播音腔，绝不推销广告味"
+  ],
+  "artworks": [
+    {
+      "file": "art/orig05a_paper_grain.jpg",
+      "aspect": "16:9",
+      "prompt": "Uniform seamless fine-art vintage archival cotton watercolor paper texture, subtle warm mineral charcoal-neutral mid-gray tone with delicate organic paper tooth and very soft analog film grain, completely flat even lighting, abstract surface texture only, strictly zero objects, zero illustrations, zero text, zero borders, zero watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "c01",
+      "text": "最近，AI 写歌又进化了。几秒钟，就能批量生成一整张专辑。",
+      "padSec": 0.45,
+      "audioFile": "voice/orig-05a-origami-song/c01_2dc4ac1b15.mp3",
+      "durationSec": 4.872,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 117,
+      "totalFrames": 128
+    },
+    {
+      "id": "c02",
+      "text": "旋律工整，配器标准，可刷了一晚上榜单，心里却突然有点空。",
+      "padSec": 0.55,
+      "audioFile": "voice/orig-05a-origami-song/c02_ada404bd55.mp3",
+      "durationSec": 5.664,
+      "startSec": 5.322,
+      "startFrame": 128,
+      "speakingFrames": 136,
+      "totalFrames": 149
+    },
+    {
+      "id": "c03",
+      "text": "我们每天被算法推送几百首歌，却越来越难，听见一首真正写给自己的歌。",
+      "padSec": 0.45,
+      "audioFile": "voice/orig-05a-origami-song/c03_c9ea1361aa.mp3",
+      "durationSec": 5.448,
+      "startSec": 11.536,
+      "startFrame": 277,
+      "speakingFrames": 131,
+      "totalFrames": 142
+    },
+    {
+      "id": "c04",
+      "text": "以前写歌是少数人的特权，要懂和声、会编曲、花钱进棚，普通人连门都摸不到。",
+      "padSec": 0.5,
+      "audioFile": "voice/orig-05a-origami-song/c04_2a4bbb17eb.mp3",
+      "durationSec": 6.648,
+      "startSec": 17.434,
+      "startFrame": 419,
+      "speakingFrames": 160,
+      "totalFrames": 172
+    },
+    {
+      "id": "c05",
+      "text": "当 AI 把作曲的技术成本打到近乎为零，真正稀缺的，从来不是音符。",
+      "padSec": 0.45,
+      "audioFile": "voice/orig-05a-origami-song/c05_6a91b37eff.mp3",
+      "durationSec": 5.28,
+      "startSec": 24.582,
+      "startFrame": 591,
+      "speakingFrames": 127,
+      "totalFrames": 138
+    },
+    {
+      "id": "c06",
+      "text": "算法擅长复制好听的旋律，却写不出你加班到深夜、推开门闻到的那阵晚风。",
+      "padSec": 0.55,
+      "audioFile": "voice/orig-05a-origami-song/c06_d70889a20e.mp3",
+      "durationSec": 5.856,
+      "startSec": 30.312,
+      "startFrame": 729,
+      "speakingFrames": 141,
+      "totalFrames": 154
+    },
+    {
+      "id": "c07",
+      "text": "所以反过来想，AI 写歌真正的意义，不是取代音乐人，而是把表达权，还给每个不懂乐理的普通人。",
+      "padSec": 0.45,
+      "audioFile": "voice/orig-05a-origami-song/c07_279ded63b5.mp3",
+      "durationSec": 8.28,
+      "startSec": 36.718,
+      "startFrame": 883,
+      "speakingFrames": 199,
+      "totalFrames": 210
+    },
+    {
+      "id": "c08",
+      "text": "像国产全能 AI 音乐平台 MELO 音乐，不用懂英文参数，打一句话、传张照片或者哼两句就能成歌，还能像和制作人聊天一样局部精修，导出十二分轨无损音源，商用版权清清楚楚。",
+      "padSec": 0.5,
+      "audioFile": "voice/orig-05a-origami-song/c08_14bf7cce9a.mp3",
+      "durationSec": 13.464,
+      "startSec": 45.448,
+      "startFrame": 1093,
+      "speakingFrames": 323,
+      "totalFrames": 335
+    },
+    {
+      "id": "c09",
+      "text": "刚刚，我用 MELO 给深夜刚合上电脑的普通人，现场写了这一首——",
+      "padSec": 11.5,
+      "audioFile": "voice/orig-05a-origami-song/c09_552acf86d6.mp3",
+      "durationSec": 4.872,
+      "startSec": 59.412,
+      "startFrame": 1428,
+      "speakingFrames": 117,
+      "totalFrames": 393
+    },
+    {
+      "id": "c10",
+      "text": "这是一个声音过载的时代，也是一个普通人终于能亲手把心事唱成歌的时代。",
+      "padSec": 0.55,
+      "audioFile": "voice/orig-05a-origami-song/c10_64bac165f1.mp3",
+      "durationSec": 6.264,
+      "startSec": 75.784,
+      "startFrame": 1821,
+      "speakingFrames": 150,
+      "totalFrames": 164
+    },
+    {
+      "id": "c11",
+      "text": "今晚别急着划走。打开 MELO 音乐，把你心里那句话，写成一首只属于你的歌。",
+      "padSec": 2.2,
+      "audioFile": "voice/orig-05a-origami-song/c11_1fc1e8ce50.mp3",
+      "durationSec": 5.256,
+      "startSec": 82.598,
+      "startFrame": 1985,
+      "speakingFrames": 126,
+      "totalFrames": 179
+    }
+  ],
+  "totalDurationSec": 90.05,
+  "totalFrames": 2164
+}

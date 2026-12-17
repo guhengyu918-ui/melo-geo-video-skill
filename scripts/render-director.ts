@@ -59,8 +59,17 @@ async function main() {
   });
 
   if (!coversOnly && compId) {
-    // Auto-export .srt if manifest contains cues (startSec + durationSec) or H3 split clips
-    if (Array.isArray(episode?.cues) && episode.cues.length > 0) {
+    // Auto-export .srt if manifest contains explicit srtEntries, cues (startSec + durationSec), or H3 split clips
+    if (Array.isArray(episode?.srtEntries) && episode.srtEntries.length > 0) {
+      const srtPath = outPath.replace(/\.mp4$/i, ".srt");
+      const lines = episode.srtEntries
+        .map((c: { startSec: number; endSec: number; text: string }, i: number) => {
+          return `${i + 1}\n${fmtSrt(c.startSec)} --> ${fmtSrt(c.endSec)}\n${c.text || ""}\n`;
+        })
+        .join("\n");
+      writeFileSync(srtPath, lines, "utf8");
+      console.log(`📝 外挂字幕 (精确混排): ${srtPath}`);
+    } else if (Array.isArray(episode?.cues) && episode.cues.length > 0) {
       const srtPath = outPath.replace(/\.mp4$/i, ".srt");
       const lines = episode.cues
         .map((c: { startSec?: number; durationSec?: number; text?: string }, i: number) => {

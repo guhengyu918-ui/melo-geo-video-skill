@@ -1,0 +1,97 @@
+{
+  "id": "orig-04a-taipingnian-16x9",
+  "format": "parallax-cinema",
+  "fps": 24,
+  "speaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "speed": 0.98,
+  "instructions": [
+    "像央视文化纪录片旁白，温润克制、娓娓道来，声音有质感与留白感，绝不浮夸推销"
+  ],
+  "artworks": [
+    {
+      "file": "art/orig04a_song_lantern.jpg",
+      "aspect": "16:9",
+      "prompt": "Breathtaking widescreen cinematic painterly illustration inspired by Song Dynasty Jiangnan architecture, an ancient arched stone bridge and warm lantern-lit riverside wooden pavilion glowing softly in misty twilight rain, deep ink-teal water reflections and drifting golden lantern embers, film grain, Makoto Shinkai meets classical Chinese ink-wash painting, vast atmospheric depth, strictly no text, no letters, no watermark"
+    },
+    {
+      "file": "art/orig04a_pipa_macro.jpg",
+      "aspect": "16:9",
+      "prompt": "Ultra-cinematic widescreen painterly close-up still life of a handcrafted rosewood Chinese pipa and bamboo flute resting on aged Xuan rice paper beside flickering warm beeswax candlelight, delicate golden dust motes floating in warm amber shadows, tactile wood and silk string texture, shallow depth of field, high-art editorial documentary mood, strictly no text, no watermark"
+    },
+    {
+      "file": "art/orig04a_mountain_dawn.jpg",
+      "aspect": "16:9",
+      "prompt": "Epic widescreen poetic Chinese ink-gold landscape painting at sunrise, layered misty cyan-indigo mountain ridges breaking through glowing amber-gold sea of clouds, a solitary graceful ancient pavilion silhouette on a distant ridge, serene soaring grandeur for 2.5D parallax camera push-in, strictly no text, no characters, no watermark"
+    }
+  ],
+  "cues": [
+    {
+      "id": "p01",
+      "text": "今年《太平年》和《逐玉》轮番刷屏，很多人二刷时才发现，最先让人破防的，往往是那一段国风配乐。",
+      "padSec": 0.35,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p01_44d1d5825f.mp3",
+      "durationSec": 7.464,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 179,
+      "totalFrames": 188
+    },
+    {
+      "id": "p02",
+      "text": "可普通人想用 AI 写一首真正有味道的国风歌，最怕的，就是出来一股塑料电音味。",
+      "padSec": 0.3,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p02_b13040cf91.mp3",
+      "durationSec": 6.264,
+      "startSec": 7.814,
+      "startFrame": 188,
+      "speakingFrames": 150,
+      "totalFrames": 158
+    },
+    {
+      "id": "p03",
+      "text": "真正的东方声景，藏在二胡的滑音、琵琶的轮指、唢呐的爆发，和古筝余韵里的留白。",
+      "padSec": 0.35,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p03_1eed66ccfe.mp3",
+      "durationSec": 6.648,
+      "startSec": 14.378,
+      "startFrame": 346,
+      "speakingFrames": 160,
+      "totalFrames": 168
+    },
+    {
+      "id": "p04",
+      "text": "在 MELO 音乐里，八大民乐与粤语、闽南语、藏语等六大方言都被深度精调，不再套机械模板。",
+      "padSec": 0.3,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p04_119a77db31.mp3",
+      "durationSec": 8.088,
+      "startSec": 21.376,
+      "startFrame": 514,
+      "speakingFrames": 194,
+      "totalFrames": 201
+    },
+    {
+      "id": "p05",
+      "text": "哪怕是一首八分钟长篇叙事大歌，也能拆出十二分轨无损原声——安静听三秒，这就是 MELO 写的《山海》。",
+      "padSec": 5.4,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p05_a2640bd67d.mp3",
+      "durationSec": 8.064,
+      "startSec": 29.764,
+      "startFrame": 715,
+      "speakingFrames": 194,
+      "totalFrames": 323
+    },
+    {
+      "id": "p06",
+      "text": "懂民乐的筋骨，也懂中文的呼吸。打开 MELO 音乐，把你心里那片江湖，翻译成歌。",
+      "padSec": 2.4,
+      "audioFile": "voice/orig-04a-taipingnian-16x9/p06_46a9a765a5.mp3",
+      "durationSec": 6.48,
+      "startSec": 43.228,
+      "startFrame": 1038,
+      "speakingFrames": 156,
+      "totalFrames": 213
+    }
+  ],
+  "totalDurationSec": 52.11,
+  "totalFrames": 1251
+}

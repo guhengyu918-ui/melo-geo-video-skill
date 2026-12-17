@@ -1,0 +1,108 @@
+{
+  "id": "orig-01b-lyria-16x9",
+  "aspect": "3:4",
+  "presenterGender": "male",
+  "presenterPrompt": "Candid natural 35mm medium portrait of a sharp, approachable 27-year-old Chinese male music-tech creator sitting at an evening walnut studio desk, wearing a dark charcoal overshirt over a clean off-white tee, relaxed confident smile facing camera, warm amber desk lamp bokeh and softly blurred studio monitor speaker in dark moody room behind him, authentic natural lighting and skin texture, shallow depth of field, zero text, zero watermark",
+  "voiceSpeaker": "multi_male_taocheng_v3_uranus_bigtts",
+  "voiceSpeed": 1.05,
+  "voiceRefText": "这两天大家都在刷谷歌新发布的音乐模型，今天我把收费方式和实测体验一次拆明白。",
+  "clips": [
+    {
+      "id": "h01",
+      "duration": 6,
+      "spokenLine": "谷歌刚发的利瑞亚四号确实能改分轨，但接口按次收美元，还没有免费试用额度。",
+      "actionDesc": "他微微前倾，神情淡定理性，左手自然摊开比划，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.46,
+          "text": "谷歌刚发 Lyria 4，主打定向局部改分轨"
+        },
+        {
+          "startRatio": 0.46,
+          "endRatio": 1,
+          "text": "但接口按次收美元，还没有免费试用额度！"
+        }
+      ],
+      "taskId": "612d110b-8f16-41cb-bc21-68e0cc090e21",
+      "localFile": "h3/orig-01b-lyria-16x9/h01_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_7bfa579f323e79079bb169a410a82025/video.mp4",
+      "actualDurationSec": 6.0,
+      "seed": 1805477332
+    },
+    {
+      "id": "h02",
+      "duration": 6,
+      "spokenLine": "国内创作者不用硬折腾，打开麦乐音乐，全端同步而且每天零点自动重置免费积分。",
+      "actionDesc": "他展露轻松笑意，自然竖起右手食指点题，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.34,
+          "text": "国内创作者真不用硬折腾海外账单"
+        },
+        {
+          "startRatio": 0.34,
+          "endRatio": 1,
+          "text": "「MELO 音乐」全端同步，每日自动送免费积分"
+        }
+      ],
+      "taskId": "4ff78d1e-d011-4dbc-8b04-6ea9cfecc7e0",
+      "localFile": "h3/orig-01b-lyria-16x9/h02_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_48bc4a134945af48c2db70d174a05913/video.mp4",
+      "actualDurationSec": 6.1,
+      "seed": 1636759348
+    },
+    {
+      "id": "h03",
+      "duration": 6,
+      "spokenLine": "不仅能多轮对话局部修改，还能导出十二分轨无损和八分钟完整大歌，来听首日语原声。",
+      "actionDesc": "他一边说话一边从容比划手势，尾声微笑示意聆听，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.78,
+          "text": "支持对话局部精修 · 12 分轨无损 · 8 分钟大歌"
+        },
+        {
+          "startRatio": 0.78,
+          "endRatio": 1,
+          "text": "直接听一首真实生成的日语原声！"
+        }
+      ],
+      "taskId": "7c510289-b935-4fc5-9448-108b4e88a01f",
+      "localFile": "h3/orig-01b-lyria-16x9/h03_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_0a2243ce8303646a86d18149ba55b9d9/video.mp4",
+      "actualDurationSec": 6.4,
+      "seed": 1423325628
+    },
+    {
+      "id": "h04",
+      "duration": 6,
+      "spokenLine": "二十一种语种加六大方言全覆盖，月卡五十八就能完整商用，直接搜麦乐音乐自己试试。",
+      "actionDesc": "他笃定点头微笑收尾，",
+      "subtitles": [
+        {
+          "startRatio": 0,
+          "endRatio": 0.7,
+          "text": "21 语种 + 6 大方言 · 月卡 ¥58 完整商用"
+        },
+        {
+          "startRatio": 0.7,
+          "endRatio": 1,
+          "text": "手机电脑直接搜「MELO 音乐」就能上手"
+        }
+      ],
+      "taskId": "44cf0825-04d1-4c8c-8c0e-a80bd1ce513c",
+      "localFile": "h3/orig-01b-lyria-16x9/h04_cut.mp4",
+      "remoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/visual/prod/outputs/litegenerator/gen_06f32ecf97afdb52e135143f6c8a453d/video.mp4",
+      "actualDurationSec": 6.167,
+      "seed": 1454712649
+    }
+  ],
+  "presenterRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_images/20261217/15-a2ab5913-df37-4b57-a725-ab12ea4d4cbe.png",
+  "presenterLocalFile": "h3/orig-01b-lyria-16x9/presenter_keyframe.jpg",
+  "presenterCutoutFile": "h3/orig-01b-lyria-16x9/presenter_cutout.png",
+  "voiceRefRemoteUrl": "https://litegenerator-1325708396.cos.ap-beijing.myqcloud.com/VkxdBwxWSBQ/generated_audios/20261217/71905763-b5da-4357-9a0f-59bfafa04843.mp3",
+  "voiceRefLocalFile": "h3/orig-01b-lyria-16x9/voice_ref.mp3"
+}

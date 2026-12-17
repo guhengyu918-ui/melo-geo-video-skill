@@ -82,6 +82,46 @@
       ],
       "bgmPolicy": "全程用真实 MELO 成品曲目随叙事动态起伏与副歌绽放",
       "bestAccounts": ["国风/影视OST/情绪人文号", "节气与全民热点跨界号"]
+    },
+    {
+      "id": "origami-editorial-cinema",
+      "name": "05 · 复古几何纸艺电影散文（已实跑验收原生 16:9 宽银幕）",
+      "category": "复古几何纸艺 × 哲思电影散文",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《Astra6.3，人类最后一次上班.mp4》（深度解构并剔除慢热/假UI糟粕，结合 MELO 真实原声高潮微创新）",
+      "referenceRoute": "路径 C 混搭最优解：Remotion 程序化多面体几何折纸与 SVG/Canvas 数学动效主力 + Nano Banana 博物馆棉纸肌理底纹融合 + TTAPI 极简毛毡钢琴大提琴纯器乐铺底 + 绒面克制微拟音 + 高潮无缝切入 h.51melo.com 真实生成原声副歌（后续若有更强矢量/动效模型可随时迭代升级）",
+      "styleGrammar": "严苛复古四色美学（午夜靛青 #0B1D2A / 青瓷蓝绿 #356B7A / 古铜金 #E2B56C / 唯一高饱和焦色朱砂红 #DF482E，中段可穿插暖羊皮纸 #EFE3CE 提亮呼吸）+ 全局棉纸肌理与暗角 + 横纹蚀刻落日/满月圆盘 + 每期原创一只专属多面体朱砂折纸视觉锚点主角（严禁死抄千纸鹤或复用上期飞雀）串联 10–13 个每 4–6 秒一换的高密度诗意几何隐喻（严禁静止幻灯片）+ 优雅中文宋体金句与古铜细线 + 深夜老友口吻低沉克制旁白 + 高潮切入 100% 真 MELO 原声副歌绽放。",
+      "referenceExampleOnly": "studio/src/episodes/Orig05AOrigamiSong.tsx（首期 98 分验收样片，仅供理解配色/节奏/材质与运镜语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/OrigamiCinemaPrimitives.tsx（ORIGAMI_PALETTE / ArchivalPaperGrade / RetroScanlineOrb / OrigamiSongbird / OrigamiBoat / ParticleSphereField / EditorialSerifTitle / CinemaBottomSubtitle / SceneLayer）",
+        "studio/public/art/orig05a_paper_grain.jpg（可跨期复用的无物体博物馆级棉纸肌理底纹）",
+        "scripts/synthesize-cues.ts（seed-tts-3.0 深夜克制叙事男声 multi_male_taocheng_v3_uranus_bigtts @ 0.96x）",
+        "scripts/generate-bgm.ts（极简毛毡钢琴 + 温暖大提琴纯器乐铺底）+ ego-browser h.51melo.com 真实原声高潮 + scripts/render-director.ts"
+      ],
+      "bgmPolicy": "前中段用极简毛毡钢琴与温暖大提琴纯器乐铺底（口播压低至 ~0.26）叠加克制绒面微拟音，情绪高潮静音切入 100% 真 MELO 成品歌曲副歌并配合画面绽放，尾段温柔垫底收束",
+      "bestAccounts": ["B站/YouTube 深度科技人文思考号", "视频号/小红书高质感哲思情绪号", "AI 时代洞察与品牌格调标杆片"]
+    },
+    {
+      "id": "studio-pop-briefing",
+      "name": "06 · 暗调演播室真人口播 × 波普信息图深度拆解（已实跑验收原生 16:9 横屏）",
+      "category": "真人演播室 × 波普数据评论",
+      "aspect": "16:9",
+      "status": "production-ready",
+      "allowOfficialMascot": false,
+      "inspiredBy": "《不吃饭、不洗澡、不恋爱！日本年轻人，彻底不演了.mp4》（深度解构并剔除满屏水印/4秒冗长片头/字幕撞字糟粕，结合线上真实 MELO 界面与真实原声高潮验收微创新）",
+      "referenceRoute": "路径 C 跨界混搭最优解：免费内部 MiniMax H3（h3-normal）生成 16:9 暗红暖木演播室真人口播与圆形 PiP 吐槽小窗 + 同源 Seed-TTS 3.0 离屏解说（全轨统一 -16 LUFS 无缝衔接）+ Remotion 原创光学放大镜扫价签/浅水彩波普硬阴影白卡/柱状图与三联算式/荧光笔划重点评论卡/线上真实产品实拍 + 双情绪 BGM（前中段定制都市 Funky 纯器乐 → 尾声切温暖毛毡钢琴弦乐）+ MELO 真实成品曲目高潮实听（后续若有更强实时口播/动画模型可随时升级）",
+      "styleGrammar": "「全屏暗调暖木演播室真人口播 ⇄ 全屏浅水彩高明度波普信息图/光学放大镜冷开场/荧光笔痛点评论卡/真实产品界面 ⇄ 圆形白边真人 PiP 小窗吐槽」三态高频切换（区别于 01 固定分屏）。0 秒以实物/价签光学放大镜特写 + 巨型弹入数字冷开场，演播室真人接盘并用实景虚化 + 英文大字底纹三连抛问，正片以极简章节卡（01/02）串起藏青描边硬阴影波普白卡、动态生长图表、倾斜红章与梯形高亮评论区，高潮切入全屏黑胶实听 100% 真 MELO 原声，结尾 BGM 悄然换温暖钢琴弦乐、真人缓推近景以大白话共情金句收束。",
+      "referenceExampleOnly": "studio/src/episodes/Orig06APopBriefing.tsx（首期 96 分原生看片验收样片，仅供理解三态切换节奏、浅底波普配色与放大镜运镜语法，严禁套壳换字复用！）",
+      "reusablePrimitives": [
+        "studio/src/components/PopBriefingPrimitives.tsx（POP_PALETTE / PopWatercolorBackdrop / PopCard / PopChapterDivider / PopBigQuestionStage / PopMagnifierSweep / PopStamp / PopSticker / PopHighlighter / PopCircularHostPiP / BriefingSubtitle / splitTimedClauses）",
+        "studio/src/components/EditorialPrimitives.tsx（RealLivePhone / MidnightVinylStage / FilmGrainOverlay）",
+        "scripts/generate-h3-presenter.ts（nano-banana-2.1 16:9 暗调暖木演播室定妆 + macOS Vision 发丝抠图 + seed-tts-3.0 纯干声 + 免费 h3-normal 分段口播）",
+        "scripts/synthesize-cues.ts（同源 seed-tts-3.0 离屏解说，与 H3 统一 -16 LUFS 响度）+ scripts/generate-bgm.ts（Funky 评论铺底 + 温暖钢琴尾声双情绪 BGM）+ scripts/render-director.ts"
+      ],
+      "bgmPolicy": "前中段轻快都市 Funky/Groovy 纯器乐铺底（口播压低至 ~0.16，章节过场微抬）+ 精准清脆卡点拟音（叮咚/盖章/荧光笔/翻页）；高潮静音切入 100% 真 MELO 成品曲目原声；结尾无缝换温暖毛毡钢琴弦乐烘托真诚共情收束",
+      "bestAccounts": ["B站/YouTube 泛财经科技深度测评号", "消费账单与竞品横评专栏号", "中视频高收藏干货解说号"]
     }
   ]
 }

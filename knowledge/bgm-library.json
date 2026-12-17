@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "note": "定制纯器乐氛围 BGM 缓存库（由 scripts/generate-bgm.ts 生成，仅作视频铺底配乐，绝不标注为 MELO 真实原声）",
+  "tracks": [
+    {
+      "id": "04a_song_rain_guofeng",
+      "mood": [
+        "国风",
+        "宋韵",
+        "雨夜",
+        "琵琶",
+        "竹箫",
+        "古筝",
+        "电影纪录片铺底"
+      ],
+      "prompt": "Minimalist atmospheric Song Dynasty Chinese cinema documentary underscore, solitary breathy bamboo xiao flute, delicate sparse guzheng harmonics and subtle wooden pipa plucks, soft distant rain warmth, slow 62 BPM, airy cinematic reverb with open quiet midrange for voiceover narration, purely instrumental, no vocals, no electronic beat",
+      "model": "chirp-v6",
+      "v1File": "bgm/04a_song_rain_guofeng_v1.m4a",
+      "v2File": "bgm/04a_song_rain_guofeng_v2.m4a",
+      "selectedFile": "bgm/04a_song_rain_guofeng_v1.m4a",
+      "durationSec": 189.8,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "04b_dongzhi_winter_guitar",
+      "mood": [
+        "冬至",
+        "归乡",
+        "温暖民谣",
+        "指弹木吉他",
+        "毛毡钢琴",
+        "治愈铺底"
+      ],
+      "prompt": "Intimate nostalgic winter evening indie folk underscore, warm close-mic acoustic fingerstyle guitar arpeggios and gentle soft felt piano chords, subtle cello swell at emotional moments, cozy quiet 68 BPM, clean open midrange leaving room for soft voiceover narration, purely instrumental, no vocals, no drums",
+      "model": "chirp-v6",
+      "v1File": "bgm/04b_dongzhi_winter_guitar_v1.m4a",
+      "v2File": "bgm/04b_dongzhi_winter_guitar_v2.m4a",
+      "selectedFile": "bgm/04b_dongzhi_winter_guitar_v1.m4a",
+      "durationSec": 143.8,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "05a_origami_cinema_piano",
+      "mood": [
+        "哲思",
+        "电影感",
+        "毛毡钢琴",
+        "大提琴弦乐",
+        "深夜",
+        "温暖克制"
+      ],
+      "prompt": "Minimalist contemplative cinema essay underscore inspired by Olafur Arnalds and Max Richter, warm close-mic felt piano arpeggios, gentle emotional cello harmonics, subtle soft analog pulse building slowly into hopeful warm strings, 76 BPM, clean open quiet midrange leaving generous space for calm male voiceover narration, purely instrumental, no vocals",
+      "model": "chirp-v6",
+      "v1File": "bgm/05a_origami_cinema_piano_v1.m4a",
+      "v2File": "bgm/05a_origami_cinema_piano_v2.m4a",
+      "selectedFile": "bgm/05a_origami_cinema_piano_v1.m4a",
+      "durationSec": 174.4,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "06a_pop_briefing_funk",
+      "mood": [
+        "财经评论",
+        "轻快律动",
+        "都市Funky",
+        "现代播客",
+        "清脆电钢"
+      ],
+      "prompt": "Crisp upbeat modern urban commentary underscore, groovy clean muted funk bassline, snappy light rimshot drums, playful warm Rhodes electric piano stabs and subtle percussive pluck, 112 BPM, smart energetic editorial YouTube Bilibili finance explainer vibe, wide open quiet midrange for crisp female voiceover narration, purely instrumental, no vocals",
+      "model": "chirp-v6",
+      "v1File": "bgm/06a_pop_briefing_funk_v1.m4a",
+      "v2File": "bgm/06a_pop_briefing_funk_v2.m4a",
+      "selectedFile": "bgm/06a_pop_briefing_funk_v1.m4a",
+      "durationSec": 166.8,
+      "createdAt": "2026-12-17"
+    }
+  ]
+}

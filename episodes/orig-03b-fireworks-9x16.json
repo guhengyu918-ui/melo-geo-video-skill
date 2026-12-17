@@ -1,0 +1,91 @@
+{
+  "id": "orig-03b-fireworks-9x16",
+  "format": "retro-arcade",
+  "fps": 24,
+  "speaker": "multi_female_shuangkuaisisi_v3_uranus_bigtts",
+  "speed": 1.1,
+  "instructions": [
+    "像抖音高完播趣味科普博主，元气轻快带点吐槽幽默，每句干脆利落有节奏"
+  ],
+  "cues": [
+    {
+      "id": "f01",
+      "text": "香港维港 15 分钟 5 万枚跨年烟花马上开炸，你举着手机拍了年度大片，结果发出去直接翻车！",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f01_403baeb259.mp3",
+      "durationSec": 9.864,
+      "startSec": 0,
+      "startFrame": 0,
+      "speakingFrames": 237,
+      "totalFrames": 242
+    },
+    {
+      "id": "f02",
+      "text": "配网红神曲？全网五万人撞歌！配热门原唱？刚发三分钟就弹红框：版权受限，视频已静音！",
+      "padSec": 0.22,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f02_77b8ec53c9.mp3",
+      "durationSec": 8.688,
+      "startSec": 10.064,
+      "startFrame": 242,
+      "speakingFrames": 209,
+      "totalFrames": 214
+    },
+    {
+      "id": "f03",
+      "text": "别慌！把你刚拍的烟花照片直接喂给 MELO 音乐，三分钟生成只属于你这一晚的原创跨年 BGM！",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f03_605bbac458.mp3",
+      "durationSec": 8.064,
+      "startSec": 18.972,
+      "startFrame": 456,
+      "speakingFrames": 194,
+      "totalFrames": 198
+    },
+    {
+      "id": "f04",
+      "text": "想要史诗交响、氛围纯音乐，甚至直接来一首粤语浪漫烟花歌，全都能按你的画面精准定制。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f04_8be055b415.mp3",
+      "durationSec": 8.28,
+      "startSec": 27.236,
+      "startFrame": 654,
+      "speakingFrames": 199,
+      "totalFrames": 204
+    },
+    {
+      "id": "f05",
+      "text": "来，切真实原声配进维港夜空，听听这零撞歌的氛围感！",
+      "padSec": 4.5,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f05_2f0d795381.mp3",
+      "durationSec": 4.872,
+      "startSec": 35.716,
+      "startFrame": 858,
+      "speakingFrames": 117,
+      "totalFrames": 225
+    },
+    {
+      "id": "f06",
+      "text": "会员自带完整商用版权，发抖音、小红书、B 站和视频号全都不怕静音，每天零点还送免费积分。",
+      "padSec": 0.2,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f06_37f04f0a10.mp3",
+      "durationSec": 9.096,
+      "startSec": 45.088,
+      "startFrame": 1083,
+      "speakingFrames": 218,
+      "totalFrames": 223
+    },
+    {
+      "id": "f07",
+      "text": "跨年大片配专属原创歌，现在搜 MELO 音乐就能直接玩！",
+      "padSec": 2,
+      "audioFile": "voice/orig-03b-fireworks-9x16/f07_0e7ceb52a1.mp3",
+      "durationSec": 4.872,
+      "startSec": 54.384,
+      "startFrame": 1306,
+      "speakingFrames": 117,
+      "totalFrames": 165
+    }
+  ],
+  "totalDurationSec": 61.26,
+  "totalFrames": 1471
+}
