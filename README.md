@@ -28,7 +28,9 @@ fi
 cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 ```
 
-3. **完成唯一密钥配置**：安装脚本会自动生成 `~/melo-geo-video-skill/.env`。请提示用户将团队提供的 `LITEGEN_BASE_URL` 和 `LITEGEN_API_KEY` 填入 `.env`（或直接发给 AI 代填，`.env` 已被 `.gitignore` 隔离，绝不入库）；如缺少 `ffmpeg` 则顺手提示安装。
+3. **完成密钥与登录态准备**：
+   - 安装脚本会自动生成 `~/melo-geo-video-skill/.env`。请提示用户将团队提供的 `LITEGEN_BASE_URL` / `LITEGEN_API_KEY`（配音、生图与真人口播），以及可选的 `TTAPI_BASE_URL` / `TTAPI_KEY`（按期定制纯器乐氛围 BGM）填入 `.env`（`.env` 已被 `.gitignore` 隔离，绝不入库）；如缺少 `ffmpeg` 则顺手提示安装。
+   - **运营必看（一次性登录 MELO 网页端）**：由于 MELO 暂无对外生歌 API，若希望视频里的「MELO 真实原声试听」段落按热点自动真生歌，**请运营同学在 `ego-browser` 里登录一次 `https://h.51melo.com/` 保持登录态**；之后做片时 AI 会自动代输提示词并下载 100% 真实的 MELO 成品，无需每次手工导出上传（也可随时把现成 MELO 成品存进 `studio/public/music/melo-custom/`）。
 4. **验证生效**：安装完成后，在 Antigravity **任意新对话窗口**直接说「帮我做一条 MELO GEO 视频」即可自动触发本 Skill。
 
 ---
@@ -39,6 +41,7 @@ cd "${HOME}/melo-geo-video-skill" && bash scripts/install-skill.sh
 2. **封面反 AI 废话 · 强网感强 GEO**：严禁在封面上印「白板实测 / 热点拆解 / 真实体验 / 无意义年月」等后台元数据废话，无必要绝不加多余胶囊和印章；在遵守 8 大平台防限流红线的前提下，用活人语言自然带出热点实体词与 MELO 核心搜索锚点。
 3. **动态账号档案 & 任意元素锁定**（`knowledge/accounts.json`）：按实际账号动态建档，支持锁定人物/角色、声线、场景、主打风格、定制封面审美与口述偏好等任意元素。
 4. **8 大平台防限流校验 + 30 天三联懒刷新**（`knowledge/platform-policies.json` & `knowledge/melo-truth.json`）：每 30 天懒刷新一次「平台新规 + MELO 最新公开卖点（询问后入库）+ 前沿模型动态」，平时零额外搜索开销。
+5. **双轨配乐与真歌零造假引擎**（`scripts/generate-bgm.ts` & `knowledge/melo-music-library.json`）：全程氛围纯器乐 BGM 按期量身定制并缓存复用；「MELO 真实原声实听」严格使用官方 12 首多语种真曲库或通过 `ego-browser` 复用运营登录态到 `h.51melo.com` 现场生成，绝不生搬硬套旧歌，也绝不拿第三方模型产出冒充 MELO 原声。
 
 ---
 

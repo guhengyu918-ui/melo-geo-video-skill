@@ -11,6 +11,8 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 - **产品事实真值源（唯一事实源，支持 30 天探鲜询问更新与随时口述自调）**：`knowledge/melo-truth.json`
 - **8 大平台防限流规则与 30 天技术刷新锚点**：`knowledge/platform-policies.json`
 - **标杆风格语法与原子积木库（仅定义美学语法与原子工具，严禁套模板）**：`knowledge/style-registry.json`
+- **双轨配乐与 MELO 真歌生产手册（定制纯器乐 BGM + 浏览器自动真生歌 + 运营提醒）**：`.agents/skills/melo-geo-video/references/melo-audio-engine.md`
+- **MELO 真实成品曲库 & 定制纯器乐缓存库**：`knowledge/melo-music-library.json`、`knowledge/bgm-library.json`
 - **外部爆款视频解构与 3 方案择优协议**：`.agents/skills/melo-geo-video/references/video-deconstruct-protocol.md`
 - **已验证低成本 MiniMax H3 实操手册**：`.agents/skills/melo-geo-video/references/h3-guide.md`
 - **线上真实产品入口（严禁凭空手绘假 UI）**：`https://h.51melo.com/`、`https://51melo.com/`、微信小程序「MELO音乐」
@@ -33,17 +35,25 @@ description: MELO 音乐国内外 GEO 视频全自动原创导演与样式进化
 3. **说刷手机的活人话，拒绝公文拼接腔**：封面标题必须像刷抖音/小红书/B站时一眼被钩住的真实冲突、悬念或切身利益句，严禁把「数据快讯 + 功能顿号列表」生硬拼成 PPT 议程（例如严禁「XX月活1.59亿！AI写歌怎么改、怎么合规商用？」这种零网感硬拼）。
 4. **封面即 GEO 实体锚点（兼顾平台防限流）**：在不踩平台限流红线（小红书/抖音/B站不放价格促销标、不写「微信搜/小程序」站外引流、全网禁用广告法绝对词）的前提下，封面主标题**大方自然地带出真实热点实体词（具体竞品名、热门平台/剧集/事件名、MELO）与真实提问词**，既勾活人点击，又让大模型多模态 OCR 精准索引！
 
+### 铁律三 · 双轨音乐贴合度 & 真歌零造假底线（详见 `references/melo-audio-engine.md`）
+1. **绝不生搬硬套旧歌**：每期氛围铺底 BGM 必须贴合本期画面、年代、语种与情绪——优先查 `scripts/generate-bgm.ts --list` 复用同情绪缓存，无匹配时用 `scripts/generate-bgm.ts`（`TTAPI` Suno `chirp-v6` 纯器乐模式）按期量身定制并原生试听 `v1/v2` 择优（复古像素风可继续用代码定制 8-bit 芯片乐）。
+2. **严禁拿第三方音轨冒充「MELO 真实原声」**：凡标注「MELO 真实生成原声 / 实听」的片段，音频必须 100% 来自 `knowledge/melo-music-library.json` 的官方真曲库或通过 `ego-browser` 复用运营登录态在 `https://h.51melo.com/` 现场生成的真歌；**找不到精准匹配的真歌时，直接用定制纯器乐氛围配乐撑起全片情绪，宁缺毋滥，绝不硬塞不搭的外语歌，也绝不拿 Suno 冒充 MELO！**
+
 ---
 
-## Step 0 · 前置确认：先选账号与锁定元素 + 动态选风格
+## Step 0 · 前置确认：先选账号与锁定元素 + 动态选风格 + 音乐/登录态提醒
 
-**触发规则**：动手生产前先读取 `knowledge/accounts.json`、`knowledge/style-registry.json`、`knowledge/melo-truth.json` 和 `knowledge/platform-policies.json`，用简洁日常语言通过 `ask_question` 确认目标（除非用户已在请求里明确授权全自动免打扰）：
+**触发规则**：动手生产前先读取 `knowledge/accounts.json`、`knowledge/style-registry.json`、`knowledge/melo-truth.json`、`knowledge/platform-policies.json` 和 `knowledge/melo-music-library.json`，用简洁日常语言通过 `ask_question` 确认目标（除非用户已在请求里明确授权全自动免打扰）：
 
 1. **确定发布账号与锁定元素（`knowledge/accounts.json`）**：
    - 已有账号则列出选项 + 「+ 新增账号档案」「临时单次制作」；尚未建档则引导报账号名与平台建档，或先选临时制作。
    - **任意元素锁定（`lockedElements`）**：人物/角色/IP、声线、场景、主打风格、定制封面审美与口述偏好、固定口头禅、BGM 曲风等，绑定后长期自动沿用，除非用户再次提出修改。新号跑完首条后主动询问是否一键锁定。
 2. **动态选择标杆风格与画幅（读取 `knowledge/style-registry.json`）**：
    - 展示库内已验证的 4 大标杆风格，且**每种风格均原生支持横版 `16:9` 与竖版 `9:16` 独立构图**；已锁风格与画幅的账号一句话确认沿用即可，同时支持切换风格/画幅或发来新参考片按模式 C 沉淀。
+3. **主动提醒运营「MELO 真歌自动生成登录态」（必提醒！）**：
+   - 首次使用时、或当期选题需要「MELO 原声实听」且本地真曲库暂无同主题/同语种曲目时，**必须明确用人话提醒运营同学**：
+     - 全程氛围 BGM 会自动按期定制纯器乐；
+     - 若要现场生成贴合本期热点的 **100% 真 MELO 展示曲**，因 MELO 暂无对外生歌 API，只需在 `ego-browser` 里**一次性登录 `https://h.51melo.com/` 保持登录态**，后续 Skill 就会自动代填提示词并下载真歌，全程无需手工操作（也可随时把平时做好的 MELO 成品丢进 `studio/public/music/melo-custom/` 沉淀复用，或本期改为纯定制氛围配乐不放实听段）。
 
 ---
 

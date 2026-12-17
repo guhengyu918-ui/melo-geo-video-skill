@@ -1,0 +1,150 @@
+{
+  "version": "2.0",
+  "policy": {
+    "strictAuthenticity": true,
+    "rule": "任何打上「MELO 真实生成原声 / MELO 实听」标签的片段，必须 100% 来自 MELO 官方真曲库或通过 ego-browser 复用运营登录态在 https://h.51melo.com/ 现场生成的真歌；严禁将 Suno 或其他第三方模型的产出标为 MELO 真实原声。",
+    "liveWebGeneration": {
+      "url": "https://h.51melo.com/",
+      "tool": "ego-browser",
+      "customOutputDir": "studio/public/music/melo-custom/",
+      "opsReminder": "首次制作带「MELO 原声实听」的视频前，请运营同学在 ego-browser 中登录一次 MELO 网页端（h.51melo.com）保持登录态；之后每次需要按热点定制真歌时，系统会自动代输提示词并下载 MELO 真生成成品，全程无需手工操作。"
+    }
+  },
+  "officialTracks": [
+    {
+      "id": "shanhai",
+      "file": "music/shanhai.m4a",
+      "title": "山海之间",
+      "language": "zh-CN",
+      "genre": "国风 / 民乐流行",
+      "mood": ["国风", "古装", "民乐", "琵琶", "壮阔", "乡愁", "史诗"],
+      "promptStory": "老家的山，和我现在住的这片海。",
+      "recommendedDropSec": 53.5
+    },
+    {
+      "id": "save-the-seat",
+      "file": "music/save-the-seat.m4a",
+      "title": "Save the Seat Beside Me",
+      "language": "en",
+      "genre": "英文独立民谣 / 木吉他",
+      "mood": ["治愈", "友情", "木吉他", "温暖", "英文", "送礼"],
+      "promptStory": "写给去年春天搬走的那个朋友。",
+      "recommendedDropSec": 35
+    },
+    {
+      "id": "mayonaka",
+      "file": "music/mayonaka.m4a",
+      "title": "真夜中のコンビニ",
+      "language": "ja",
+      "genre": "日语 City Pop",
+      "mood": ["日语", "霓虹", "都市夜色", "出海", "多语种", "律动"],
+      "promptStory": "凌晨两点走路回家，霓虹映在湿漉漉的街上。",
+      "recommendedDropSec": 45
+    },
+    {
+      "id": "saebyeok",
+      "file": "music/saebyeok.m4a",
+      "title": "새벽 네 시",
+      "language": "ko",
+      "genre": "韩系 R&B",
+      "mood": ["韩语", "深夜", "R&B", "情绪", "多语种"],
+      "promptStory": "睡不着，想着当时该说出口的话。",
+      "recommendedDropSec": 40
+    },
+    {
+      "id": "ca-phe",
+      "file": "music/ca-phe.m4a",
+      "title": "Cà phê sáng ba pha",
+      "language": "vi",
+      "genre": "越南抒情流行",
+      "mood": ["越南语", "清晨", "咖啡", "亲情", "温柔", "多语种"],
+      "promptStory": "爸爸每天上班前，都会先煮一壶咖啡。",
+      "recommendedDropSec": 42
+    },
+    {
+      "id": "gracias",
+      "file": "music/gracias.m4a",
+      "title": "Gracias por tus manos",
+      "language": "es",
+      "genre": "西班牙语拉丁抒情",
+      "mood": ["西班牙语", "外婆", "亲情", "拉丁", "温暖", "多语种"],
+      "promptStory": "谢谢外婆，是她教会我做饭。",
+      "recommendedDropSec": 40
+    },
+    {
+      "id": "domingo",
+      "file": "music/domingo.m4a",
+      "title": "Domingo na Varanda",
+      "language": "pt-BR",
+      "genre": "葡语波萨诺瓦 Bossa Nova",
+      "mood": ["葡萄牙语", "慵懒", "周末", "松弛", "咖啡馆"],
+      "promptStory": "和喜欢的人在阳台上，懒洋洋的一个周日。",
+      "recommendedDropSec": 35
+    },
+    {
+      "id": "fon-raek",
+      "file": "music/fon-raek.m4a",
+      "title": "ฝนแรกของปี",
+      "language": "th",
+      "genre": "泰语流行 T-Pop",
+      "mood": ["泰语", "雨季", "清新", "东南亚出海"],
+      "promptStory": "曼谷今年的第一场雨，还有雨后街道的味道。",
+      "recommendedDropSec": 38
+    },
+    {
+      "id": "dernier-metro",
+      "file": "music/dernier-metro.m4a",
+      "title": "Dernier métro",
+      "language": "fr",
+      "genre": "法式电子流行 French Touch",
+      "mood": ["法语", "浪漫", "电子", "地铁", "都市"],
+      "promptStory": "追末班地铁的时候，和一个陌生人一起笑了。",
+      "recommendedDropSec": 38
+    },
+    {
+      "id": "pulang",
+      "file": "music/pulang.m4a",
+      "title": "Pulang, Bu",
+      "language": "id",
+      "genre": "印尼语原声流行",
+      "mood": ["印尼语", "归乡", "妈妈", "公路", "温暖"],
+      "promptStory": "开斋节前，骑很久的摩托车回家看妈妈。",
+      "recommendedDropSec": 40
+    },
+    {
+      "id": "my-dog",
+      "file": "music/my-dog.m4a",
+      "title": "My Dog at the Door",
+      "language": "en",
+      "genre": "英文卧室流行 Bedroom Pop",
+      "mood": ["英文", "宠物", "狗狗", "治愈", "日常"],
+      "promptStory": "我家的狗，每天傍晚都在门口等我。",
+      "recommendedDropSec": 32
+    },
+    {
+      "id": "melo-film-score",
+      "file": "music/melo-film-score.m4a",
+      "title": "MELO 影视配乐示范",
+      "language": "instrumental",
+      "genre": "纯器乐影视管弦",
+      "mood": ["纯音乐", "影视", "史诗", "铺底"],
+      "promptStory": "影视广告纯伴奏器乐示范。",
+      "recommendedDropSec": 0
+    }
+  ],
+  "customTracks": [
+    {
+      "id": "dongzhi_lantern",
+      "file": "music/melo-custom/dongzhi_lantern.m4a",
+      "lrcFile": "music/melo-custom/dongzhi_lantern.lrc",
+      "title": "冬夜留着的那盏灯",
+      "language": "zh-CN",
+      "genre": "治愈中文民谣 / 木吉他 + 毛毡钢琴",
+      "mood": ["冬至", "回家", "爸妈", "饺子", "雪夜", "治愈女声", "民谣", "亲情"],
+      "promptStory": "冬至快到了，写一首送给等我回家吃饭的爸妈的温暖中文民谣。",
+      "recommendedDropSec": 119.3,
+      "chorusQuote": "冬至夜深，锅里翻滚着滚烫的饺子",
+      "source": "h.51melo.com-live-generated"
+    }
+  ]
+}

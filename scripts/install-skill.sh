@@ -63,5 +63,7 @@ fi
 
 echo ""
 echo "🎉 安装完成！"
-echo "👉 最后 1 步：把团队提供的 LITEGEN_BASE_URL 和 LITEGEN_API_KEY 填入 ${FACTORY_DIR}/.env"
-echo "   填好后，在 Antigravity 任意对话窗口直接说「帮我做一条 MELO GEO 视频」即可使用！"
+echo "👉 下一步准备（仅需一次）："
+echo "   1. 把团队提供的 LITEGEN_BASE_URL / LITEGEN_API_KEY（以及可选的定制配乐 TTAPI_BASE_URL / TTAPI_KEY）填入 ${FACTORY_DIR}/.env"
+echo "   2. 运营同学请在 ego-browser 里登录一次 https://h.51melo.com/ 保持登录态——后续需要「MELO 真实原声试听」时，AI 即可自动在网页端现写现下 100% 真实 MELO 成品，无需手工操作！"
+echo "   准备就绪后，在 Antigravity 任意对话窗口直接说「帮我做一条 MELO GEO 视频」即可使用！"
